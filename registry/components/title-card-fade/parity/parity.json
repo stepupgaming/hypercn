@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "component": "title-card-fade",
+  "source": "remotion@4.0 TitleCard (remotion-to-hyperframes tier-1)",
+  "provenanceClass": "exact-port",
+  "resolution": { "width": 1280, "height": 720 },
+  "fps": 30,
+  "frames": 90,
+  "background": "0a0a0a",
+  "gate": {
+    "metric": "ffmpeg-ssim-all",
+    "threshold": 0.95,
+    "rationale": "Threshold matches the canonical remotion-to-hyperframes corpus, calibrated against ffmpeg's SSIM 'All' (Y+U+V) metric."
+  },
+  "results": {
+    "ffmpeg_ssim_all_mean": 0.9662,
+    "ffmpeg_ssim_all_min": 0.9639,
+    "ffmpeg_ssim_all_p05": 0.9639,
+    "ffmpeg_ssim_all_p95": 0.98,
+    "ffmpeg_ssim_y_luma": 0.9494,
+    "hfm_rgb_ssim_mean": 0.945,
+    "hfm_rgb_ssim_p05": 0.9416,
+    "pass": true
+  },
+  "notes": [
+    "PASS on the canonical ffmpeg SSIM 'All' gate (0.966 >= 0.95).",
+    "hfm's independent RGB-average SSIM (0.945) corroborates ffmpeg's luma Y (0.949); the ~0.02 gap is chroma: this scene is achromatic so ffmpeg's U/V channels score 1.0 and lift 'All' to 0.966.",
+    "The dominant residual is the corpus-documented font-weight rendering difference between Remotion's bundled Chromium and HyperFrames' chrome-headless-shell (~0.025 SSIM), NOT a translation error.",
+    "measured_at 2026-07-10"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "name": "saas-launch-trailer",
+  "version": "1.0.0",
+  "kind": "composition",
+  "provenance": { "class": "original" },
+  "intent": ["product-launch", "saas-announcement"],
+  "mood": ["premium", "confident", "modern"],
+  "formats": ["16:9", "9:16", "1:1"],
+  "duration": { "recommendedSeconds": 8.2, "minimumSeconds": 5, "maximumSeconds": 15 },
+  "slots": {
+    "productName": { "type": "text", "required": true, "maximumCharacters": 46 },
+    "tagline": { "type": "text", "required": false, "maximumCharacters": 120 },
+    "cta": { "type": "text", "required": false, "maximumCharacters": 24 }
+  },
+  "controls": {
+    "energy": { "type": "enum", "values": ["low", "medium", "high"], "default": "medium" }
+  },
+  "constraints": ["Scenes must connect with compatible transitions only."],
+  "compatibleTransitions": ["soft-push", "flash-through-white", "focus-pull"]
+}

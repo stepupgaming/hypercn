@@ -1,0 +1,22 @@
+{
+  "name": "@hfm/parity-core",
+  "version": "0.1.0",
+  "description": "Zero-tolerance RGBA frame comparator and deterministic frame hasher for exact-port parity.",
+  "license": "Apache-2.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "pngjs": "^7.0.0"
+  },
+  "files": ["dist"]
+}

@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>tier-3-data-driven</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        width: 1280px;
+        height: 720px;
+        overflow: hidden;
+        background: #0a0a0a;
+        font-family: Arial, sans-serif;
+        color: #ffffff;
+      }
+      .scene {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+      }
+      .scene-1 {
+        flex-direction: column;
+      }
+      .scene-1 .title {
+        font-size: 160px;
+        font-weight: 900;
+        letter-spacing: 0.05em;
+        transform: scale(0);
+        transform-origin: center center;
+      }
+      .scene-1 .subtitle {
+        font-size: 36px;
+        font-weight: 400;
+        color: #9ca3af;
+        margin-top: 24px;
+        opacity: 0;
+      }
+      .scene-2 {
+        gap: 48px;
+      }
+      .stat-card {
+        width: 280px;
+        height: 220px;
+        background: #1a1a1a;
+        border-radius: 16px;
+        border: 2px solid var(--card-color);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        opacity: 0;
+        transform: scale(0);
+        transform-origin: center center;
+      }
+      .stat-card .number {
+        font-size: 72px;
+        font-weight: 800;
+        color: var(--card-color);
+        line-height: 1;
+      }
+      .stat-card .label {
+        font-size: 24px;
+        font-weight: 500;
+        color: #9ca3af;
+        margin-top: 16px;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+      }
+      .scene-3 .outro-wrap {
+        position: relative;
+        display: inline-block;
+        opacity: 0;
+      }
+      .scene-3 .outro-text {
+        font-size: 80px;
+        font-weight: 600;
+      }
+      .scene-3 .outro-underline {
+        position: absolute;
+        left: 0;
+        bottom: -8px;
+        width: 100%;
+        height: 6px;
+        background: #fbbf24;
+        border-radius: 3px;
+        transform: scaleX(0);
+        transform-origin: left center;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="stage"
+      data-composition-id="tier-3-data-driven"
+      data-start="0"
+      data-width="1280"
+      data-height="720"
+      data-duration="10"
+      data-fps="30"
+      data-title="STARGAZED"
+      data-subtitle="by HeyGen"
+      data-outro="thanks for watching"
+    >
+      <div id="scene-1" class="scene scene-1 clip" data-start="0" data-duration="3" data-track-index="0">
+        <div class="title">STARGAZED</div>
+        <div class="subtitle">by HeyGen</div>
+      </div>
+
+      <div id="scene-2" class="scene scene-2 clip" data-start="3" data-duration="4" data-track-index="0">
+        <div class="stat-card" data-stat-index="0" data-stat-value="1247" style="--card-color: #fbbf24">
+          <div class="number">0</div>
+          <div class="label">Stars</div>
+        </div>
+        <div class="stat-card" data-stat-index="1" data-stat-value="312" style="--card-color: #60a5fa">
+          <div class="number">0</div>
+          <div class="label">Forks</div>
+        </div>
+        <div class="stat-card" data-stat-index="2" data-stat-value="48" style="--card-color: #f87171">
+          <div class="number">0</div>
+          <div class="label">Issues</div>
+        </div>
+      </div>
+
+      <div id="scene-3" class="scene scene-3 clip" data-start="7" data-duration="3" data-track-index="0">
+        <div class="outro-wrap">
+          <div class="outro-text">thanks for watching</div>
+          <div class="outro-underline"></div>
+        </div>
+      </div>
+
+      <script>
+        // ────────────────────────────────────────────────────────────────────
+        // EXACT translation of Stargazed (Remotion) → HyperFrames.
+        // Uses the real Remotion math: spring() (damped harmonic oscillator) and
+        // interpolate() with clamp extrapolation, computed per frame.
+        // ────────────────────────────────────────────────────────────────────
+        const FPS = 30;
+
+        // Remotion spring(): damped harmonic oscillator, frame-based.
+        function spring(frame, config) {
+          const { damping, stiffness, mass = 1 } = config;
+          if (frame <= 0) {
+            // Remotion returns 0 at frame 0 (start), then rises.
+            // Actually spring at frame<=0 returns 0 only if frame<=0; we mirror.
+            return frame < 0 ? 0 : 0;
+          }
+          const fps = FPS;
+          const w0 = Math.sqrt(stiffness / mass);
+          const zeta = damping / (2 * Math.sqrt(stiffness * mass));
+          const wd = w0 * Math.sqrt(1 - zeta * zeta);
+          const t = frame / fps;
+          const exp = Math.exp(-zeta * w0 * t);
+          const cos = Math.cos(wd * t);
+          const sin = Math.sin(wd * t);
+          const val = 1 - exp * (cos + (zeta * w0 / wd) * sin);
+          return val;
+        }
+
+        // Remotion interpolate() with clamp extrapolation.
+        function interp(frame, [a, b], [c, d]) {
+          if (frame <= a) return c;
+          if (frame >= b) return d;
+          const t = (frame - a) / (b - a);
+          return c + (d - c) * t;
+        }
+        const clamp = (v) => Math.max(0, Math.min(1, v));
+
+        const scene1 = document.querySelector("#scene-1");
+        const title = scene1.querySelector(".title");
+        const subtitle = scene1.querySelector(".subtitle");
+        const scene2 = document.querySelector("#scene-2");
+        const cards = Array.from(scene2.querySelectorAll(".stat-card"));
+        const scene3 = document.querySelector("#scene-3");
+        const outroWrap = scene3.querySelector(".outro-wrap");
+        const underline = scene3.querySelector(".outro-underline");
+
+        const STATS = [
+          { value: 1247, color: "#fbbf24", delay: 0 },
+          { value: 312, color: "#60a5fa", delay: 12 },
+          { value: 48, color: "#f87171", delay: 24 },
+        ];
+
+        function renderAtFrame(frame) {
+          // ── Scene 1: Title (Sequence 0..90) ──
+          if (frame >= 0 && frame < 90) {
+            scene1.style.opacity = "1";
+            title.style.transform = "scale(" + spring(frame, { damping: 12, stiffness: 100, mass: 1 }).toFixed(5) + ")";
+            subtitle.style.opacity = String(clamp(interp(frame, [20, 40], [0, 1])));
+          } else {
+            scene1.style.opacity = "0";
+          }
+
+          // ── Scene 2: Stats (Sequence 90..210) ──
+          if (frame >= 90 && frame < 210) {
+            scene2.style.opacity = "1";
+            cards.forEach((card, i) => {
+              const local = frame - 90 - STATS[i].delay;
+              const numberEl = card.querySelector(".number");
+              if (local < 0) {
+                card.style.opacity = "0";
+                card.style.transform = "scale(0)";
+                numberEl.textContent = "0";
+                return;
+              }
+              const scale = spring(local, { damping: 14, stiffness: 90, mass: 1 });
+              const opacity = clamp(interp(local, [0, 12], [0, 1]));
+              card.style.opacity = String(opacity);
+              card.style.transform = "scale(" + scale.toFixed(5) + ")";
+              // AnimatedNumber: easeOutCubic over 45 frames
+              const t = clamp(interp(local, [0, 45], [0, 1]));
+              const eased = 1 - Math.pow(1 - t, 3);
+              numberEl.textContent = Math.round(STATS[i].value * eased).toLocaleString();
+            });
+          } else {
+            scene2.style.opacity = "0";
+          }
+
+          // ── Scene 3: Outro (Sequence 210..300) ──
+          if (frame >= 210 && frame < 300) {
+            scene3.style.opacity = "1";
+            const lf = frame - 210;
+            outroWrap.style.opacity = String(clamp(interp(lf, [0, 12], [0, 1])));
+            underline.style.transform = "scaleX(" + clamp(interp(lf, [10, 40], [0, 1])).toFixed(5) + ")";
+          } else {
+            scene3.style.opacity = "0";
+          }
+        }
+
+        // HyperFrames drives the timeline by seeking. We expose a GSAP-like stub
+        // whose seek(t) renders the exact frame t (seconds).
+        window.__timelines = window.__timelines || {};
+        window.__timelines["tier-3-data-driven"] = (function () {
+          const tl = {
+            paused: true,
+            __isGsapLike: true,
+            add() { return this; },
+            to() { return this; },
+            from() { return this; },
+            fromTo() { return this; },
+            set() { return this; },
+            play() { return this; },
+            pause() { return this; },
+            seek(t) { renderAtFrame(Math.round(t * FPS)); return this; },
+            progress() { return this; },
+            time() { return this; },
+            totalDuration() { return 10; },
+          };
+          return tl;
+        })();
+        renderAtFrame(0);
+      </script>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "component": "kinetic-headline",
+  "baselineId": "remocn:kinetic-headline@commit/frame-baseline-v1",
+  "resolution": { "width": 1920, "height": 1080 },
+  "fps": 30,
+  "frames": 84,
+  "fixtures": [
+    "default",
+    "min-duration",
+    "max-duration",
+    "short-text",
+    "long-text",
+    "entrance-slam",
+    "entrance-blur",
+    "entrance-mask",
+    "16x9",
+    "9x16",
+    "1x1"
+  ],
+  "expectedHashes": {},
+  "toolchain": {
+    "platform": "canonical-linux-x64",
+    "remocnCommit": "PINNED_COMMIT",
+    "status": "pending-canonical-capture"
+  },
+  "parityGate": { "rgbaTolerance": 0, "temporal": true, "audioPcm": false, "repeatRender": true }
+}

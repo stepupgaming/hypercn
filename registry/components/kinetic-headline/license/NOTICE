@@ -1,0 +1,11 @@
+# Remocn attribution
+
+Source project: Remocn (https://github.com/remocn/remocn) — MIT License.
+Component: kinetic-headline.
+
+This HyperFrames reimplementation is provided under the MIT terms of the
+upstream project. It is NOT certified as an exact port. Do not imply endorsement
+by the Remocn maintainers.
+
+When exact-port parity is achieved, this NOTICE must remain and the component's
+provenance.class must be updated to "exact-port" with the pinned upstream commit.

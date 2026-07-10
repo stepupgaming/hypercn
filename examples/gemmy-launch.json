@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "video": {
+    "id": "gemmy-launch",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "theme": "midnight-ai",
+    "durationPolicy": "content-aware"
+  },
+  "defaults": {
+    "transition": { "use": "soft-push", "duration": "0.45s" },
+    "motion": { "energy": "medium", "style": "premium", "reducedMotionFallback": true }
+  },
+  "scenes": [
+    {
+      "id": "introduction",
+      "use": "product-hero",
+      "duration": "auto",
+      "content": {
+        "eyebrow": "Introducing",
+        "headline": "Gemmy Studio",
+        "description": "Autonomous content production from research to final render."
+      },
+      "motion": { "entrance": "blur-rise", "camera": "slow-push" }
+    },
+    {
+      "id": "hook",
+      "use": "kinetic-headline",
+      "duration": "auto",
+      "content": { "headline": "Build the pipeline" },
+      "motion": { "staggerSeconds": 0.04 }
+    },
+    {
+      "id": "conclusion",
+      "use": "final-call-to-action",
+      "content": { "headline": "Build the entire pipeline.", "action": "Start creating." }
+    }
+  ]
+}

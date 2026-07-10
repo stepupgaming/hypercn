@@ -1,0 +1,21 @@
+{
+  "id": "tier-3-data-driven",
+  "version": "1.0.0",
+  "kind": "component",
+  "provenance": {
+    "class": "exact-port",
+    "source": "remotion",
+    "sourceRef": "remotion-to-hyperframes/test-corpus/tier-3-data-driven (remotion@4.0 Stargazed.tsx)",
+    "portTool": "hypercn",
+    "portedAt": "2026-07-10",
+    "notes": "Data-driven Stargazed: schema props via data-*, staggered stat cards, animated number counters. Verified via cross-engine SSIM."
+  },
+  "contract": {
+    "duration": { "recommendedSeconds": 10, "min": 10, "max": 10 },
+    "inputs": {
+      "title": { "type": "text", "required": false, "default": "STARGAZED" }
+    },
+    "motion": { "entrance": "spring-scale", "description": "Title, 3 staggered stat cards with counting numbers, outro with underline scaleX." }
+  },
+  "tags": ["scene", "data-driven", "counters", "exact-port", "tier-3"]
+}

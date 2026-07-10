@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>remocn-color-panels — duotone (port)</title>
+<style>
+  html,body{margin:0;background:#08080a;overflow:hidden;}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="remocn-color-panels" data-width="640" data-height="360" data-duration="2" style="position:relative;width:640px;height:360px;background:#08080a;">
+  <!-- Offscreen deterministic source texture (luma ramp + bars). In the real
+       Remocn app this is an <video> feed; we substitute a reproducible
+       procedural image so the port is verifiable offline & pixel-stable. -->
+  <canvas id="src" width="640" height="360" style="display:none;"></canvas>
+  <canvas id="gl" width="640" height="360" style="position:absolute;inset:0;width:640px;height:360px;"></canvas>
+</div>
+
+<script>
+const W = 640, H = 360;
+const VERT = `
+  attribute vec2 a_position;
+  varying vec2 v_texCoord;
+  void main() {
+    gl_Position = vec4(a_position, 0.0, 1.0);
+    v_texCoord = vec2(a_position.x * 0.5 + 0.5, 1.0 - (a_position.y * 0.5 + 0.5));
+  }
+`;
+// EXACT port of remocn shader-color-panels duotone fragment shader.
+const DUOTONE = `
+  precision mediump float;
+  varying vec2 v_texCoord;
+  uniform sampler2D u_image;
+  uniform vec3 u_colorLow;
+  uniform vec3 u_colorMid;
+  uniform vec3 u_colorHigh;
+  uniform float u_midpoint;
+  void main() {
+    vec4 color = texture2D(u_image, v_texCoord);
+    float luma = dot(color.rgb, vec3(0.299, 0.587, 0.114));
+    vec3 finalColor;
+    if (luma < u_midpoint) {
+      finalColor = mix(u_colorLow, u_colorMid, luma / max(u_midpoint, 0.01));
+    } else {
+      finalColor = mix(u_colorMid, u_colorHigh, (luma - u_midpoint) / max(1.0 - u_midpoint, 0.01));
+    }
+    gl_FragColor = vec4(finalColor, color.a);
+  }
+`;
+function hexToVec3(hex){const h=hex.replace('#','');return [parseInt(h.substr(0,2),16)/255,parseInt(h.substr(2,2),16)/255,parseInt(h.substr(4,2),16)/255];}
+
+const canvas = document.getElementById('gl');
+const gl = canvas.getContext('webgl', { alpha:false, depth:false, antialias:false, preserveDrawingBuffer:true });
+const U = { low:hexToVec3('#08080a'), mid:hexToVec3('#3b82f6'), high:hexToVec3('#60a5fa'), midpoint:0.45 };
+
+// build source texture
+const src = document.getElementById('src');
+const sctx = src.getContext('2d');
+const img = sctx.createImageData(W,H);
+for(let y=0;y<H;y++){for(let x=0;x<W;x++){
+  const i=(y*W+x)*4;
+  // vertical luma ramp 0..1, plus a horizontal color bar so texture mapping is verifiable
+  const luma = y/(H-1);
+  img.data[i]   = Math.round(luma*255*0.9+20);
+  img.data[i+1] = Math.round(((x/W))*255*0.6+20);
+  img.data[i+2] = Math.round((1-luma)*255*0.5+10);
+  img.data[i+3] = 255;
+}}
+sctx.putImageData(img,0,0);
+
+const prog = (()=>{
+  const vs=gl.createShader(gl.VERTEX_SHADER); gl.shaderSource(vs,VERT); gl.compileShader(vs);
+  const fs=gl.createShader(gl.FRAGMENT_SHADER); gl.shaderSource(fs,DUOTONE); gl.compileShader(fs);
+  if(!gl.getShaderParameter(fs,gl.COMPILE_STATUS)) console.error(gl.getShaderInfoLog(fs));
+  const p=gl.createProgram(); gl.attachShader(p,vs); gl.attachShader(p,fs); gl.linkProgram(p);
+  return p;
+})();
+const tex = gl.createTexture();
+gl.bindTexture(gl.TEXTURE_2D, tex);
+gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+const pos = gl.createBuffer();
+gl.bindBuffer(gl.ARRAY_BUFFER, pos);
+gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, -1,1, 1,-1, 1,1]), gl.STATIC_DRAW);
+
+function drawFrame(){
+  gl.viewport(0,0,W,H);
+  gl.useProgram(prog);
+  const pl=gl.getAttribLocation(prog,'a_position');
+  gl.enableVertexAttribArray(pl); gl.vertexAttribPointer(pl,2,gl.FLOAT,false,0,0);
+  gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, tex);
+  gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE, src);
+  gl.uniform1i(gl.getUniformLocation(prog,'u_image'),0);
+  gl.uniform3fv(gl.getUniformLocation(prog,'u_colorLow'), U.low);
+  gl.uniform3fv(gl.getUniformLocation(prog,'u_colorMid'), U.mid);
+  gl.uniform3fv(gl.getUniformLocation(prog,'u_colorHigh'), U.high);
+  gl.uniform1f(gl.getUniformLocation(prog,'u_midpoint'), U.midpoint);
+  gl.drawArrays(gl.TRIANGLES,0,6);
+}
+drawFrame();
+
+// HyperFrames drives timeline seek; redraw on each seek (static shader, no time anim).
+window.__hfSeek = function(){ drawFrame(); };
+window.__timelines = window.__timelines || {};
+window.__timelines["remocn-color-panels"] = (function(){
+  const tl = { paused:true, __isGsapLike:true, add:function(){return this;}, to:function(){return this;}, from:function(){return this;}, fromTo:function(){return this;}, set:function(){return this;}, play:function(){return this;}, pause:function(){return this;}, seek:function(){ drawFrame(); return this;}, progress:function(){return this;}, time:function(){return this;}, totalDuration:function(){return 2;} };
+  return tl;
+})();
+</script>
+</body>
+</html>

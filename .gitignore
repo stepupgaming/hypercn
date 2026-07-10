@@ -1,0 +1,9 @@
+node_modules/
+renders/
+tmp-*
+tmp-*
+tmp-*.png
+tmp-*.txt
+comparisons/*/candidate_frames/
+*.log
+.DS_Store

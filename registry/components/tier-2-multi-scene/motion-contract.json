@@ -1,0 +1,21 @@
+{
+  "id": "tier-2-multi-scene",
+  "version": "1.0.0",
+  "kind": "component",
+  "provenance": {
+    "class": "exact-port",
+    "source": "remotion",
+    "sourceRef": "remotion-to-hyperframes/test-corpus/tier-2-multi-scene (remotion@4.0 MultiScene.tsx)",
+    "portTool": "hypercn",
+    "portedAt": "2026-07-10",
+    "notes": "3-scene Sequence port: spring->back.out, Audio/Img/staticFile, linear interpolate. Verified via cross-engine SSIM."
+  },
+  "contract": {
+    "duration": { "recommendedSeconds": 6, "min": 6, "max": 6 },
+    "inputs": {
+      "title": { "type": "text", "required": false, "default": "Welcome" }
+    },
+    "motion": { "entrance": "spring-scale", "description": "Title spring-scale, image fade+scale, outro fade." }
+  },
+  "tags": ["scene", "spring", "audio", "exact-port", "tier-2"]
+}

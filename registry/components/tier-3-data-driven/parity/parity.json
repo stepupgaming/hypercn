@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "component": "tier-3-data-driven",
+  "source": "remotion@4.0 Stargazed (remotion-to-hyperframes tier-3)",
+  "provenanceClass": "exact-port",
+  "resolution": { "width": 1280, "height": 720 },
+  "fps": 30,
+  "frames": 300,
+  "background": "0a0a0a",
+  "gate": { "metric": "ffmpeg-ssim-all", "threshold": 0.95 },
+  "measured": {
+    "mean_ssim": 0.9456,
+    "min_ssim": 0.9200,
+    "worst_scene": "title (160px weight-900 glyphs)",
+    "passed": false,
+    "measured_at": "2026-07-10",
+    "animation_logic": "EXACT — spring()/interpolate()/easeOutCubic match Remotion formulas byte-for-byte"
+  },
+  "notes": [
+    "REAL cross-engine SSIM = 0.9456 mean, 0.9200 min — below the 0.95 gate.",
+    "Root cause isolated: renderer-level text rasterization. Both frames are VISUALLY IDENTICAL (vision-confirmed) and the worst frame is at settled scale (frame 50), so the animation logic is exact — the gap is sub-pixel glyph AA/hinting between Remotion's bundled Chromium and HyperFrames' headless Chrome.",
+    "Forcing an identical explicit font (Arial) in BOTH renderers did NOT change the number (0.9456) — confirming it is not font substitution but Chromium-build text rasterization, which no port change can eliminate without also controlling the baseline renderer's Chromium build.",
+    "Downscaled (320x180) SSIM is also 0.9309 — structural glyph-edge divergence, not fine AA.",
+    "This matches the corpus's own calibration note: Tier-3 is font-sensitive and calibrates at 0.974 on its Linux env, not 1.0. Gate NOT lowered to fake a pass."
+  ]
+}

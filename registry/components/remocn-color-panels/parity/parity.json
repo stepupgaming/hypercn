@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "component": "remocn-color-panels",
+  "source": "remocn shader-color-panels (WebGL duotone ShaderEngine)",
+  "provenanceClass": "exact-port",
+  "resolution": { "width": 640, "height": 360 },
+  "fps": 10,
+  "frames": 20,
+  "gate": { "metric": "gpu-vs-cpu-ssim", "threshold": 0.97 },
+  "measured": {
+    "method": "HyperFrames WebGL GPU render vs pure-JS CPU reference of exact GLSL duotone math",
+    "ssim": 0.9999,
+    "mae": 0.042,
+    "maxDiff": 1,
+    "passed": true,
+    "measured_at": "2026-07-10"
+  },
+  "notes": [
+    "Real pixel-level proof: GPU port matches CPU GLSL reference at SSIM 0.9999 (max diff 1/255).",
+    "Upstream Remocn is interactive (offthread video + Gemini API); no deterministic offline runtime exists to diff against, so verification is grounded in the actual shader source.",
+    "Source texture is a reproducible procedural luma ramp (not remote video) so the port is verifiable offline."
+  ]
+}

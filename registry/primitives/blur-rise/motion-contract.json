@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "name": "blur-rise",
+  "version": "1.0.0",
+  "kind": "primitive",
+  "provenance": {
+    "class": "original",
+    "attribution": "HyperFrames Motion Kit original primitive."
+  },
+  "intent": ["entrance", "reveal", "soft-emphasis"],
+  "mood": ["elegant", "cinematic"],
+  "formats": ["16:9", "9:16", "1:1", "4:5"],
+  "duration": { "recommendedSeconds": 0.8, "minimumSeconds": 0.3, "maximumSeconds": 1.5 },
+  "slots": {
+    "target": { "type": "text", "required": true }
+  },
+  "controls": {
+    "blurStart": { "type": "number", "minimum": 0, "maximum": 40, "default": 16 },
+    "distance": { "type": "number", "minimum": 0, "maximum": 200, "default": 40 },
+    "duration": { "type": "number", "minimum": 0.2, "maximum": 2, "default": 0.8 }
+  },
+  "constraints": ["Keep blur within GPU-friendly radii (< 40px).", "Pair with a single focal element."],
+  "compatibleTransitions": ["soft-push", "focus-pull"]
+}

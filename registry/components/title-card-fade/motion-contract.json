@@ -1,0 +1,25 @@
+{
+  "id": "title-card-fade",
+  "version": "1.0.0",
+  "kind": "component",
+  "provenance": {
+    "class": "exact-port",
+    "source": "remotion",
+    "sourceRef": "remotion-to-hyperframes/test-corpus/tier-1-title-card (remotion@4.0 TitleCard.tsx)",
+    "portTool": "hypercn",
+    "portedAt": "2026-07-10",
+    "notes": "Direct translation of Remotion AbsoluteFill + useCurrentFrame interpolate into a paused GSAP timeline. Verified pixel-equivalent via cross-engine SSIM (see parity/parity.json)."
+  },
+  "contract": {
+    "duration": { "recommendedSeconds": 3, "min": 3, "max": 3 },
+    "inputs": {
+      "text": { "type": "text", "required": false, "default": "HELLO" },
+      "background": { "type": "color", "required": false, "default": "#0a0a0a" }
+    },
+    "motion": {
+      "entrance": "fade",
+      "description": "Single text element fades in 0-0.5s, holds 0.5-2.5s, fades out 2.5-3.0s."
+    }
+  },
+  "tags": ["title", "fade", "exact-port", "tier-1"]
+}

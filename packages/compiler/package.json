@@ -1,0 +1,21 @@
+{
+  "name": "@hfm/compiler",
+  "version": "0.1.0",
+  "description": "Compiles declarative HyperFrames Motion Kit composition specs into editable HyperFrames projects.",
+  "license": "Apache-2.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+    "./runtime": { "types": "./dist/runtime.js", "default": "./dist/runtime.js" }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@hfm/schema": "workspace:*",
+    "@hfm/remotion-compat": "workspace:*"
+  },
+  "files": ["dist"]
+}

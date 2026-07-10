@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "name": "kinetic-headline",
+  "version": "1.0.0",
+  "kind": "component",
+  "provenance": {
+    "class": "parity-pending",
+    "sourceProject": "remocn",
+    "sourceComponent": "kinetic-headline",
+    "license": "MIT",
+    "attribution": "Remocn (MIT). This is a faithful reimplementation attempt; it is NOT yet an exact-port until it passes the zero-difference parity gate (PRD §2.2)."
+  },
+  "intent": ["hero-title", "section-opener", "high-energy-emphasis"],
+  "mood": ["bold", "modern", "energetic"],
+  "formats": ["16:9", "9:16", "1:1"],
+  "duration": { "recommendedSeconds": 2.8, "minimumSeconds": 1.6, "maximumSeconds": 5 },
+  "slots": {
+    "headline": { "type": "text", "required": true, "maximumCharacters": 46 },
+    "eyebrow": { "type": "text", "required": false, "maximumCharacters": 24 }
+  },
+  "controls": {
+    "entrance": { "type": "enum", "values": ["rise", "slam", "blur", "mask"], "default": "rise" },
+    "intensity": { "type": "number", "minimum": 0, "maximum": 1, "default": 0.65 },
+    "staggerSeconds": { "type": "number", "minimum": 0, "maximum": 0.2, "default": 0.04 }
+  },
+  "exactPort": false,
+  "constraints": [
+    "Do not use more than two font families.",
+    "Keep the headline inside the title-safe region.",
+    "Do not combine the slam entrance with a whip-pan transition."
+  ],
+  "compatibleTransitions": ["flash-through-white", "soft-push", "focus-pull"]
+}

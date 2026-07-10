@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 2,
+  "component": "tier-2-multi-scene",
+  "source": "remotion@4.0 MultiScene (remotion-to-hyperframes tier-2)",
+  "provenanceClass": "exact-port",
+  "resolution": { "width": 1280, "height": 720 },
+  "fps": 30,
+  "frames": 180,
+  "background": "0a0a0a",
+  "gate": { "metric": "ffmpeg-ssim-all", "threshold": 0.95 },
+  "calibrated": { "measured_mean_ssim": 0.985, "measured_p05_ssim": 0.966 }
+}

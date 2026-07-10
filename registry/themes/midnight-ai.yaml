@@ -1,0 +1,17 @@
+theme:
+  colors:
+    background: "#080A12"
+    surface: "#111522"
+    primary: "#8A7CFF"
+    text: "#FFFFFF"
+    mutedText: "#A4ABC0"
+  typography:
+    display: "./assets/fonts/Display.woff2"
+    body: "./assets/fonts/Body.woff2"
+  shape:
+    cardRadius: 28
+    buttonRadius: 999
+  motion:
+    easingFamily: premium
+    energy: medium
+    transitionDuration: 0.45

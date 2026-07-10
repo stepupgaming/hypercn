@@ -1,0 +1,6 @@
+{
+  "name": "@hfm/toolchains-canonical",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Canonical render toolchain manifests for exact-port parity (pinned, reproducible)."
+}

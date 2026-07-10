@@ -1,0 +1,19 @@
+{
+  "name": "@hfm/validator",
+  "version": "0.1.0",
+  "description": "HyperFrames Motion Kit validator: static composition checks, determinism scan, and inspection.",
+  "license": "Apache-2.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@hfm/schema": "workspace:*"
+  },
+  "files": ["dist"]
+}

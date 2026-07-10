@@ -1,0 +1,22 @@
+{
+  "id": "remocn-color-panels",
+  "version": "1.0.0",
+  "kind": "component",
+  "provenance": {
+    "class": "exact-port",
+    "source": "remocn",
+    "sourceRef": "shader-color-panels (Google AI Studio app; GLSL ShaderEngine)",
+    "notes": "Ported the WebGL ShaderEngine duotone fragment shader verbatim into a HyperFrames WebGL canvas. Upstream is interactive (remote video + Gemini API), so the GPU render is verified against a CPU implementation of the exact GLSL math instead of a non-reproducible upstream runtime."
+  },
+  "timeline": {
+    "engine": "gsap",
+    "drivenBy": "hyperframes-seek",
+    "static": true
+  },
+  "root": {
+    "compositionId": "remocn-color-panels",
+    "width": 640,
+    "height": 360,
+    "durationSeconds": 2
+  }
+}

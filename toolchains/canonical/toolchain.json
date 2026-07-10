@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "platform": "canonical-linux-x64",
+  "node": "PINNED",
+  "chromium": "PINNED_REVISION",
+  "hyperframes": "PINNED",
+  "remotion": "PINNED",
+  "remocnCommit": "PINNED_COMMIT",
+  "gsap": "PINNED",
+  "ffmpeg": "PINNED",
+  "deviceScaleFactor": 1,
+  "locale": "en-US",
+  "timezone": "UTC",
+  "colorSpace": "srgb",
+  "webgl": "swiftshader",
+  "audioSampleRate": 48000
+}

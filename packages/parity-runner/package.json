@@ -1,0 +1,16 @@
+{
+  "name": "@hfm/parity-runner",
+  "version": "0.1.0",
+  "description": "Exact-parity laboratory runner: zero-tolerance RGBA comparison + deterministic repeat-render + diagnostics.",
+  "license": "Apache-2.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "scripts": { "build": "tsc -p tsconfig.json", "typecheck": "tsc -p tsconfig.json --noEmit" },
+  "dependencies": {
+    "@hfm/parity-core": "workspace:*",
+    "@hfm/schema": "workspace:*"
+  },
+  "bin": { "hfm-parity-run": "dist/run.cli.js" },
+  "files": ["dist"]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "name": "product-hero",
+  "version": "1.0.0",
+  "kind": "scene",
+  "provenance": { "class": "original" },
+  "intent": ["product-introduction", "hero-title", "brand-open"],
+  "mood": ["premium", "confident"],
+  "formats": ["16:9", "9:16", "1:1"],
+  "duration": { "recommendedSeconds": 3.0, "minimumSeconds": 1.6, "maximumSeconds": 5 },
+  "slots": {
+    "eyebrow": { "type": "text", "required": false, "maximumCharacters": 24 },
+    "headline": { "type": "text", "required": true, "maximumCharacters": 46 },
+    "description": { "type": "text", "required": false, "maximumCharacters": 120 }
+  },
+  "controls": {
+    "entrance": { "type": "enum", "values": ["blur-rise", "rise", "slam"], "default": "blur-rise" },
+    "camera": { "type": "enum", "values": ["none", "slow-push"], "default": "none" }
+  },
+  "constraints": ["Headline must stay inside the title-safe region."],
+  "compatibleTransitions": ["soft-push", "flash-through-white", "focus-pull"]
+}

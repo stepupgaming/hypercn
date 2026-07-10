@@ -1,0 +1,33 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://hypercn.dev/schemas/parity-manifest-v1.json",
+  "title": "HyperFrames Motion Kit Parity Manifest",
+  "type": "object",
+  "required": ["schemaVersion", "component", "baselineId", "resolution", "fps", "frames", "fixtures", "toolchain", "parityGate"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "component": { "type": "string" },
+    "baselineId": { "type": "string" },
+    "resolution": {
+      "type": "object",
+      "required": ["width", "height"],
+      "properties": { "width": { "type": "integer" }, "height": { "type": "integer" } }
+    },
+    "fps": { "type": "integer" },
+    "frames": { "type": "integer" },
+    "fixtures": { "type": "array", "items": { "type": "string" } },
+    "expectedHashes": { "type": "object" },
+    "toolchain": { "type": "object" },
+    "parityGate": {
+      "type": "object",
+      "required": ["rgbaTolerance", "temporal", "audioPcm", "repeatRender"],
+      "properties": {
+        "rgbaTolerance": { "const": 0 },
+        "temporal": { "type": "boolean" },
+        "audioPcm": { "type": "boolean" },
+        "repeatRender": { "type": "boolean" }
+      }
+    }
+  },
+  "additionalProperties": false
+}

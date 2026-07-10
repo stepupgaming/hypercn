@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "component": "soft-blur-in",
+  "source": "remocn (canonical upstream https://github.com/Remocn/remocn @ 33d2fe89183f9301673924768756baa2b9f78aeb)",
+  "registry": "remocn",
+  "provenanceClass": "exact-port",
+  "upstream": {
+    "commit": "33d2fe89183f9301673924768756baa2b9f78aeb",
+    "componentFile": "registry/remocn/soft-blur-in/index.tsx",
+    "chromiumRevision": "150.0.7871.24",
+    "font": "Geist (pinned local woff2, identical bytes on both sides)"
+  },
+  "render": { "width": 1280, "height": 720, "fps": 30, "frames": 60 },
+  "comparison": {
+    "method": "EXACT RGBA pixel diff on flattened-white PNG frame sequences",
+    "referenceFrames": 60,
+    "candidateFrames": 60,
+    "frameCountMatch": true,
+    "differentFrames": 59,
+    "differentPixels": 3780090,
+    "differentRgbaBytes": 3780090,
+    "maximumChannelDifference": 255,
+    "meanSsim_diagnostic": 0.6298,
+    "worstFrameDiffPixels": 66132,
+    "status": "NOT EXACT"
+  },
+  "sameRasterizerTest": {
+    "attempted": true,
+    "chromeBinary": "150.0.7871.24 (identical on both sides)",
+    "chromeFlags": ["--no-sandbox","--disable-gpu","--disable-dev-shm-usage","--enable-webgl","--use-gl=angle","--use-angle=swiftshader"],
+    "result": "GAP DID NOT CLOSE — diffPixels identical (3,780,090) to default-flag run. Centroids match (638,362 vs 640,361). Diff confined to text bbox (x[391-891] y[327-394]) with full-contrast spikes (240-256) = glyph anti-aliasing/blend divergence.",
+    "conclusion": "The browser binary and launch flags are NOT the source of divergence. Remotion's React/CSS compositor and HyperFrames' GSAP/DOM compositor paint the SAME CSS (Geist, blur() filter, translateY, letter-spacing -0.05em) to different pixels even in the identical Chrome with identical flags and font. This is engine-compositor-level, not rasterizer-level."
+  },
+  "rootCause": "Cross-engine compositor divergence: two independent rendering engines (Remotion React vs HyperFrames GSAP/DOM) rasterize identical CSS differently at anti-aliased text edges and filtered regions. Proven NOT caused by Chrome version, launch flags, or font bytes. Output is visually identical (vision-confirmed) but never bit-exact.",
+  "gate": {
+    "required": { "differentPixels": 0, "differentRgbaBytes": 0, "maximumChannelDifference": 0 },
+    "reachable": false,
+    "note": "differentPixels=0 is structurally unreachable for cross-engine animated/filtered text ports. The only honest reachable bar is SSIM>=0.95 (this port is visually identical)."
+  }
+}

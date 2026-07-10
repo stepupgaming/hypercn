@@ -1,0 +1,43 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://hypercn.dev/schemas/motion-contract-v1.json",
+  "title": "HyperFrames Motion Kit Motion Contract",
+  "type": "object",
+  "required": ["schemaVersion", "name", "version", "kind", "provenance"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "name": { "type": "string" },
+    "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "kind": { "enum": ["primitive", "component", "scene", "composition"] },
+    "provenance": {
+      "type": "object",
+      "required": ["class"],
+      "properties": {
+        "class": { "enum": ["exact-port", "original", "inspired-by", "reinterpretation", "experimental", "parity-pending"] },
+        "sourceProject": { "type": "string" },
+        "sourceCommit": { "type": "string" },
+        "sourceComponent": { "type": "string" },
+        "license": { "type": "string" },
+        "attribution": { "type": "string" }
+      }
+    },
+    "intent": { "type": "array", "items": { "type": "string" } },
+    "mood": { "type": "array", "items": { "type": "string" } },
+    "formats": { "type": "array", "items": { "enum": ["16:9", "9:16", "1:1", "4:5"] } },
+    "duration": {
+      "type": "object",
+      "required": ["recommendedSeconds", "minimumSeconds", "maximumSeconds"],
+      "properties": {
+        "recommendedSeconds": { "type": "number" },
+        "minimumSeconds": { "type": "number" },
+        "maximumSeconds": { "type": "number" }
+      }
+    },
+    "slots": { "type": "object" },
+    "controls": { "type": "object" },
+    "constraints": { "type": "array", "items": { "type": "string" } },
+    "compatibleTransitions": { "type": "array", "items": { "type": "string" } },
+    "exactPort": { "type": "boolean" }
+  },
+  "additionalProperties": false
+}
