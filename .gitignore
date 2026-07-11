@@ -7,3 +7,6 @@ tmp-*.txt
 comparisons/*/candidate_frames/
 *.log
 .DS_Store
+_inspect/
+_inspect_*.mp4
+renders/

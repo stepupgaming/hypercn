@@ -6,10 +6,16 @@ const HYP = "C:/Projects/hypercn";
 const CMP = `${HYP}/comparisons`;
 
 const ORDER = [
+  // typography batch
   "soft-blur-in","per-character-rise","bottom-up-letters","top-down-letters",
   "micro-scale-fade","scale-down-fade","blur-out-up","focus-blur-resolve",
   "line-by-line-slide","per-word-crossfade","staggered-fade-up","mask-reveal-up",
-  "tracking-in","inline-highlight","strikethrough-replace"
+  "tracking-in","inline-highlight","strikethrough-replace",
+  // Wave 1 DOM / transform batch 1
+  "confetti","spring-scale-in","value-swap","short-slide-down","marker-highlight",
+  // Wave 1 DOM / transform batch 2
+  "logo-enter","fade-through","shared-axis-y","shared-axis-z","drift",
+  "shimmer-sweep","spotlight-card","focus-pull"
 ];
 
 // 1) ensure a TTF for drawtext labels

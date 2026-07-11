@@ -47,6 +47,8 @@ const HFM = (function () {
     linear: (t) => t,
     quad: (t) => t * t,
     cubic: (t) => t * t * t,
+    step0: (t) => (t > 0 ? 1 : 0),
+    step1: (t) => (t >= 1 ? 1 : 0),
     bezier,
     in: (e) => e,
     out: (e) => (t) => 1 - e(1 - t),

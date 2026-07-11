@@ -17,8 +17,8 @@ ${style}
 ${bodyHtml}
 </div>
 <script>
+${RUNTIME}
 const {Easing,bezier,interp,ic,hx,lerpHex,spring}=HFM;
-${RUNTIME.replace(/^const HFM[\s\S]*?\}\)\(\);/m, "")}
 ${script}
 </script></body></html>`;
 }
