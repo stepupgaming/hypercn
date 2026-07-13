@@ -168,7 +168,9 @@ window.__timelines["${id}"] = { paused:true, seek(t){ render(Math.round(t*${FPS}
 </script>
 </body></html>`;
 
+const selected = new Set(process.argv.slice(2));
 for (const [id, { dur, fn }] of Object.entries(COMPS)) {
+  if (selected.size > 0 && !selected.has(id)) continue;
   const dir = path.join(__dirname, "..", "registry", "components", id, "src");
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, "index.html"), tpl(id, dur, fn.toString()));

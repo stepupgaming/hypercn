@@ -134,7 +134,7 @@ const cfg={fps:FPS,durationInFrames:Math.round(45.2*FPS),width:1920,height:1080}
       function cloneAndReplaceKey(oldElement, newKey) {
         return ReactElement(oldElement.type, newKey, oldElement.props);
       }
-      function isValidElement(object) {
+      function isValidElement2(object) {
         return "object" === typeof object && null !== object && object.$$typeof === REACT_ELEMENT_TYPE;
       }
       function escape(key) {
@@ -201,7 +201,7 @@ const cfg={fps:FPS,durationInFrames:Math.round(45.2*FPS),width:1920,height:1080}
         if (invokeCallback)
           return callback = callback(children), invokeCallback = "" === nameSoFar ? "." + getElementKey(children, 0) : nameSoFar, isArrayImpl(callback) ? (escapedPrefix = "", null != invokeCallback && (escapedPrefix = invokeCallback.replace(userProvidedKeyEscapeRegex, "$&/") + "/"), mapIntoArray(callback, array, escapedPrefix, "", function(c) {
             return c;
-          })) : null != callback && (isValidElement(callback) && (callback = cloneAndReplaceKey(
+          })) : null != callback && (isValidElement2(callback) && (callback = cloneAndReplaceKey(
             callback,
             escapedPrefix + (null == callback.key || children && children.key === callback.key ? "" : ("" + callback.key).replace(
               userProvidedKeyEscapeRegex,
@@ -286,7 +286,7 @@ const cfg={fps:FPS,durationInFrames:Math.round(45.2*FPS),width:1920,height:1080}
         }
         console.error(error);
       };
-      var Children = {
+      var Children2 = {
         map: mapChildren,
         forEach: function(children, forEachFunc, forEachContext) {
           mapChildren(
@@ -310,7 +310,7 @@ const cfg={fps:FPS,durationInFrames:Math.round(45.2*FPS),width:1920,height:1080}
           }) || [];
         },
         only: function(children) {
-          if (!isValidElement(children))
+          if (!isValidElement2(children))
             throw Error(
               "React.Children.only expected to receive a single React element child."
             );
@@ -318,7 +318,7 @@ const cfg={fps:FPS,durationInFrames:Math.round(45.2*FPS),width:1920,height:1080}
         }
       };
       exports.Activity = REACT_ACTIVITY_TYPE;
-      exports.Children = Children;
+      exports.Children = Children2;
       exports.Component = Component;
       exports.Fragment = REACT_FRAGMENT_TYPE;
       exports.Profiler = REACT_PROFILER_TYPE;
@@ -397,7 +397,7 @@ const cfg={fps:FPS,durationInFrames:Math.round(45.2*FPS),width:1920,height:1080}
       exports.forwardRef = function(render) {
         return { $$typeof: REACT_FORWARD_REF_TYPE, render };
       };
-      exports.isValidElement = isValidElement;
+      exports.isValidElement = isValidElement2;
       exports.lazy = function(ctor) {
         return {
           $$typeof: REACT_LAZY_TYPE,
@@ -13073,9 +13073,21 @@ const cfg={fps:FPS,durationInFrames:Math.round(45.2*FPS),width:1920,height:1080}
       reverse: o.reverse
     });
   }
-  function AbsoluteFill({ children, style }) {
+  function AbsoluteFill({ children, style, ...other }) {
     return React.createElement("div", {
-      style: { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, ...style || {} }
+      ...other,
+      style: {
+        position: "absolute",
+        top: 0,
+        left: 0,
+        right: 0,
+        bottom: 0,
+        width: "100%",
+        height: "100%",
+        display: "flex",
+        flexDirection: "column",
+        ...style || {}
+      }
     }, children);
   }
   function Sequence({ children, from = 0, durationInFrames }) {
@@ -13084,8 +13096,6 @@ const cfg={fps:FPS,durationInFrames:Math.round(45.2*FPS),width:1920,height:1080}
     if (durationInFrames != null && f >= from + durationInFrames) return null;
     const parent = useVideoConfig();
     const sub = { ...parent, durationInFrames: durationInFrames != null ? durationInFrames : parent.durationInFrames };
-    const prev = globalThis.__HFM_FRAME__;
-    globalThis.__HFM_FRAME__ = f - from;
     const out = React.createElement(
       FrameCtx.Provider,
       { value: f - from },
@@ -13097,9 +13107,49 @@ const cfg={fps:FPS,durationInFrames:Math.round(45.2*FPS),width:1920,height:1080}
     );
     return out;
   }
-  function Series({ children }) {
-    return children;
+  function SeriesSequence({ children }) {
+    return React.createElement(React.Fragment, null, children);
   }
+  function flattenSeriesChildren(children, out = []) {
+    React.Children.forEach(children, (child) => {
+      if (child == null) return;
+      if (React.isValidElement(child) && child.type === React.Fragment) {
+        flattenSeriesChildren(child.props.children, out);
+        return;
+      }
+      out.push(child);
+    });
+    return out;
+  }
+  function Series({ children }) {
+    let startFrame = 0;
+    const flat = flattenSeriesChildren(children);
+    return flat.map((child, i) => {
+      if (typeof child === "string") {
+        if (child.trim() === "") return null;
+        throw new TypeError(`<Series> only accepts <Series.Sequence> children; got string at index ${i}`);
+      }
+      if (!React.isValidElement(child) || child.type !== SeriesSequence) {
+        throw new TypeError(`<Series> only accepts <Series.Sequence> children at index ${i}`);
+      }
+      const durationInFrames = child.props.durationInFrames;
+      const offset = child.props.offset ?? 0;
+      if (!Number.isFinite(durationInFrames) || durationInFrames <= 0) {
+        throw new TypeError(`Invalid Series.Sequence durationInFrames at index ${i}: ${durationInFrames}`);
+      }
+      if (!Number.isFinite(offset) || offset % 1 !== 0) {
+        throw new TypeError(`Invalid Series.Sequence offset at index ${i}: ${offset}`);
+      }
+      const currentStartFrame = startFrame + offset;
+      startFrame += durationInFrames + offset;
+      return React.createElement(
+        Sequence,
+        { key: child.key ?? `series-${i}`, from: currentStartFrame, durationInFrames },
+        child
+      );
+    });
+  }
+  Series.Sequence = SeriesSequence;
   var motion = new Proxy({}, { get: () => (props) => React.createElement("div", props) });
 
   // transpile/transitions-shim.mjs
@@ -13139,7 +13189,7 @@ const cfg={fps:FPS,durationInFrames:Math.round(45.2*FPS),width:1920,height:1080}
     const dur = 30 * (Math.sqrt(c.mass || 1) / Math.sqrt(c.stiffness || 100)) * (c.damping || 10) * 0.6;
     return Math.max(1, Math.round(dur));
   }
-  var SeriesSequence = ({ children }) => React2.createElement(React2.Fragment, null, children);
+  var SeriesSequence2 = ({ children }) => React2.createElement(React2.Fragment, null, children);
   var SeriesTransition = () => null;
   var SeriesOverlay = () => null;
   function flattenChildren(children) {
@@ -13180,7 +13230,7 @@ const cfg={fps:FPS,durationInFrames:Math.round(45.2*FPS),width:1920,height:1080}
     const seqMeta = [];
     const items = flat.map((child, i) => {
       if (child == null || typeof child === "string") return null;
-      if (child.type === SeriesSequence) {
+      if (child.type === SeriesSequence2) {
         const prev = flat[i - 1];
         const next = flat[i + 1];
         const prevIsT = prev && typeof prev !== "string" && prev.type === SeriesTransition;
@@ -13348,7 +13398,7 @@ const cfg={fps:FPS,durationInFrames:Math.round(45.2*FPS),width:1920,height:1080}
       React2.createElement(TransitionSeriesChildren, { children })
     );
   }
-  TransitionSeries.Sequence = SeriesSequence;
+  TransitionSeries.Sequence = SeriesSequence2;
   TransitionSeries.Transition = SeriesTransition;
   TransitionSeries.Overlay = SeriesOverlay;
 
