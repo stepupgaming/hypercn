@@ -40,5 +40,5 @@ for(const [id,m] of Object.entries<any>(manifest)){
  rows.push({id,kind:m.kind,source:m.source,exportName:m.exportName,referenceComposition:m.referenceComposition,props:m.props||{}});
 }
 const report={pinnedCommit:'33d2fe89183f9301673924768756baa2b9f78aeb',count:rows.length,failures,rows};
-fs.writeFileSync(path.join(ROOT,'comparisons/remocn-ui-fixture-audit.json'),JSON.stringify(report,null,2));
+fs.writeFileSync(path.join(ROOT,'audit/remocn-ui-fixture-audit.json'),JSON.stringify(report,null,2));
 console.log(`UI_FIXTURE_AUDIT count=${rows.length} failures=${failures.length}`);for(const x of failures)console.error('FAIL',x);if(failures.length)process.exit(1);

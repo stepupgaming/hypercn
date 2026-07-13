@@ -1,7 +1,7 @@
 // Batch: for each of the 14 remaining typography components, produce the
 // comparison folder under hypercn/comparisons/<id>/ with reference.mp4,
 // candidate.mp4, contact-sheet.png, and per-frame side-by-sides. Also writes
-// an exact-compare summary to comparisons/SUMMARY.md.
+// an exact-compare summary to audit/SUMMARY.md.
 const fs = require("fs");
 const path = require("path");
 const { execSync } = require("child_process");
@@ -103,5 +103,5 @@ for(const id of ids){
   console.log(`  ref=${nRef} cand=${nCand} diffFrames=${diffFrames}/${n} diffPixels=${diffPix} maxCh=${maxCh} ${status}`);
   summary.push(`| ${id} | ${status} | ${n} | ${diffFrames} | ${diffPix} | ${maxCh} |`);
 }
-fs.writeFileSync(path.join(COMP,"SUMMARY.md"),"# Typography batch — exact cross-engine comparison\n\n| component | status | frames | diffFrames | diffPixels | maxChannelDiff |\n|---|---|---|---|---|---|\n"+summary.join("\n")+"\n");
-console.log("\nWROTE comparisons/SUMMARY.md");
+fs.writeFileSync(path.join(ROOT,"audit/SUMMARY.md"),"# Typography batch — exact cross-engine comparison\n\n| component | status | frames | diffFrames | diffPixels | maxChannelDiff |\n|---|---|---|---|---|---|\n"+summary.join("\n")+"\n");
+console.log("\nWROTE audit/SUMMARY.md");

@@ -1,0 +1,28 @@
+{
+  "ids": [
+    "dynamic-grid",
+    "drift",
+    "progress-steps",
+    "rolodex-flip",
+    "strikethrough-replace",
+    "terminal-simulator",
+    "typewriter",
+    "value-swap",
+    "spinner",
+    "dropdown-menu-item"
+  ],
+  "scores": {
+    "dynamic-grid": 0.978033,
+    "drift": 0.99772,
+    "progress-steps": 0.997813,
+    "rolodex-flip": 0.990018,
+    "strikethrough-replace": 0.999558,
+    "terminal-simulator": 0.963357,
+    "typewriter": 0.999515,
+    "value-swap": 0.99909,
+    "spinner": 0.999986,
+    "dropdown-menu-item": 0.999706
+  },
+  "min": 0.963357,
+  "mean": 0.9924795999999999
+}

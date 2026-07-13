@@ -1,0 +1,359 @@
+{
+  "expectedSha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+  "count": 44,
+  "failures": [],
+  "rows": [
+    {
+      "id": "spinner",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "caret",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "button",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "accordion",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "alert-dialog",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "dialog",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "sheet",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "drawer",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "checkbox",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "radio",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "switch",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "input",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "blur-in",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "field",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "select-item",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "select",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "dropdown-menu-item",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "tabs",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "dropdown-menu",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "cursor",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "toast",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "command-menu-item",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "command-menu",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "tooltip",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "progress",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "skeleton-block",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "skeleton",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "slider",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "combobox",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "popover",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "context-menu",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "toggle-group",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "stepper",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "resizable",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "signup-flow",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "ai-prompt-flow",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "checkout-flow",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "onboarding-stepper-flow",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "settings-toggle-flow",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "message-bubble",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "typing-indicator",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "chat-flow",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "telegram-chat-flow",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    {
+      "id": "imessage-chat-flow",
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    }
+  ]
+}

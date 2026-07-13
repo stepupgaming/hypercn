@@ -1,0 +1,932 @@
+{
+  "manifest": "C:\\Projects\\remocn-upstream\\transpile\\ui-manifest.json",
+  "count": 44,
+  "threshold": 0.95,
+  "failures": [],
+  "rows": [
+    {
+      "id": "spinner",
+      "reference": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.999994,
+        "minFrame": 0.999982,
+        "maxFrame": 0.999999,
+        "samples": 120
+      }
+    },
+    {
+      "id": "caret",
+      "reference": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.999441,
+        "minFrame": 0.99944,
+        "maxFrame": 0.999442,
+        "samples": 120
+      }
+    },
+    {
+      "id": "button",
+      "reference": {
+        "frames": 132,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 132,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.999801,
+        "minFrame": 0.999541,
+        "maxFrame": 0.999959,
+        "samples": 132
+      }
+    },
+    {
+      "id": "accordion",
+      "reference": {
+        "frames": 100,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 100,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.999164,
+        "minFrame": 0.998922,
+        "maxFrame": 0.999482,
+        "samples": 100
+      }
+    },
+    {
+      "id": "alert-dialog",
+      "reference": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.998411,
+        "minFrame": 0.996571,
+        "maxFrame": 0.999594,
+        "samples": 120
+      }
+    },
+    {
+      "id": "dialog",
+      "reference": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.998491,
+        "minFrame": 0.996411,
+        "maxFrame": 0.999503,
+        "samples": 120
+      }
+    },
+    {
+      "id": "sheet",
+      "reference": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.998479,
+        "minFrame": 0.997213,
+        "maxFrame": 0.999508,
+        "samples": 120
+      }
+    },
+    {
+      "id": "drawer",
+      "reference": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.998304,
+        "minFrame": 0.996829,
+        "maxFrame": 0.99952,
+        "samples": 120
+      }
+    },
+    {
+      "id": "checkbox",
+      "reference": {
+        "frames": 100,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 100,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.998897,
+        "minFrame": 0.998895,
+        "maxFrame": 0.998907,
+        "samples": 100
+      }
+    },
+    {
+      "id": "radio",
+      "reference": {
+        "frames": 100,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 100,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.999193,
+        "minFrame": 0.999188,
+        "maxFrame": 0.999207,
+        "samples": 100
+      }
+    },
+    {
+      "id": "switch",
+      "reference": {
+        "frames": 100,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 100,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.999224,
+        "minFrame": 0.999211,
+        "maxFrame": 0.999245,
+        "samples": 100
+      }
+    },
+    {
+      "id": "input",
+      "reference": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.999267,
+        "minFrame": 0.998854,
+        "maxFrame": 0.999907,
+        "samples": 120
+      }
+    },
+    {
+      "id": "blur-in",
+      "reference": {
+        "frames": 40,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 40,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.999871,
+        "minFrame": 0.99976,
+        "maxFrame": 1.0,
+        "samples": 40
+      }
+    },
+    {
+      "id": "field",
+      "reference": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.99842,
+        "minFrame": 0.998418,
+        "maxFrame": 0.99842,
+        "samples": 120
+      }
+    },
+    {
+      "id": "select-item",
+      "reference": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.999799,
+        "minFrame": 0.999796,
+        "maxFrame": 0.9998,
+        "samples": 120
+      }
+    },
+    {
+      "id": "select",
+      "reference": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.999319,
+        "minFrame": 0.998746,
+        "maxFrame": 0.999725,
+        "samples": 120
+      }
+    },
+    {
+      "id": "dropdown-menu-item",
+      "reference": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.999836,
+        "minFrame": 0.999835,
+        "maxFrame": 0.999836,
+        "samples": 120
+      }
+    },
+    {
+      "id": "tabs",
+      "reference": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.998834,
+        "minFrame": 0.998719,
+        "maxFrame": 0.999216,
+        "samples": 120
+      }
+    },
+    {
+      "id": "dropdown-menu",
+      "reference": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.999312,
+        "minFrame": 0.998628,
+        "maxFrame": 0.999756,
+        "samples": 120
+      }
+    },
+    {
+      "id": "cursor",
+      "reference": {
+        "frames": 140,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 140,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.999708,
+        "minFrame": 0.999492,
+        "maxFrame": 0.999939,
+        "samples": 140
+      }
+    },
+    {
+      "id": "toast",
+      "reference": {
+        "frames": 170,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 170,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.999154,
+        "minFrame": 0.99848,
+        "maxFrame": 0.999591,
+        "samples": 170
+      }
+    },
+    {
+      "id": "command-menu-item",
+      "reference": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.999735,
+        "minFrame": 0.999735,
+        "maxFrame": 0.999735,
+        "samples": 120
+      }
+    },
+    {
+      "id": "command-menu",
+      "reference": {
+        "frames": 130,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 130,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.999302,
+        "minFrame": 0.998319,
+        "maxFrame": 1.0,
+        "samples": 130
+      }
+    },
+    {
+      "id": "tooltip",
+      "reference": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.999283,
+        "minFrame": 0.998974,
+        "maxFrame": 0.999659,
+        "samples": 120
+      }
+    },
+    {
+      "id": "progress",
+      "reference": {
+        "frames": 160,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 160,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.9999,
+        "minFrame": 0.99986,
+        "maxFrame": 0.99994,
+        "samples": 160
+      }
+    },
+    {
+      "id": "skeleton-block",
+      "reference": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.999959,
+        "minFrame": 0.999935,
+        "maxFrame": 0.99997,
+        "samples": 120
+      }
+    },
+    {
+      "id": "skeleton",
+      "reference": {
+        "frames": 220,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 220,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.999908,
+        "minFrame": 0.999852,
+        "maxFrame": 0.999932,
+        "samples": 220
+      }
+    },
+    {
+      "id": "slider",
+      "reference": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.999872,
+        "minFrame": 0.999816,
+        "maxFrame": 0.999937,
+        "samples": 120
+      }
+    },
+    {
+      "id": "combobox",
+      "reference": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 120,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.999582,
+        "minFrame": 0.998872,
+        "maxFrame": 0.999907,
+        "samples": 120
+      }
+    },
+    {
+      "id": "popover",
+      "reference": {
+        "frames": 130,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 130,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.999035,
+        "minFrame": 0.99818,
+        "maxFrame": 0.999751,
+        "samples": 130
+      }
+    },
+    {
+      "id": "context-menu",
+      "reference": {
+        "frames": 135,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 135,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.999459,
+        "minFrame": 0.998833,
+        "maxFrame": 0.99973,
+        "samples": 135
+      }
+    },
+    {
+      "id": "toggle-group",
+      "reference": {
+        "frames": 115,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 115,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.999443,
+        "minFrame": 0.999302,
+        "maxFrame": 0.999539,
+        "samples": 115
+      }
+    },
+    {
+      "id": "stepper",
+      "reference": {
+        "frames": 150,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 150,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.99931,
+        "minFrame": 0.999154,
+        "maxFrame": 0.999441,
+        "samples": 150
+      }
+    },
+    {
+      "id": "resizable",
+      "reference": {
+        "frames": 205,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 205,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.999462,
+        "minFrame": 0.997819,
+        "maxFrame": 0.999583,
+        "samples": 205
+      }
+    },
+    {
+      "id": "signup-flow",
+      "reference": {
+        "frames": 380,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 380,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.994937,
+        "minFrame": 0.993563,
+        "maxFrame": 0.999982,
+        "samples": 380
+      }
+    },
+    {
+      "id": "ai-prompt-flow",
+      "reference": {
+        "frames": 230,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 230,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.996611,
+        "minFrame": 0.99098,
+        "maxFrame": 0.999498,
+        "samples": 230
+      }
+    },
+    {
+      "id": "checkout-flow",
+      "reference": {
+        "frames": 320,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 320,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.995224,
+        "minFrame": 0.993993,
+        "maxFrame": 0.999976,
+        "samples": 320
+      }
+    },
+    {
+      "id": "onboarding-stepper-flow",
+      "reference": {
+        "frames": 175,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 175,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.998553,
+        "minFrame": 0.998032,
+        "maxFrame": 0.999074,
+        "samples": 175
+      }
+    },
+    {
+      "id": "settings-toggle-flow",
+      "reference": {
+        "frames": 320,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 320,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.995839,
+        "minFrame": 0.992329,
+        "maxFrame": 0.999973,
+        "samples": 320
+      }
+    },
+    {
+      "id": "message-bubble",
+      "reference": {
+        "frames": 90,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 90,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.999329,
+        "minFrame": 0.998966,
+        "maxFrame": 1.0,
+        "samples": 90
+      }
+    },
+    {
+      "id": "typing-indicator",
+      "reference": {
+        "frames": 90,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 90,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.999956,
+        "minFrame": 0.999933,
+        "maxFrame": 0.999969,
+        "samples": 90
+      }
+    },
+    {
+      "id": "chat-flow",
+      "reference": {
+        "frames": 360,
+        "width": 432,
+        "height": 768,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 360,
+        "width": 432,
+        "height": 768,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.995386,
+        "minFrame": 0.993451,
+        "maxFrame": 0.997179,
+        "samples": 360
+      }
+    },
+    {
+      "id": "telegram-chat-flow",
+      "reference": {
+        "frames": 360,
+        "width": 432,
+        "height": 768,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 360,
+        "width": 432,
+        "height": 768,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.993087,
+        "minFrame": 0.989391,
+        "maxFrame": 0.99711,
+        "samples": 360
+      }
+    },
+    {
+      "id": "imessage-chat-flow",
+      "reference": {
+        "frames": 360,
+        "width": 432,
+        "height": 768,
+        "fps": "30/1"
+      },
+      "candidate": {
+        "frames": 360,
+        "width": 432,
+        "height": 768,
+        "fps": "30/1"
+      },
+      "ssim": {
+        "all": 0.995754,
+        "minFrame": 0.991578,
+        "maxFrame": 0.998718,
+        "samples": 360
+      }
+    }
+  ]
+}

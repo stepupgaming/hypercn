@@ -1,0 +1,471 @@
+{
+  "items": 16,
+  "samples": 48,
+  "failures": [],
+  "rows": [
+    {
+      "id": "github-sponsors",
+      "samples": [
+        {
+          "frame": 0,
+          "hashes": [
+            "ee984b1c0f60a5c82a834d0e77608238af292afa57f66fad869b752e579a3ac4",
+            "ee984b1c0f60a5c82a834d0e77608238af292afa57f66fad869b752e579a3ac4"
+          ],
+          "match": true
+        },
+        {
+          "frame": 135,
+          "hashes": [
+            "bea566d0e8206263b8beb8df50117c7d889cd87d768433db1932036263feba96",
+            "bea566d0e8206263b8beb8df50117c7d889cd87d768433db1932036263feba96"
+          ],
+          "match": true
+        },
+        {
+          "frame": 269,
+          "hashes": [
+            "e6e34499c8c6fc3f779c10e0e5d1f09305ce0436ef2d43aa66696f79f58ec8bc",
+            "e6e34499c8c6fc3f779c10e0e5d1f09305ce0436ef2d43aa66696f79f58ec8bc"
+          ],
+          "match": true
+        }
+      ]
+    },
+    {
+      "id": "github-stars",
+      "samples": [
+        {
+          "frame": 0,
+          "hashes": [
+            "bc1a22fcef779c8d700238db9f68b8e57e7c8b6a46b52a147e995f54878c660c",
+            "bc1a22fcef779c8d700238db9f68b8e57e7c8b6a46b52a147e995f54878c660c"
+          ],
+          "match": true
+        },
+        {
+          "frame": 60,
+          "hashes": [
+            "35affc476109076bdcef87ec13a614ed0e3bc7c2d2f1b52c1b7c6e3239abf99c",
+            "35affc476109076bdcef87ec13a614ed0e3bc7c2d2f1b52c1b7c6e3239abf99c"
+          ],
+          "match": true
+        },
+        {
+          "frame": 119,
+          "hashes": [
+            "5eb56b6183456cbcb812d6062fd8c724880cdd40f76fe9aa1c093913410e19bc",
+            "5eb56b6183456cbcb812d6062fd8c724880cdd40f76fe9aa1c093913410e19bc"
+          ],
+          "match": true
+        }
+      ]
+    },
+    {
+      "id": "shader-dithering",
+      "samples": [
+        {
+          "frame": 0,
+          "hashes": [
+            "760dc30aac90316d294255f9bee5815e8dd5a4fa708d26fabbd4a6d5dec5c6bb",
+            "760dc30aac90316d294255f9bee5815e8dd5a4fa708d26fabbd4a6d5dec5c6bb"
+          ],
+          "match": true
+        },
+        {
+          "frame": 75,
+          "hashes": [
+            "2e3fcc5e74713e890ab98fa18761c601777459aed48d16fd4521e2915386b321",
+            "2e3fcc5e74713e890ab98fa18761c601777459aed48d16fd4521e2915386b321"
+          ],
+          "match": true
+        },
+        {
+          "frame": 149,
+          "hashes": [
+            "2e574ef07d5806cc058bddbe0454b116fbb8a0ff2908dffc7c19383b7110c443",
+            "2e574ef07d5806cc058bddbe0454b116fbb8a0ff2908dffc7c19383b7110c443"
+          ],
+          "match": true
+        }
+      ]
+    },
+    {
+      "id": "shader-smoke-ring",
+      "samples": [
+        {
+          "frame": 0,
+          "hashes": [
+            "65dbbe2367a314fa00d8fc17135a1d672aa77480b4cc7094585f8ec0ca635f04",
+            "65dbbe2367a314fa00d8fc17135a1d672aa77480b4cc7094585f8ec0ca635f04"
+          ],
+          "match": true
+        },
+        {
+          "frame": 75,
+          "hashes": [
+            "2f786d71924910b1afa8cbd34dd363ca7e81688b3989b03a2f3a57bd13261e8d",
+            "2f786d71924910b1afa8cbd34dd363ca7e81688b3989b03a2f3a57bd13261e8d"
+          ],
+          "match": true
+        },
+        {
+          "frame": 149,
+          "hashes": [
+            "89fb684ca897e2300c4e67b4ff4c49572bd5a2c9b6d843bc99c420366376ae99",
+            "89fb684ca897e2300c4e67b4ff4c49572bd5a2c9b6d843bc99c420366376ae99"
+          ],
+          "match": true
+        }
+      ]
+    },
+    {
+      "id": "trans-dither-dissolve",
+      "samples": [
+        {
+          "frame": 0,
+          "hashes": [
+            "80068b0af2a0ffecd9759a91c87c8cc15a6b4152adaabce5a2b3a213e5ba7677",
+            "80068b0af2a0ffecd9759a91c87c8cc15a6b4152adaabce5a2b3a213e5ba7677"
+          ],
+          "match": true
+        },
+        {
+          "frame": 30,
+          "hashes": [
+            "31f6d697ba368db5ccee2326a829b0107764f0f3206bb7a1b75c9f148cb10741",
+            "31f6d697ba368db5ccee2326a829b0107764f0f3206bb7a1b75c9f148cb10741"
+          ],
+          "match": true
+        },
+        {
+          "frame": 59,
+          "hashes": [
+            "85d341c8d0de16d1986e8695b69d49eb613234b3b3b232dfc28746012e2c7736",
+            "85d341c8d0de16d1986e8695b69d49eb613234b3b3b232dfc28746012e2c7736"
+          ],
+          "match": true
+        }
+      ]
+    },
+    {
+      "id": "trans-focus-pull",
+      "samples": [
+        {
+          "frame": 0,
+          "hashes": [
+            "80068b0af2a0ffecd9759a91c87c8cc15a6b4152adaabce5a2b3a213e5ba7677",
+            "80068b0af2a0ffecd9759a91c87c8cc15a6b4152adaabce5a2b3a213e5ba7677"
+          ],
+          "match": true
+        },
+        {
+          "frame": 30,
+          "hashes": [
+            "f402fb5a7b3ec104aae38b5db979b724f8d18d49c563743c3919daaa355901b6",
+            "f402fb5a7b3ec104aae38b5db979b724f8d18d49c563743c3919daaa355901b6"
+          ],
+          "match": true
+        },
+        {
+          "frame": 59,
+          "hashes": [
+            "85d341c8d0de16d1986e8695b69d49eb613234b3b3b232dfc28746012e2c7736",
+            "85d341c8d0de16d1986e8695b69d49eb613234b3b3b232dfc28746012e2c7736"
+          ],
+          "match": true
+        }
+      ]
+    },
+    {
+      "id": "trans-grain-dissolve",
+      "samples": [
+        {
+          "frame": 0,
+          "hashes": [
+            "80068b0af2a0ffecd9759a91c87c8cc15a6b4152adaabce5a2b3a213e5ba7677",
+            "80068b0af2a0ffecd9759a91c87c8cc15a6b4152adaabce5a2b3a213e5ba7677"
+          ],
+          "match": true
+        },
+        {
+          "frame": 30,
+          "hashes": [
+            "960d99de9b2e5a866f56ce970e28f61f6cab5a9e0d22b7eab8b96a6e93d035e1",
+            "960d99de9b2e5a866f56ce970e28f61f6cab5a9e0d22b7eab8b96a6e93d035e1"
+          ],
+          "match": true
+        },
+        {
+          "frame": 59,
+          "hashes": [
+            "85d341c8d0de16d1986e8695b69d49eb613234b3b3b232dfc28746012e2c7736",
+            "85d341c8d0de16d1986e8695b69d49eb613234b3b3b232dfc28746012e2c7736"
+          ],
+          "match": true
+        }
+      ]
+    },
+    {
+      "id": "trans-perlin-dissolve",
+      "samples": [
+        {
+          "frame": 0,
+          "hashes": [
+            "80068b0af2a0ffecd9759a91c87c8cc15a6b4152adaabce5a2b3a213e5ba7677",
+            "80068b0af2a0ffecd9759a91c87c8cc15a6b4152adaabce5a2b3a213e5ba7677"
+          ],
+          "match": true
+        },
+        {
+          "frame": 30,
+          "hashes": [
+            "744a8a0adc8a5fc9f55b30eb6f20cfbe98611d7de5f02e2ef6c3916162e388ed",
+            "744a8a0adc8a5fc9f55b30eb6f20cfbe98611d7de5f02e2ef6c3916162e388ed"
+          ],
+          "match": true
+        },
+        {
+          "frame": 59,
+          "hashes": [
+            "85d341c8d0de16d1986e8695b69d49eb613234b3b3b232dfc28746012e2c7736",
+            "85d341c8d0de16d1986e8695b69d49eb613234b3b3b232dfc28746012e2c7736"
+          ],
+          "match": true
+        }
+      ]
+    },
+    {
+      "id": "trans-push-through",
+      "samples": [
+        {
+          "frame": 0,
+          "hashes": [
+            "80068b0af2a0ffecd9759a91c87c8cc15a6b4152adaabce5a2b3a213e5ba7677",
+            "80068b0af2a0ffecd9759a91c87c8cc15a6b4152adaabce5a2b3a213e5ba7677"
+          ],
+          "match": true
+        },
+        {
+          "frame": 30,
+          "hashes": [
+            "37af83ab90e7fc5ff28a3de0df4693ed1e9301a7e9b3e380e21704c62891ca95",
+            "37af83ab90e7fc5ff28a3de0df4693ed1e9301a7e9b3e380e21704c62891ca95"
+          ],
+          "match": true
+        },
+        {
+          "frame": 59,
+          "hashes": [
+            "85d341c8d0de16d1986e8695b69d49eb613234b3b3b232dfc28746012e2c7736",
+            "85d341c8d0de16d1986e8695b69d49eb613234b3b3b232dfc28746012e2c7736"
+          ],
+          "match": true
+        }
+      ]
+    },
+    {
+      "id": "trans-ripple-zoom",
+      "samples": [
+        {
+          "frame": 0,
+          "hashes": [
+            "80068b0af2a0ffecd9759a91c87c8cc15a6b4152adaabce5a2b3a213e5ba7677",
+            "80068b0af2a0ffecd9759a91c87c8cc15a6b4152adaabce5a2b3a213e5ba7677"
+          ],
+          "match": true
+        },
+        {
+          "frame": 30,
+          "hashes": [
+            "e95b56fbd728e045e5d56463e45a4981ac904730731762e45b146c87d1b4ceac",
+            "e95b56fbd728e045e5d56463e45a4981ac904730731762e45b146c87d1b4ceac"
+          ],
+          "match": true
+        },
+        {
+          "frame": 59,
+          "hashes": [
+            "85d341c8d0de16d1986e8695b69d49eb613234b3b3b232dfc28746012e2c7736",
+            "85d341c8d0de16d1986e8695b69d49eb613234b3b3b232dfc28746012e2c7736"
+          ],
+          "match": true
+        }
+      ]
+    },
+    {
+      "id": "trans-smoke-dissolve",
+      "samples": [
+        {
+          "frame": 0,
+          "hashes": [
+            "80068b0af2a0ffecd9759a91c87c8cc15a6b4152adaabce5a2b3a213e5ba7677",
+            "80068b0af2a0ffecd9759a91c87c8cc15a6b4152adaabce5a2b3a213e5ba7677"
+          ],
+          "match": true
+        },
+        {
+          "frame": 30,
+          "hashes": [
+            "8a70addbac095247e88196a872e39b111f17cdef087565a8c38a03f96f94a8fd",
+            "8a70addbac095247e88196a872e39b111f17cdef087565a8c38a03f96f94a8fd"
+          ],
+          "match": true
+        },
+        {
+          "frame": 59,
+          "hashes": [
+            "85d341c8d0de16d1986e8695b69d49eb613234b3b3b232dfc28746012e2c7736",
+            "85d341c8d0de16d1986e8695b69d49eb613234b3b3b232dfc28746012e2c7736"
+          ],
+          "match": true
+        }
+      ]
+    },
+    {
+      "id": "trans-swirl-dissolve",
+      "samples": [
+        {
+          "frame": 0,
+          "hashes": [
+            "80068b0af2a0ffecd9759a91c87c8cc15a6b4152adaabce5a2b3a213e5ba7677",
+            "80068b0af2a0ffecd9759a91c87c8cc15a6b4152adaabce5a2b3a213e5ba7677"
+          ],
+          "match": true
+        },
+        {
+          "frame": 30,
+          "hashes": [
+            "f7ea1cc2c40f099aa868f0043c1a23e8ca4cf3e962e5ffad68f09d3b5f8a7a99",
+            "f7ea1cc2c40f099aa868f0043c1a23e8ca4cf3e962e5ffad68f09d3b5f8a7a99"
+          ],
+          "match": true
+        },
+        {
+          "frame": 59,
+          "hashes": [
+            "85d341c8d0de16d1986e8695b69d49eb613234b3b3b232dfc28746012e2c7736",
+            "85d341c8d0de16d1986e8695b69d49eb613234b3b3b232dfc28746012e2c7736"
+          ],
+          "match": true
+        }
+      ]
+    },
+    {
+      "id": "trans-warp-dissolve",
+      "samples": [
+        {
+          "frame": 0,
+          "hashes": [
+            "80068b0af2a0ffecd9759a91c87c8cc15a6b4152adaabce5a2b3a213e5ba7677",
+            "80068b0af2a0ffecd9759a91c87c8cc15a6b4152adaabce5a2b3a213e5ba7677"
+          ],
+          "match": true
+        },
+        {
+          "frame": 30,
+          "hashes": [
+            "bed840f6bf5e98794ebec1759bff84c221ee4bd0909fd6d9f8d6396f8476abb8",
+            "bed840f6bf5e98794ebec1759bff84c221ee4bd0909fd6d9f8d6396f8476abb8"
+          ],
+          "match": true
+        },
+        {
+          "frame": 59,
+          "hashes": [
+            "85d341c8d0de16d1986e8695b69d49eb613234b3b3b232dfc28746012e2c7736",
+            "85d341c8d0de16d1986e8695b69d49eb613234b3b3b232dfc28746012e2c7736"
+          ],
+          "match": true
+        }
+      ]
+    },
+    {
+      "id": "trans-wave-wipe",
+      "samples": [
+        {
+          "frame": 0,
+          "hashes": [
+            "80068b0af2a0ffecd9759a91c87c8cc15a6b4152adaabce5a2b3a213e5ba7677",
+            "80068b0af2a0ffecd9759a91c87c8cc15a6b4152adaabce5a2b3a213e5ba7677"
+          ],
+          "match": true
+        },
+        {
+          "frame": 30,
+          "hashes": [
+            "7cb8127eb1687f8f13f46bb81ea0dfaf17bb444aae559aca338fb24d24028af9",
+            "7cb8127eb1687f8f13f46bb81ea0dfaf17bb444aae559aca338fb24d24028af9"
+          ],
+          "match": true
+        },
+        {
+          "frame": 59,
+          "hashes": [
+            "85d341c8d0de16d1986e8695b69d49eb613234b3b3b232dfc28746012e2c7736",
+            "85d341c8d0de16d1986e8695b69d49eb613234b3b3b232dfc28746012e2c7736"
+          ],
+          "match": true
+        }
+      ]
+    },
+    {
+      "id": "trans-whip-pan",
+      "samples": [
+        {
+          "frame": 0,
+          "hashes": [
+            "80068b0af2a0ffecd9759a91c87c8cc15a6b4152adaabce5a2b3a213e5ba7677",
+            "80068b0af2a0ffecd9759a91c87c8cc15a6b4152adaabce5a2b3a213e5ba7677"
+          ],
+          "match": true
+        },
+        {
+          "frame": 30,
+          "hashes": [
+            "10c0997c3fb32165d4e1a8481c46dc7f304ab6133508c8890a7d471fc00d087d",
+            "10c0997c3fb32165d4e1a8481c46dc7f304ab6133508c8890a7d471fc00d087d"
+          ],
+          "match": true
+        },
+        {
+          "frame": 59,
+          "hashes": [
+            "85d341c8d0de16d1986e8695b69d49eb613234b3b3b232dfc28746012e2c7736",
+            "85d341c8d0de16d1986e8695b69d49eb613234b3b3b232dfc28746012e2c7736"
+          ],
+          "match": true
+        }
+      ]
+    },
+    {
+      "id": "trans-zoom-blur",
+      "samples": [
+        {
+          "frame": 0,
+          "hashes": [
+            "80068b0af2a0ffecd9759a91c87c8cc15a6b4152adaabce5a2b3a213e5ba7677",
+            "80068b0af2a0ffecd9759a91c87c8cc15a6b4152adaabce5a2b3a213e5ba7677"
+          ],
+          "match": true
+        },
+        {
+          "frame": 30,
+          "hashes": [
+            "c8507aa015c4debd9a515d8077eb752f6ec57c78973e3b3c768ba01a2c78ce65",
+            "c8507aa015c4debd9a515d8077eb752f6ec57c78973e3b3c768ba01a2c78ce65"
+          ],
+          "match": true
+        },
+        {
+          "frame": 59,
+          "hashes": [
+            "85d341c8d0de16d1986e8695b69d49eb613234b3b3b232dfc28746012e2c7736",
+            "85d341c8d0de16d1986e8695b69d49eb613234b3b3b232dfc28746012e2c7736"
+          ],
+          "match": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2161 @@
+{
+  "cliOk": true,
+  "installedIds": 239,
+  "uniqueIds": 239,
+  "expectedIds": 239,
+  "verifiedFiles": 239,
+  "failures": [],
+  "rows": [
+    {
+      "id": "a1-product-demo",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\a1-product-demo\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\a1-product-demo\\index.html",
+      "sourceBytes": 1017577,
+      "installedBytes": 1017629,
+      "sourceSha256": "ced2401ee5b2bd7f7aa13eddd98bdef9b32d518a961ab0ec76932ab968ceb649",
+      "match": true
+    },
+    {
+      "id": "accordion",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\accordion\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\accordion\\index.html",
+      "sourceBytes": 800343,
+      "installedBytes": 800389,
+      "sourceSha256": "e7e6bacca48cf70f5c45077e93251f043b6c4523c560076ccd1db2e403280781",
+      "match": true
+    },
+    {
+      "id": "ai-prompt-flow",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\ai-prompt-flow\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\ai-prompt-flow\\index.html",
+      "sourceBytes": 826788,
+      "installedBytes": 826839,
+      "sourceSha256": "08fd1ab09d95cfa71e5cfcdbea9e88532993a6126659e258bf86b18ceda53678",
+      "match": true
+    },
+    {
+      "id": "alert-dialog",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\alert-dialog\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\alert-dialog\\index.html",
+      "sourceBytes": 810934,
+      "installedBytes": 810983,
+      "sourceSha256": "3eeb8dc761166650bfeef2abc234db2cc45634d37de872a3caf75842f52ea0f1",
+      "match": true
+    },
+    {
+      "id": "animated-bar-chart",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\animated-bar-chart\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\animated-bar-chart\\index.html",
+      "sourceBytes": 817765,
+      "installedBytes": 817820,
+      "sourceSha256": "ee0ad91c138d1b7e6fb81ef37f23259ed8b082b57f8c316ab295dd51350e62d4",
+      "match": true
+    },
+    {
+      "id": "animated-line-chart",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\animated-line-chart\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\animated-line-chart\\index.html",
+      "sourceBytes": 820104,
+      "installedBytes": 820160,
+      "sourceSha256": "5845bcbb69c2033d43ec2885d1c94a0caa211b7424245d633ee78473e5da8eb4",
+      "match": true
+    },
+    {
+      "id": "backdrop",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\backdrop\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\backdrop\\index.html",
+      "sourceBytes": 870298,
+      "installedBytes": 870343,
+      "sourceSha256": "33eac8725f41e492477e0f5ecabb37118f1ee84c3437683f362c1bf183a2b242",
+      "match": true
+    },
+    {
+      "id": "blur-in",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\blur-in\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\blur-in\\index.html",
+      "sourceBytes": 784196,
+      "installedBytes": 784240,
+      "sourceSha256": "0f6439ff9648067b241b8e00fdf2dd48656d7a23cd505419f9d6e5ab6c300efa",
+      "match": true
+    },
+    {
+      "id": "blur-out-up",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\blur-out-up\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\blur-out-up\\index.html",
+      "sourceBytes": 818553,
+      "installedBytes": 818601,
+      "sourceSha256": "a2963a0d9bca33ef32e491649ad36fbdedf45b79b8a1d384e5b3d2618d19cd70",
+      "match": true
+    },
+    {
+      "id": "bottom-up-letters",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\bottom-up-letters\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\bottom-up-letters\\index.html",
+      "sourceBytes": 817084,
+      "installedBytes": 817138,
+      "sourceSha256": "7507b3afead8da45b7bea1ddf120f0863fda570c7b823d27294f90e2968cb4ed",
+      "match": true
+    },
+    {
+      "id": "button",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\button\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\button\\index.html",
+      "sourceBytes": 803741,
+      "installedBytes": 803784,
+      "sourceSha256": "28319ba109a3046e008483bd02d8c573f46d8a98846b58421e6525476adc9eae",
+      "match": true
+    },
+    {
+      "id": "caret",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\caret\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\caret\\index.html",
+      "sourceBytes": 782588,
+      "installedBytes": 782630,
+      "sourceSha256": "ccf125b120177f7860b3a476ae6792564ef1c5e3202bb89d4a68c9bd5abc91d7",
+      "match": true
+    },
+    {
+      "id": "chat-flow",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\chat-flow\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\chat-flow\\index.html",
+      "sourceBytes": 827006,
+      "installedBytes": 827052,
+      "sourceSha256": "cf0d61c7eef99e638a70b173cc9af09f1fffe90ea9d0a2bee5e1ac9ae6ce5b09",
+      "match": true
+    },
+    {
+      "id": "chat-gpt",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\chat-gpt\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\chat-gpt\\index.html",
+      "sourceBytes": 994922,
+      "installedBytes": 994967,
+      "sourceSha256": "9a0deb81ef5a6ccdc269c7be531c58d1392338e7c883b842decdabb6b3240dd5",
+      "match": true
+    },
+    {
+      "id": "chat-to-preview-layout",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\chat-to-preview-layout\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\chat-to-preview-layout\\index.html",
+      "sourceBytes": 875288,
+      "installedBytes": 875347,
+      "sourceSha256": "f400328b9b4d90f3fc1ed06ebea966c7ff67149cb2e86215e8ccf42ef3123bdb",
+      "match": true
+    },
+    {
+      "id": "checkbox",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\checkbox\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\checkbox\\index.html",
+      "sourceBytes": 799647,
+      "installedBytes": 799692,
+      "sourceSha256": "62be7811dea47ea0e7434148e15d54a2a730fe9fd9e9b9eb7e45e9f78275295b",
+      "match": true
+    },
+    {
+      "id": "checkout-flow",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\checkout-flow\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\checkout-flow\\index.html",
+      "sourceBytes": 844818,
+      "installedBytes": 844868,
+      "sourceSha256": "64ce86b57d91532b3ef4e847fadbaa78408b2205b7fd508bcd2b30c02266766f",
+      "match": true
+    },
+    {
+      "id": "claude-chat",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\claude-chat\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\claude-chat\\index.html",
+      "sourceBytes": 992160,
+      "installedBytes": 992208,
+      "sourceSha256": "168b1e51e937608d3cce0708dc583e5e11d7cf42de7e95f0d0bf08a9f66e0a89",
+      "match": true
+    },
+    {
+      "id": "claude-code",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\claude-code\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\claude-code\\index.html",
+      "sourceBytes": 996936,
+      "installedBytes": 996984,
+      "sourceSha256": "285d444059e7e60f6bbe6abb99f38e5768d61fd7fc516263c28249bf64a83fbb",
+      "match": true
+    },
+    {
+      "id": "combobox",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\combobox\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\combobox\\index.html",
+      "sourceBytes": 810140,
+      "installedBytes": 810185,
+      "sourceSha256": "c028275d341cf9a1ee2b3a0ec4e9be27f981f5576c64a8bebea4dfca277d5011",
+      "match": true
+    },
+    {
+      "id": "command-menu",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\command-menu\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\command-menu\\index.html",
+      "sourceBytes": 810754,
+      "installedBytes": 810803,
+      "sourceSha256": "d698688f2619d8a81e3ac30497a2630112fb2b24bdd0ff43ea5a747fe386e5e4",
+      "match": true
+    },
+    {
+      "id": "command-menu-item",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\command-menu-item\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\command-menu-item\\index.html",
+      "sourceBytes": 796953,
+      "installedBytes": 797007,
+      "sourceSha256": "22e67417c0f940275d741669444b7e4034363942ca74bdc0fc7d61a470d246f2",
+      "match": true
+    },
+    {
+      "id": "confetti",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\confetti\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\confetti\\index.html",
+      "sourceBytes": 872613,
+      "installedBytes": 872658,
+      "sourceSha256": "2d7d224fcb1792579a885817182d1bfd555d783a8583b8bb4dc7d65ad64479ac",
+      "match": true
+    },
+    {
+      "id": "context-menu",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\context-menu\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\context-menu\\index.html",
+      "sourceBytes": 811338,
+      "installedBytes": 811387,
+      "sourceSha256": "b8d4767a350aead33a0a18f44d6a638bf99a9a58abc7c9478de4163f20372a08",
+      "match": true
+    },
+    {
+      "id": "cursor",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\cursor\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\cursor\\index.html",
+      "sourceBytes": 810928,
+      "installedBytes": 810971,
+      "sourceSha256": "cba483977adb6ca0761594e74b0757ac463f8ef7ebc416f6f8a82fcf45695931",
+      "match": true
+    },
+    {
+      "id": "data-flow-pipes",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\data-flow-pipes\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\data-flow-pipes\\index.html",
+      "sourceBytes": 821358,
+      "installedBytes": 821410,
+      "sourceSha256": "ec79197b55141bdab596e9c12d1fe7bfb7f40c5ccdf255d3fba3a01b0f59dbc1",
+      "match": true
+    },
+    {
+      "id": "dialog",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\dialog\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\dialog\\index.html",
+      "sourceBytes": 811886,
+      "installedBytes": 811929,
+      "sourceSha256": "bd9d3a83eb5f206859fe494c9403a6d64c6ae5db18b77846f4f944e7eb81729a",
+      "match": true
+    },
+    {
+      "id": "drawer",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\drawer\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\drawer\\index.html",
+      "sourceBytes": 811629,
+      "installedBytes": 811672,
+      "sourceSha256": "34f056fd062e5e8df1087e4efdd8e46f64a7f1e8e55f071897e1fdefc8d06c8f",
+      "match": true
+    },
+    {
+      "id": "drift",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\drift\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\drift\\index.html",
+      "sourceBytes": 53195,
+      "installedBytes": 53237,
+      "sourceSha256": "43dcc5aecb45e48c96c38a7685a9c27e59c43198c7a4229daac10a587baddf3d",
+      "match": true
+    },
+    {
+      "id": "dropdown-menu",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\dropdown-menu\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\dropdown-menu\\index.html",
+      "sourceBytes": 808390,
+      "installedBytes": 808440,
+      "sourceSha256": "ecbcf14d735e8ceb88757bff9672e8f629f9a75c8316ad0ebdb9a3e181dcdf7e",
+      "match": true
+    },
+    {
+      "id": "dropdown-menu-item",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\dropdown-menu-item\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\dropdown-menu-item\\index.html",
+      "sourceBytes": 793682,
+      "installedBytes": 793737,
+      "sourceSha256": "4def5dec595a413c95dd178ba916e6d0ef492d436c130319fe0a4c1ba662f45e",
+      "match": true
+    },
+    {
+      "id": "dynamic-grid",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\dynamic-grid\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\dynamic-grid\\index.html",
+      "sourceBytes": 814943,
+      "installedBytes": 814992,
+      "sourceSha256": "112ab73fb58b925f697a9c8dedf34b8ae65be7af9ba68c9e0009f0ff1f65141f",
+      "match": true
+    },
+    {
+      "id": "ecosystem-constellation",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\ecosystem-constellation\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\ecosystem-constellation\\index.html",
+      "sourceBytes": 886008,
+      "installedBytes": 886068,
+      "sourceSha256": "716a9ef095fd4abda3b920973170e18823331364a13ebe364bdcc607260d3c87",
+      "match": true
+    },
+    {
+      "id": "fade-through",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\fade-through\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\fade-through\\index.html",
+      "sourceBytes": 873196,
+      "installedBytes": 873245,
+      "sourceSha256": "30f4fb390e1b4d66c197c85f349438bfd3d3facaa6a7f0215192720a8298618b",
+      "match": true
+    },
+    {
+      "id": "field",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\field\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\field\\index.html",
+      "sourceBytes": 782946,
+      "installedBytes": 782988,
+      "sourceSha256": "b3fb983a9ef9dc9935f90d43f50c67e372db96c6ca35935eb0b75d507cacfc2f",
+      "match": true
+    },
+    {
+      "id": "focus-blur-resolve",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\focus-blur-resolve\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\focus-blur-resolve\\index.html",
+      "sourceBytes": 871975,
+      "installedBytes": 872030,
+      "sourceSha256": "53edd44b6b0e02ce312633da280333a067d28df6da63068d2e7ef50ad9cf495c",
+      "match": true
+    },
+    {
+      "id": "github-sponsors",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\github-sponsors\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\github-sponsors\\index.html",
+      "sourceBytes": 4105710,
+      "installedBytes": 4105762,
+      "sourceSha256": "a07b5b044b57b1e86a3e2ff76f8d87d7815216b93288628262f5720055f94e45",
+      "match": true
+    },
+    {
+      "id": "github-stars",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\github-stars\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\github-stars\\index.html",
+      "sourceBytes": 13899838,
+      "installedBytes": 13899887,
+      "sourceSha256": "dd6e0fdc062654f02a50f63e981695ecdae26102eb0974f9ffac7971036050ee",
+      "match": true
+    },
+    {
+      "id": "glass-code-block",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\glass-code-block\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\glass-code-block\\index.html",
+      "sourceBytes": 875918,
+      "installedBytes": 875971,
+      "sourceSha256": "9a9654e30535f295183c8907a803d4a8b512c2020fc8c2ed132b3ecb060be58b",
+      "match": true
+    },
+    {
+      "id": "glass-code-walk",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\glass-code-walk\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\glass-code-walk\\index.html",
+      "sourceBytes": 881336,
+      "installedBytes": 881388,
+      "sourceSha256": "cab35057f0d8d87a59833ef0e4e252f6d2d161f5119b83b693e40ad171cfb20a",
+      "match": true
+    },
+    {
+      "id": "icon-activity",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-activity\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-activity\\index.html",
+      "sourceBytes": 872484,
+      "installedBytes": 872534,
+      "sourceSha256": "9071788b2efe8ab71f329defd0770f3852e0704939df7c64584b56a8b62bcbc6",
+      "match": true
+    },
+    {
+      "id": "icon-alert-triangle",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-alert-triangle\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-alert-triangle\\index.html",
+      "sourceBytes": 874301,
+      "installedBytes": 874357,
+      "sourceSha256": "f01817536c2ab13ced27fb0b6809b7db3a30de186d82e537189e7ae6dd34ad7b",
+      "match": true
+    },
+    {
+      "id": "icon-arrow-down",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-arrow-down\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-arrow-down\\index.html",
+      "sourceBytes": 873399,
+      "installedBytes": 873451,
+      "sourceSha256": "8864879fe4dc4d929ddd80f9995d308018618bcb80e057ba7f8b823c45b210f5",
+      "match": true
+    },
+    {
+      "id": "icon-arrow-left",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-arrow-left\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-arrow-left\\index.html",
+      "sourceBytes": 873400,
+      "installedBytes": 873452,
+      "sourceSha256": "4fae48e973052d24cc931a81d0e9a709b556be4586cd3b155d4aa492a7c02627",
+      "match": true
+    },
+    {
+      "id": "icon-arrow-right",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-arrow-right\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-arrow-right\\index.html",
+      "sourceBytes": 873415,
+      "installedBytes": 873468,
+      "sourceSha256": "bac6acd9d697c98dec416806e65c78b4d6943ea94f84124d5571689222ce29d2",
+      "match": true
+    },
+    {
+      "id": "icon-arrow-up",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-arrow-up\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-arrow-up\\index.html",
+      "sourceBytes": 873365,
+      "installedBytes": 873415,
+      "sourceSha256": "4eb22b9d9959a574fe62a8a372ea6b9d57be1cde3a39c1475f70d69e52206973",
+      "match": true
+    },
+    {
+      "id": "icon-at-sign",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-at-sign\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-at-sign\\index.html",
+      "sourceBytes": 873489,
+      "installedBytes": 873538,
+      "sourceSha256": "470e853505238604a8dd704498301e5ca1b8f6713f863f9ae49480f468a796f1",
+      "match": true
+    },
+    {
+      "id": "icon-award",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-award\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-award\\index.html",
+      "sourceBytes": 873751,
+      "installedBytes": 873798,
+      "sourceSha256": "945e734e4edaec4f7c45b6e6585246722d8edb85ccd00e508e0ee7c86fda8b67",
+      "match": true
+    },
+    {
+      "id": "icon-bar-chart-3",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-bar-chart-3\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-bar-chart-3\\index.html",
+      "sourceBytes": 873173,
+      "installedBytes": 873226,
+      "sourceSha256": "1c61e8e45828adec8fe01d050ffca419794389ab439290ce7b1ea2ee5bed276f",
+      "match": true
+    },
+    {
+      "id": "icon-bell",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-bell\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-bell\\index.html",
+      "sourceBytes": 873205,
+      "installedBytes": 873251,
+      "sourceSha256": "9baa5ff478d5df6bca9f3a20efbd167cc3383cae5bb36171d2248adbbca8009c",
+      "match": true
+    },
+    {
+      "id": "icon-bookmark",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-bookmark\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-bookmark\\index.html",
+      "sourceBytes": 872611,
+      "installedBytes": 872661,
+      "sourceSha256": "826a1ab746b665c7492079cb5d98d48c7b950b3ff21a6dda9070582080c3af4f",
+      "match": true
+    },
+    {
+      "id": "icon-calendar",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-calendar\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-calendar\\index.html",
+      "sourceBytes": 874911,
+      "installedBytes": 874961,
+      "sourceSha256": "3bc74fa9ae44a3c5fca51a5a87a627626c6912b0833ac8813b456afd71612cd6",
+      "match": true
+    },
+    {
+      "id": "icon-camera",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-camera\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-camera\\index.html",
+      "sourceBytes": 873538,
+      "installedBytes": 873586,
+      "sourceSha256": "ee586113e8f3b63a6633a50b26fa6415179a6a629ffaafb0f59e959392c47bba",
+      "match": true
+    },
+    {
+      "id": "icon-check",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-check\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-check\\index.html",
+      "sourceBytes": 872223,
+      "installedBytes": 872270,
+      "sourceSha256": "0216a90ca01e11df1bc0dc71846609d8da0d929695ee99353053d88d90bfe6a6",
+      "match": true
+    },
+    {
+      "id": "icon-check-circle",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-check-circle\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-check-circle\\index.html",
+      "sourceBytes": 873207,
+      "installedBytes": 873261,
+      "sourceSha256": "99677848e47533a9c9fc9bdd715f1e78bbb151950ad540b0ea144f3e7042dbe2",
+      "match": true
+    },
+    {
+      "id": "icon-chevron-down",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-chevron-down\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-chevron-down\\index.html",
+      "sourceBytes": 872243,
+      "installedBytes": 872297,
+      "sourceSha256": "7b38be0fa980ba615ce39e8839351244d1acd890c28e7f4ffa7c2a10aabfc685",
+      "match": true
+    },
+    {
+      "id": "icon-chevron-left",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-chevron-left\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-chevron-left\\index.html",
+      "sourceBytes": 872246,
+      "installedBytes": 872300,
+      "sourceSha256": "3b2df434487fdfcecc0ded04e380b51e9b00d1414914e37c94b548b8e390a759",
+      "match": true
+    },
+    {
+      "id": "icon-chevron-right",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-chevron-right\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-chevron-right\\index.html",
+      "sourceBytes": 872260,
+      "installedBytes": 872315,
+      "sourceSha256": "fd64fcfdb8bb7deffc075647f1c11c3bd0efcda72ad1a0160d506532f5104301",
+      "match": true
+    },
+    {
+      "id": "icon-chevron-up",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-chevron-up\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-chevron-up\\index.html",
+      "sourceBytes": 872212,
+      "installedBytes": 872264,
+      "sourceSha256": "c91cf7468397b2e735c4b6a00e306fd749e48cb1d169979bb3d9c3feaef5da79",
+      "match": true
+    },
+    {
+      "id": "icon-clock",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-clock\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-clock\\index.html",
+      "sourceBytes": 873811,
+      "installedBytes": 873858,
+      "sourceSha256": "fc32bfb86ced56ce18a66f3130cd9e0735a0512dc6db702eeb4e3fb1ab688a2a",
+      "match": true
+    },
+    {
+      "id": "icon-cloud",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-cloud\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-cloud\\index.html",
+      "sourceBytes": 872186,
+      "installedBytes": 872233,
+      "sourceSha256": "34566348cc4bb2edf38213f33dc18e43d06106ffe077a1565394122325a35c45",
+      "match": true
+    },
+    {
+      "id": "icon-code",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-code\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-code\\index.html",
+      "sourceBytes": 873020,
+      "installedBytes": 873066,
+      "sourceSha256": "2a710391d1da46340b26525e3f957a21c1b76ea64fc8bbf1e177d955912669e2",
+      "match": true
+    },
+    {
+      "id": "icon-copy",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-copy\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-copy\\index.html",
+      "sourceBytes": 873280,
+      "installedBytes": 873326,
+      "sourceSha256": "43d39585fd9ab5d6a12f159a9b5c92490076dad9a570ec741e5340ba754ff622",
+      "match": true
+    },
+    {
+      "id": "icon-credit-card",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-credit-card\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-credit-card\\index.html",
+      "sourceBytes": 873248,
+      "installedBytes": 873301,
+      "sourceSha256": "55d83fc8a479b0f8b8db0c8e8b0a604ce8a7ff4ea4bec65b12a898835abdbf50",
+      "match": true
+    },
+    {
+      "id": "icon-crown",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-crown\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-crown\\index.html",
+      "sourceBytes": 874235,
+      "installedBytes": 874282,
+      "sourceSha256": "887fd1517b3d745fe699e9dcab3bc2f1fdfa592951e0133ae1df405794ef6543",
+      "match": true
+    },
+    {
+      "id": "icon-database",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-database\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-database\\index.html",
+      "sourceBytes": 874376,
+      "installedBytes": 874426,
+      "sourceSha256": "6a0ab2d031d57cf87c34131160cf4d84f5c2b1bf308eb8639691e124c9b671ac",
+      "match": true
+    },
+    {
+      "id": "icon-dollar-sign",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-dollar-sign\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-dollar-sign\\index.html",
+      "sourceBytes": 873366,
+      "installedBytes": 873419,
+      "sourceSha256": "40f90ce3c507be6e7c9c48f817621b7b86be81b89093e94f344522fbfb4456ca",
+      "match": true
+    },
+    {
+      "id": "icon-download",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-download\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-download\\index.html",
+      "sourceBytes": 874374,
+      "installedBytes": 874424,
+      "sourceSha256": "85525422af495fefc7b248a3145042215c9d534110bab52bbd8e35d7f7c0baac",
+      "match": true
+    },
+    {
+      "id": "icon-external-link",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-external-link\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-external-link\\index.html",
+      "sourceBytes": 874309,
+      "installedBytes": 874364,
+      "sourceSha256": "2f2313814223b4c4a4f5ab6c99be1934843e52d2ac525e0ed0418e25ee152f2a",
+      "match": true
+    },
+    {
+      "id": "icon-eye",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-eye\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-eye\\index.html",
+      "sourceBytes": 873638,
+      "installedBytes": 873683,
+      "sourceSha256": "9f4a1a87a041ba797a16e78579cbdbbd3de7eef05c3756a8da124ad99dd6ea70",
+      "match": true
+    },
+    {
+      "id": "icon-eye-off",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-eye-off\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-eye-off\\index.html",
+      "sourceBytes": 873902,
+      "installedBytes": 873951,
+      "sourceSha256": "8f7e077a6cc2461d30d84b10292080a9addecaee8366b795beab39adb96937dd",
+      "match": true
+    },
+    {
+      "id": "icon-file-text",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-file-text\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-file-text\\index.html",
+      "sourceBytes": 875090,
+      "installedBytes": 875141,
+      "sourceSha256": "0084b51db06569949d0625a721b392700dcad350067909bab38b9227cfe6a3f0",
+      "match": true
+    },
+    {
+      "id": "icon-filter",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-filter\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-filter\\index.html",
+      "sourceBytes": 872598,
+      "installedBytes": 872646,
+      "sourceSha256": "2e991ca1e51690ded1276148af43786b05bead1b1b286424d79985905c3078ae",
+      "match": true
+    },
+    {
+      "id": "icon-flame",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-flame\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-flame\\index.html",
+      "sourceBytes": 872982,
+      "installedBytes": 873029,
+      "sourceSha256": "43ecae32b9814935e8f505df0a8a944dce53f2219da5746eea9a0377afb9d7b7",
+      "match": true
+    },
+    {
+      "id": "icon-folder",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-folder\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-folder\\index.html",
+      "sourceBytes": 872394,
+      "installedBytes": 872442,
+      "sourceSha256": "d7ec8918f56858f0b72efa08607527c079df1569ba5f1c1c9fb5c5d0d446ea59",
+      "match": true
+    },
+    {
+      "id": "icon-gem",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-gem\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-gem\\index.html",
+      "sourceBytes": 874561,
+      "installedBytes": 874606,
+      "sourceSha256": "c391ea9e766f76c7342178c4c6435da0e19b09de180c1104cf9606cc7b615d06",
+      "match": true
+    },
+    {
+      "id": "icon-gift",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-gift\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-gift\\index.html",
+      "sourceBytes": 875523,
+      "installedBytes": 875569,
+      "sourceSha256": "a433306a47d5417e1d8564f6237f8472a39c520aafc5f9396329e8e949962d2b",
+      "match": true
+    },
+    {
+      "id": "icon-globe",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-globe\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-globe\\index.html",
+      "sourceBytes": 873686,
+      "installedBytes": 873733,
+      "sourceSha256": "a36ea2d52a1de70ea60fadc2aeb9762a326360d79ddfa4c1997fc59eb9c30d99",
+      "match": true
+    },
+    {
+      "id": "icon-heart",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-heart\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-heart\\index.html",
+      "sourceBytes": 872502,
+      "installedBytes": 872549,
+      "sourceSha256": "34c20f2a0df04de3f8fc15b0ec651192e3de34edfb413eb12cfa1beeffa3ee79",
+      "match": true
+    },
+    {
+      "id": "icon-help-circle",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-help-circle\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-help-circle\\index.html",
+      "sourceBytes": 874051,
+      "installedBytes": 874104,
+      "sourceSha256": "2d00a8337b622d221a441763b2b9a0df207444a7728c7c125e8a0ddafe6331bc",
+      "match": true
+    },
+    {
+      "id": "icon-home",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-home\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-home\\index.html",
+      "sourceBytes": 872981,
+      "installedBytes": 873027,
+      "sourceSha256": "2a0bec8a0c8200fa308118d11b898a24e6111ae6e606de31691fd27fef7cbb5b",
+      "match": true
+    },
+    {
+      "id": "icon-image",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-image\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-image\\index.html",
+      "sourceBytes": 874442,
+      "installedBytes": 874489,
+      "sourceSha256": "7894131799fddcef2f3f31cc74d3afb5637f9ea6c1030cd7642deab77a4fbb5e",
+      "match": true
+    },
+    {
+      "id": "icon-inbox",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-inbox\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-inbox\\index.html",
+      "sourceBytes": 873417,
+      "installedBytes": 873464,
+      "sourceSha256": "c688706622f54860f1cc286dd953efabb23d3d4908c69fefa6dfe2eb26a57573",
+      "match": true
+    },
+    {
+      "id": "icon-info",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-info\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-info\\index.html",
+      "sourceBytes": 873652,
+      "installedBytes": 873698,
+      "sourceSha256": "1e69040f20364dabaaec763c40c4143c63535407e58ac1ef2e38261d9998fff2",
+      "match": true
+    },
+    {
+      "id": "icon-key",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-key\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-key\\index.html",
+      "sourceBytes": 873895,
+      "installedBytes": 873940,
+      "sourceSha256": "b0a41f9217b03a1ae6bce95d7bfcf9b93111c9302b09ecdc18a785e2db4a81c6",
+      "match": true
+    },
+    {
+      "id": "icon-layout-grid",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-layout-grid\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-layout-grid\\index.html",
+      "sourceBytes": 874054,
+      "installedBytes": 874107,
+      "sourceSha256": "bb283ed420004b3cd74277c578274cfbee58914873ea3c691b94937c67a1d89f",
+      "match": true
+    },
+    {
+      "id": "icon-link",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-link\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-link\\index.html",
+      "sourceBytes": 873115,
+      "installedBytes": 873161,
+      "sourceSha256": "2c3ed45628d1803486ce5954e2dd5480341b25b6c9dd31157c1e2529815c5681",
+      "match": true
+    },
+    {
+      "id": "icon-loader",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-loader\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-loader\\index.html",
+      "sourceBytes": 872331,
+      "installedBytes": 872379,
+      "sourceSha256": "7b3f3c6c2124c3065ea24af74e776fdedc1a8bc540b11dc7352d27d5e5461c41",
+      "match": true
+    },
+    {
+      "id": "icon-lock",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-lock\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-lock\\index.html",
+      "sourceBytes": 873465,
+      "installedBytes": 873511,
+      "sourceSha256": "0bcc51b9e19cb0b677115894d929462188769f9e231ce5a1f1cc3450e59fbafa",
+      "match": true
+    },
+    {
+      "id": "icon-log-out",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-log-out\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-log-out\\index.html",
+      "sourceBytes": 873869,
+      "installedBytes": 873918,
+      "sourceSha256": "89da8e953a161b850bc5ffd9944a436b5119fc0a906bd342d83720823613ac08",
+      "match": true
+    },
+    {
+      "id": "icon-mail",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-mail\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-mail\\index.html",
+      "sourceBytes": 873871,
+      "installedBytes": 873917,
+      "sourceSha256": "7c5d184d5862e7e7cadb1814875102c460de7d950bd4ce9bdd5b2c9591fc205d",
+      "match": true
+    },
+    {
+      "id": "icon-maximize",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-maximize\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-maximize\\index.html",
+      "sourceBytes": 873099,
+      "installedBytes": 873149,
+      "sourceSha256": "02b3164f046a0c7915437a22edfc23618c82935fb40a59ac7b03d78236ebfeea",
+      "match": true
+    },
+    {
+      "id": "icon-menu",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-menu\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-menu\\index.html",
+      "sourceBytes": 873133,
+      "installedBytes": 873179,
+      "sourceSha256": "675f1cd4e3cd2f5b34dadd0df3625c48b34bca2401ef09e5dd837fb2d4f7a10f",
+      "match": true
+    },
+    {
+      "id": "icon-message-circle",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-message-circle\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-message-circle\\index.html",
+      "sourceBytes": 872623,
+      "installedBytes": 872679,
+      "sourceSha256": "24d140dcecbfe2a53df206fe07937df6c03b4cd46961c7485c563237d15d3ee8",
+      "match": true
+    },
+    {
+      "id": "icon-mic",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-mic\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-mic\\index.html",
+      "sourceBytes": 874021,
+      "installedBytes": 874066,
+      "sourceSha256": "0b1a02eaaeb0e6d7be9fc518515277b2a8e0d25e243f683a63e2012a211a37ee",
+      "match": true
+    },
+    {
+      "id": "icon-monitor",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-monitor\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-monitor\\index.html",
+      "sourceBytes": 874125,
+      "installedBytes": 874174,
+      "sourceSha256": "748017d35c6c7c79b697e9ebc627713ea073db4e3d8413411b6be3dc63806d21",
+      "match": true
+    },
+    {
+      "id": "icon-moon",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-moon\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-moon\\index.html",
+      "sourceBytes": 872336,
+      "installedBytes": 872382,
+      "sourceSha256": "3f191568473d41e61351c9c31e11fec56bf0dcd82f815a5bcce7a5e00b46275c",
+      "match": true
+    },
+    {
+      "id": "icon-more-horizontal",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-more-horizontal\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-more-horizontal\\index.html",
+      "sourceBytes": 873866,
+      "installedBytes": 873923,
+      "sourceSha256": "64463082b9db12e49d43a6c484d89acf45d4857d9877867e96021e6e79dfa4de",
+      "match": true
+    },
+    {
+      "id": "icon-package",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-package\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-package\\index.html",
+      "sourceBytes": 874782,
+      "installedBytes": 874831,
+      "sourceSha256": "3eed707ad7f167dcda5bdc5132914f586f03a7541e4b848a5354637656b1763f",
+      "match": true
+    },
+    {
+      "id": "icon-party-popper",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-party-popper\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-party-popper\\index.html",
+      "sourceBytes": 875298,
+      "installedBytes": 875352,
+      "sourceSha256": "77d57e6778237736cb696eb8c1779e4bd8438fba7c460df717ba1901647353b1",
+      "match": true
+    },
+    {
+      "id": "icon-pause",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-pause\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-pause\\index.html",
+      "sourceBytes": 873601,
+      "installedBytes": 873648,
+      "sourceSha256": "7e8310b631039512d37e819fbde665c0d40751923e229dce054c2812571d8e2a",
+      "match": true
+    },
+    {
+      "id": "icon-pencil",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-pencil\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-pencil\\index.html",
+      "sourceBytes": 873550,
+      "installedBytes": 873598,
+      "sourceSha256": "a410b17eb07a297889da557738b93c572583a8960b24ccd8fd82769fa3b25c46",
+      "match": true
+    },
+    {
+      "id": "icon-phone",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-phone\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-phone\\index.html",
+      "sourceBytes": 872513,
+      "installedBytes": 872560,
+      "sourceSha256": "8987e7e5e8d4eb7744908fe18fa77bd16f601005ab8bf0940feb04dee8a1d18b",
+      "match": true
+    },
+    {
+      "id": "icon-play",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-play\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-play\\index.html",
+      "sourceBytes": 872370,
+      "installedBytes": 872416,
+      "sourceSha256": "173cb17454db82d7e2ca0b3bcfaf71106517d24e207f97f67397d74e7200fdd9",
+      "match": true
+    },
+    {
+      "id": "icon-plus",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-plus\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-plus\\index.html",
+      "sourceBytes": 873277,
+      "installedBytes": 873323,
+      "sourceSha256": "3bd4f8b9ff7e59f14ef1e0ffab66489e547e272a7e85a23c14d546f5b82e4ed1",
+      "match": true
+    },
+    {
+      "id": "icon-plus-circle",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-plus-circle\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-plus-circle\\index.html",
+      "sourceBytes": 873637,
+      "installedBytes": 873690,
+      "sourceSha256": "05f5ff43e49385f5398fc158967095772b5e4412b5d91bdf4db95d00b7f0e9f6",
+      "match": true
+    },
+    {
+      "id": "icon-refresh-cw",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-refresh-cw\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-refresh-cw\\index.html",
+      "sourceBytes": 874422,
+      "installedBytes": 874474,
+      "sourceSha256": "83f407c4afa2a17d9fbbddced585e2bf4b04ec2fa806b4b549114e90e62d6e6c",
+      "match": true
+    },
+    {
+      "id": "icon-rocket",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-rocket\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-rocket\\index.html",
+      "sourceBytes": 875415,
+      "installedBytes": 875463,
+      "sourceSha256": "706758446a8e3afac68dc2695a21cef120a6b9502f989a72cba2c3f94bbae3ed",
+      "match": true
+    },
+    {
+      "id": "icon-save",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-save\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-save\\index.html",
+      "sourceBytes": 874218,
+      "installedBytes": 874264,
+      "sourceSha256": "7e6b352291fb6b384dd41ab52d916320329cd911c9dff6c4434adb3981686aae",
+      "match": true
+    },
+    {
+      "id": "icon-search",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-search\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-search\\index.html",
+      "sourceBytes": 873474,
+      "installedBytes": 873522,
+      "sourceSha256": "cd8b285b88a10c4da64e6808abe931102aa23bc01092da4f36012b36e90dfb77",
+      "match": true
+    },
+    {
+      "id": "icon-send",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-send\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-send\\index.html",
+      "sourceBytes": 873529,
+      "installedBytes": 873575,
+      "sourceSha256": "f59cbb32862bde3609c86431e64c2c663900dc3604cf7199a06e61084cef6071",
+      "match": true
+    },
+    {
+      "id": "icon-settings",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-settings\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-settings\\index.html",
+      "sourceBytes": 873544,
+      "installedBytes": 873594,
+      "sourceSha256": "d62df28141d8af5657eea2668e5e9c36de67f5e73c5885182827b450befeba6b",
+      "match": true
+    },
+    {
+      "id": "icon-share-2",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-share-2\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-share-2\\index.html",
+      "sourceBytes": 876079,
+      "installedBytes": 876128,
+      "sourceSha256": "c4215a9083c148382e57fa760eb2415aebd53b40575d61d0613fe62da36cc91b",
+      "match": true
+    },
+    {
+      "id": "icon-shield",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-shield\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-shield\\index.html",
+      "sourceBytes": 872790,
+      "installedBytes": 872838,
+      "sourceSha256": "2861224e3381a528fb03d3d3ada75be34025dbda12e5059901dcb45c3a5f664f",
+      "match": true
+    },
+    {
+      "id": "icon-shopping-cart",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-shopping-cart\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-shopping-cart\\index.html",
+      "sourceBytes": 875065,
+      "installedBytes": 875120,
+      "sourceSha256": "91793c02c0020db24cbfeae2db96e8b806f5610c6f827dc00f6a74a8bbe17b06",
+      "match": true
+    },
+    {
+      "id": "icon-skip-forward",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-skip-forward\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-skip-forward\\index.html",
+      "sourceBytes": 874014,
+      "installedBytes": 874068,
+      "sourceSha256": "599e8266f7fc264dc6d3d739043fad2be52f9ce0d7667f98a5e6792b2df525c4",
+      "match": true
+    },
+    {
+      "id": "icon-smartphone",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-smartphone\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-smartphone\\index.html",
+      "sourceBytes": 873453,
+      "installedBytes": 873505,
+      "sourceSha256": "80ded8a636c411f5d905ce635dec65c1f444f12a7a7a7bc323427cc04cbd8341",
+      "match": true
+    },
+    {
+      "id": "icon-sparkles",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-sparkles\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-sparkles\\index.html",
+      "sourceBytes": 874774,
+      "installedBytes": 874824,
+      "sourceSha256": "01704765e2fa5d05b00439cafd54572a8a2d80e02756419bed092e9431b71e79",
+      "match": true
+    },
+    {
+      "id": "icon-star",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-star\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-star\\index.html",
+      "sourceBytes": 872885,
+      "installedBytes": 872931,
+      "sourceSha256": "d3ef8e20c785579de622a0359a4c558e200b0e7d8dbdd650520c74d791b9d5a1",
+      "match": true
+    },
+    {
+      "id": "icon-sun",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-sun\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-sun\\index.html",
+      "sourceBytes": 874038,
+      "installedBytes": 874083,
+      "sourceSha256": "d0f43094b8effeb826545c6f65941d625cfdf9abd1eb78fe8a0c4482a71f8bf9",
+      "match": true
+    },
+    {
+      "id": "icon-tag",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-tag\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-tag\\index.html",
+      "sourceBytes": 873155,
+      "installedBytes": 873200,
+      "sourceSha256": "d3104cb7af9fd106b7bc6bf8534aef96affdb0553672b262e6188bf30d9e8017",
+      "match": true
+    },
+    {
+      "id": "icon-target",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-target\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-target\\index.html",
+      "sourceBytes": 874357,
+      "installedBytes": 874405,
+      "sourceSha256": "ad9e458706314c1630e17569f4533b2b6cf34eaed260b5aff8055db0462f30b1",
+      "match": true
+    },
+    {
+      "id": "icon-terminal",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-terminal\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-terminal\\index.html",
+      "sourceBytes": 873488,
+      "installedBytes": 873538,
+      "sourceSha256": "b11870f0198a79d8fd4e1c085f912ec5a57c88f9c40be6ca0392eeebb68b0984",
+      "match": true
+    },
+    {
+      "id": "icon-thumbs-up",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-thumbs-up\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-thumbs-up\\index.html",
+      "sourceBytes": 873503,
+      "installedBytes": 873554,
+      "sourceSha256": "b77469195624abd9ea5987910f6c670fd6b1b02e5ec521948ca734231078ea53",
+      "match": true
+    },
+    {
+      "id": "icon-timer",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-timer\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-timer\\index.html",
+      "sourceBytes": 874246,
+      "installedBytes": 874293,
+      "sourceSha256": "cbfccc9fc1f703611ec70abe0a77c1338ec7a44a8e6b00018fce1cf46549170d",
+      "match": true
+    },
+    {
+      "id": "icon-trash",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-trash\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-trash\\index.html",
+      "sourceBytes": 874919,
+      "installedBytes": 874966,
+      "sourceSha256": "56b0d94bbe6635e4c6946060d1dad1597346c1c56507e9bbad3dc5f516a84fa9",
+      "match": true
+    },
+    {
+      "id": "icon-trending-down",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-trending-down\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-trending-down\\index.html",
+      "sourceBytes": 873655,
+      "installedBytes": 873710,
+      "sourceSha256": "b89fb7afb40b3b4ca6c672658a1a7376856b2ce7a85247386e207e79751a493b",
+      "match": true
+    },
+    {
+      "id": "icon-trending-up",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-trending-up\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-trending-up\\index.html",
+      "sourceBytes": 873410,
+      "installedBytes": 873463,
+      "sourceSha256": "2dfa01ec4f7e2e4533d217052929136100f6ed1e94e9e88a88cb77f8f2b2e960",
+      "match": true
+    },
+    {
+      "id": "icon-trophy",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-trophy\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-trophy\\index.html",
+      "sourceBytes": 875889,
+      "installedBytes": 875937,
+      "sourceSha256": "b1ef9df8300a7a24a7517ca56076c51faa5fa26c551cc379e7640edf1c712917",
+      "match": true
+    },
+    {
+      "id": "icon-upload",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-upload\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-upload\\index.html",
+      "sourceBytes": 874330,
+      "installedBytes": 874378,
+      "sourceSha256": "fa4420f7d7df9489305df9b51a9460417390c14fc1b8987f489ddbcd004ded31",
+      "match": true
+    },
+    {
+      "id": "icon-user",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-user\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-user\\index.html",
+      "sourceBytes": 873566,
+      "installedBytes": 873612,
+      "sourceSha256": "a7b7b3e58ea66a07abfe097b469fbd1510d7f48b43db4de0a128f9c2e821df78",
+      "match": true
+    },
+    {
+      "id": "icon-user-plus",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-user-plus\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-user-plus\\index.html",
+      "sourceBytes": 874813,
+      "installedBytes": 874864,
+      "sourceSha256": "2266dc945f1accd117a6785d41e15dcd53bd31195a2565d47dd4d4286f2a8be1",
+      "match": true
+    },
+    {
+      "id": "icon-users",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-users\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-users\\index.html",
+      "sourceBytes": 874396,
+      "installedBytes": 874443,
+      "sourceSha256": "a428184c443ea54a094c325872a56c02c321464ca2bce2e312d087c5ff526d93",
+      "match": true
+    },
+    {
+      "id": "icon-video",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-video\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-video\\index.html",
+      "sourceBytes": 873284,
+      "installedBytes": 873331,
+      "sourceSha256": "ca8d2f831b26f64eaebfbca3e4fec16a1d09debdff84b3b744fde88348521567",
+      "match": true
+    },
+    {
+      "id": "icon-volume-2",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-volume-2\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-volume-2\\index.html",
+      "sourceBytes": 874905,
+      "installedBytes": 874955,
+      "sourceSha256": "d895777ced1cc815fda8259d3101dafba97dfa7f451a4a116527568b95205bb2",
+      "match": true
+    },
+    {
+      "id": "icon-volume-x",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-volume-x\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-volume-x\\index.html",
+      "sourceBytes": 873731,
+      "installedBytes": 873781,
+      "sourceSha256": "b0e9307e0b8ce60f15658347ca62cf3bf0fc3d39b57e9b5dd66ef63ea426a175",
+      "match": true
+    },
+    {
+      "id": "icon-wallet",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-wallet\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-wallet\\index.html",
+      "sourceBytes": 873384,
+      "installedBytes": 873432,
+      "sourceSha256": "1dd68270f3d0e1b28c91bcc19345169eb2a10390b4e3b6066b2c70ef9f27b7d0",
+      "match": true
+    },
+    {
+      "id": "icon-x",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-x\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-x\\index.html",
+      "sourceBytes": 872940,
+      "installedBytes": 872983,
+      "sourceSha256": "dfae1c00d6647f934d61e435b75b98c21689a01d7bfa8fc232b839797e77a63b",
+      "match": true
+    },
+    {
+      "id": "icon-x-circle",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-x-circle\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-x-circle\\index.html",
+      "sourceBytes": 873777,
+      "installedBytes": 873827,
+      "sourceSha256": "3cf39e5c1b968de06204495f5565acb529e0154a34984c5141d73e2d5cd34ef0",
+      "match": true
+    },
+    {
+      "id": "icon-zap",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\icon-zap\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\icon-zap\\index.html",
+      "sourceBytes": 873421,
+      "installedBytes": 873466,
+      "sourceSha256": "a1d278d2f696eafc602f71678318780e2fa8eff39a8fdcaddcd19e0ec1f84444",
+      "match": true
+    },
+    {
+      "id": "imessage-chat-flow",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\imessage-chat-flow\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\imessage-chat-flow\\index.html",
+      "sourceBytes": 815390,
+      "installedBytes": 815445,
+      "sourceSha256": "fe95518c616361de04625f75840b8cca235abace31456b6fc89bd91c7486273b",
+      "match": true
+    },
+    {
+      "id": "infinite-bento-pan",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\infinite-bento-pan\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\infinite-bento-pan\\index.html",
+      "sourceBytes": 881345,
+      "installedBytes": 881400,
+      "sourceSha256": "e3faebf8de8ad57e7b309fbe0f88570d891975f4ede5120e38aa55413ee67907",
+      "match": true
+    },
+    {
+      "id": "infinite-marquee",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\infinite-marquee\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\infinite-marquee\\index.html",
+      "sourceBytes": 867090,
+      "installedBytes": 867143,
+      "sourceSha256": "d03b70003c16d50a3f3ae4fe1999a6f8b36ccfd3ef800b1ab37e4c7aa7a00a79",
+      "match": true
+    },
+    {
+      "id": "inline-highlight",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\inline-highlight\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\inline-highlight\\index.html",
+      "sourceBytes": 871645,
+      "installedBytes": 871698,
+      "sourceSha256": "29b2b1cae6c1acd7f2613ce4963e6f04138fcf7d5de8b6b850b84121adc673ad",
+      "match": true
+    },
+    {
+      "id": "input",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\input\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\input\\index.html",
+      "sourceBytes": 802550,
+      "installedBytes": 802592,
+      "sourceSha256": "7bd79b13e25ef60131dabeb2dbc84240442e84eab0182f7d93ff1701ad3dfd42",
+      "match": true
+    },
+    {
+      "id": "kinetic-center-build",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\kinetic-center-build\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\kinetic-center-build\\index.html",
+      "sourceBytes": 872246,
+      "installedBytes": 872303,
+      "sourceSha256": "0057d9baa39c4767500b6ba0fed7b2e923b4d370dd29b644b100ed30145959db",
+      "match": true
+    },
+    {
+      "id": "line-by-line-slide",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\line-by-line-slide\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\line-by-line-slide\\index.html",
+      "sourceBytes": 818278,
+      "installedBytes": 818333,
+      "sourceSha256": "a6cff20ebd90274b36a55f05339ece74bf56355d52d7c6d4687e756b5e79bbb4",
+      "match": true
+    },
+    {
+      "id": "live-code-compilation",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\live-code-compilation\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\live-code-compilation\\index.html",
+      "sourceBytes": 882243,
+      "installedBytes": 882301,
+      "sourceSha256": "88250b3e6bf231515260ca85004e06dc1dcafeaf9c78e99e119717fb3ee36f62",
+      "match": true
+    },
+    {
+      "id": "logo-enter",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\logo-enter\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\logo-enter\\index.html",
+      "sourceBytes": 878721,
+      "installedBytes": 878768,
+      "sourceSha256": "e13c7f150c57892aa39d8d5744b30a9f3b4c994bc17e1961cc01bf4b823c35b4",
+      "match": true
+    },
+    {
+      "id": "marker-highlight",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\marker-highlight\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\marker-highlight\\index.html",
+      "sourceBytes": 818958,
+      "installedBytes": 819011,
+      "sourceSha256": "e1cd1610701c616632b9515b3317071e63da522c3770d04d06b8e8aaa51ed0d7",
+      "match": true
+    },
+    {
+      "id": "mask-reveal-up",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\mask-reveal-up\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\mask-reveal-up\\index.html",
+      "sourceBytes": 818683,
+      "installedBytes": 818734,
+      "sourceSha256": "5bce674bd5c5f7ca91befb50372eebec839084b4edc593e24d9abb3b1f33d731",
+      "match": true
+    },
+    {
+      "id": "matrix-decode",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\matrix-decode\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\matrix-decode\\index.html",
+      "sourceBytes": 870297,
+      "installedBytes": 870347,
+      "sourceSha256": "038281be6d7c56102c463b04c0fa8434b6d659cbb527b311e955eb374cc065af",
+      "match": true
+    },
+    {
+      "id": "mesh-gradient-bg",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\mesh-gradient-bg\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\mesh-gradient-bg\\index.html",
+      "sourceBytes": 867678,
+      "installedBytes": 867731,
+      "sourceSha256": "66b05a5ff6d6f39e7d966de781ed33b83a552ad25364f95f6ec18fb208a9a9c0",
+      "match": true
+    },
+    {
+      "id": "message-bubble",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\message-bubble\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\message-bubble\\index.html",
+      "sourceBytes": 796442,
+      "installedBytes": 796493,
+      "sourceSha256": "f1fe52016defb3f3d344889dc48438005e0315973a0d9f56fdb0bce9b8c96de6",
+      "match": true
+    },
+    {
+      "id": "micro-scale-fade",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\micro-scale-fade\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\micro-scale-fade\\index.html",
+      "sourceBytes": 816379,
+      "installedBytes": 816432,
+      "sourceSha256": "e9a28bc95ce20f1d985e7bc9d6151280b4ac19840b7ce3185d0a104f1723dd6d",
+      "match": true
+    },
+    {
+      "id": "number-wheel",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\number-wheel\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\number-wheel\\index.html",
+      "sourceBytes": 875724,
+      "installedBytes": 875773,
+      "sourceSha256": "c8b8ce9b432ab7036cf8859d010f1a3f78e3aaa2d703c942cb34d0fab7d18d95",
+      "match": true
+    },
+    {
+      "id": "onboarding-stepper-flow",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\onboarding-stepper-flow\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\onboarding-stepper-flow\\index.html",
+      "sourceBytes": 832329,
+      "installedBytes": 832389,
+      "sourceSha256": "8940767a18d615c3a63aff971b7a99489b270babd5a54a7edad7d85bda48f100",
+      "match": true
+    },
+    {
+      "id": "opencode",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\opencode\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\opencode\\index.html",
+      "sourceBytes": 988040,
+      "installedBytes": 988085,
+      "sourceSha256": "63f6337d7db5531eb412d48f5ec81a6ba75daee2caa5e06118acec7d61b908dd",
+      "match": true
+    },
+    {
+      "id": "per-character-rise",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\per-character-rise\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\per-character-rise\\index.html",
+      "sourceBytes": 817099,
+      "installedBytes": 817154,
+      "sourceSha256": "1ef98aa0eaaff5921a09963078fe990ef71c507c269da903e4aa9dac679debca",
+      "match": true
+    },
+    {
+      "id": "per-word-crossfade",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\per-word-crossfade\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\per-word-crossfade\\index.html",
+      "sourceBytes": 874101,
+      "installedBytes": 874156,
+      "sourceSha256": "7da1c30d2c21be7c23aab8ba01222f489c71e1a956f710e8dd0bcd9a5ca51bd6",
+      "match": true
+    },
+    {
+      "id": "perspective-marquee",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\perspective-marquee\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\perspective-marquee\\index.html",
+      "sourceBytes": 817744,
+      "installedBytes": 817800,
+      "sourceSha256": "ebb5246d83a20521249f609e54bcc6a95df441618517c97c1c094c0892c9c451",
+      "match": true
+    },
+    {
+      "id": "popover",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\popover\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\popover\\index.html",
+      "sourceBytes": 798621,
+      "installedBytes": 798665,
+      "sourceSha256": "a152534d62cb74ed5577e731cb4a30c116197c1b632722acfa4386d5cfb1bc40",
+      "match": true
+    },
+    {
+      "id": "progress",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\progress\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\progress\\index.html",
+      "sourceBytes": 785922,
+      "installedBytes": 785967,
+      "sourceSha256": "e4a3e50ba443bdb13f8c6e638f3761deab8f04cdb7e50aec3ad4ee6fe2d01e59",
+      "match": true
+    },
+    {
+      "id": "progress-steps",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\progress-steps\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\progress-steps\\index.html",
+      "sourceBytes": 876498,
+      "installedBytes": 876549,
+      "sourceSha256": "dad975f7b708464dbfb0fdfb8d86842f171a8926e2f09cf55d6c3a552b2f7f96",
+      "match": true
+    },
+    {
+      "id": "radio",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\radio\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\radio\\index.html",
+      "sourceBytes": 798312,
+      "installedBytes": 798354,
+      "sourceSha256": "15788d4fe99b8840106c1a65fda71bc166d1f714c97523c4da93b4630dd15ac2",
+      "match": true
+    },
+    {
+      "id": "resizable",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\resizable\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\resizable\\index.html",
+      "sourceBytes": 809925,
+      "installedBytes": 809971,
+      "sourceSha256": "cd1759b81056d12a53190cd2472b2f9eaa86a0623afd8a5a862ca60cdc0b5fcd",
+      "match": true
+    },
+    {
+      "id": "rgb-glitch-text",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\rgb-glitch-text\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\rgb-glitch-text\\index.html",
+      "sourceBytes": 872365,
+      "installedBytes": 872417,
+      "sourceSha256": "2f207c7a48f9facc0265e442586d29c7a46cf8e9aef9b25223a52f3a7aa12dc9",
+      "match": true
+    },
+    {
+      "id": "rolling-number",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\rolling-number\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\rolling-number\\index.html",
+      "sourceBytes": 874399,
+      "installedBytes": 874450,
+      "sourceSha256": "b8b7965be8eef0c1fea1af97892f4eed1d34fdf0d8ecf4f8c436ad32ff427605",
+      "match": true
+    },
+    {
+      "id": "rolodex-flip",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\rolodex-flip\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\rolodex-flip\\index.html",
+      "sourceBytes": 868929,
+      "installedBytes": 868978,
+      "sourceSha256": "a396372b65350a65dfe0197ceb71e7128c80cfe9eb7496105200eafae671bdab",
+      "match": true
+    },
+    {
+      "id": "scale-down-fade",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\scale-down-fade\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\scale-down-fade\\index.html",
+      "sourceBytes": 817686,
+      "installedBytes": 817738,
+      "sourceSha256": "ff280644690f65e38e414fe45cfa4fc6270b445c203a41dd47f78847bde6c491",
+      "match": true
+    },
+    {
+      "id": "select",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\select\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\select\\index.html",
+      "sourceBytes": 808862,
+      "installedBytes": 808905,
+      "sourceSha256": "82ec6a083644eb250f517f0604a95636ebbf3c2ff96440e8bc351124875f5e8c",
+      "match": true
+    },
+    {
+      "id": "select-item",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\select-item\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\select-item\\index.html",
+      "sourceBytes": 794817,
+      "installedBytes": 794865,
+      "sourceSha256": "df64478c5466c8ffa02bc7caad30824c7cb59dc0d93ec147a6388b0b34b2575f",
+      "match": true
+    },
+    {
+      "id": "settings-toggle-flow",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\settings-toggle-flow\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\settings-toggle-flow\\index.html",
+      "sourceBytes": 850472,
+      "installedBytes": 850529,
+      "sourceSha256": "19de2e32e98a26d04fab5f55ef5c7d2c6885acb59f83107541e0816b7cfae211",
+      "match": true
+    },
+    {
+      "id": "shader-color-panels",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\shader-color-panels\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\shader-color-panels\\index.html",
+      "sourceBytes": 915739,
+      "installedBytes": 915795,
+      "sourceSha256": "e60135feab6cb643bcb3e48846739b5ea735791a1e898a9c79952f01988a65a0",
+      "match": true
+    },
+    {
+      "id": "shader-dithering",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\shader-dithering\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\shader-dithering\\index.html",
+      "sourceBytes": 916107,
+      "installedBytes": 916160,
+      "sourceSha256": "5688b17d56b4f7696c3b70a1bf836eda7e47dfba6d08952ef60009796244cbaa",
+      "match": true
+    },
+    {
+      "id": "shader-dot-orbit",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\shader-dot-orbit\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\shader-dot-orbit\\index.html",
+      "sourceBytes": 935214,
+      "installedBytes": 935267,
+      "sourceSha256": "cc8f6ca8ba727f162a4d3c4ae0e7ddfb291de7560af1d3756fcbeee771a56a6a",
+      "match": true
+    },
+    {
+      "id": "shader-god-rays",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\shader-god-rays\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\shader-god-rays\\index.html",
+      "sourceBytes": 936673,
+      "installedBytes": 936725,
+      "sourceSha256": "607fc2d76af59ce46e18dec6831180d71320108a572dae8667e3a7c681d3a884",
+      "match": true
+    },
+    {
+      "id": "shader-grain-gradient",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\shader-grain-gradient\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\shader-grain-gradient\\index.html",
+      "sourceBytes": 941718,
+      "installedBytes": 941776,
+      "sourceSha256": "fdee85783808b976e664639de6c2176bf80d7629557c660bd66c160adf96d0db",
+      "match": true
+    },
+    {
+      "id": "shader-liquid-metal",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\shader-liquid-metal\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\shader-liquid-metal\\index.html",
+      "sourceBytes": 935309,
+      "installedBytes": 935365,
+      "sourceSha256": "5315b9e17e6093069dc26c5b794d8372b6439c53ce6c3ee4262cce258bfcfd46",
+      "match": true
+    },
+    {
+      "id": "shader-mesh-gradient",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\shader-mesh-gradient\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\shader-mesh-gradient\\index.html",
+      "sourceBytes": 911624,
+      "installedBytes": 911681,
+      "sourceSha256": "f9d075380680b67de9e91c7cf1e99de36c8bac5556ab6921022d147d1eceac8b",
+      "match": true
+    },
+    {
+      "id": "shader-metaballs",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\shader-metaballs\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\shader-metaballs\\index.html",
+      "sourceBytes": 934298,
+      "installedBytes": 934351,
+      "sourceSha256": "7f185765e006f8f1f67291d9748fd9886725013ff707b95b32f938bb5189e01f",
+      "match": true
+    },
+    {
+      "id": "shader-neuro-noise",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\shader-neuro-noise\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\shader-neuro-noise\\index.html",
+      "sourceBytes": 909827,
+      "installedBytes": 909882,
+      "sourceSha256": "6481ced624ae394d7226afd8fa32763aba4ed69a4effe6d6b64171588555af27",
+      "match": true
+    },
+    {
+      "id": "shader-perlin-noise",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\shader-perlin-noise\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\shader-perlin-noise\\index.html",
+      "sourceBytes": 913771,
+      "installedBytes": 913827,
+      "sourceSha256": "3d7c09360941d887c8be0800b79fd767279ce97380f7f0e37bd5a04a704efc82",
+      "match": true
+    },
+    {
+      "id": "shader-pulsing-border",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\shader-pulsing-border\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\shader-pulsing-border\\index.html",
+      "sourceBytes": 941844,
+      "installedBytes": 941902,
+      "sourceSha256": "7f4b6a7c621710f3602c12db40f635d162207e6d76b7d8fe78c5a94cc231f812",
+      "match": true
+    },
+    {
+      "id": "shader-simplex-noise",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\shader-simplex-noise\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\shader-simplex-noise\\index.html",
+      "sourceBytes": 911112,
+      "installedBytes": 911169,
+      "sourceSha256": "019c44b82e9979b075094c973bd5965a77ca21bff8a75e5742873e0b8e78717d",
+      "match": true
+    },
+    {
+      "id": "shader-smoke-ring",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\shader-smoke-ring\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\shader-smoke-ring\\index.html",
+      "sourceBytes": 935795,
+      "installedBytes": 935849,
+      "sourceSha256": "cf30f527a6d9ccff238795ec8c59730a0ee7b046c6fb2aba015a58e8a9c7ef9f",
+      "match": true
+    },
+    {
+      "id": "shader-spiral",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\shader-spiral\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\shader-spiral\\index.html",
+      "sourceBytes": 911904,
+      "installedBytes": 911954,
+      "sourceSha256": "9292ba259f78c3f268583090f112b095fed9caff74a0498288302aea0aab7aeb",
+      "match": true
+    },
+    {
+      "id": "shader-swirl",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\shader-swirl\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\shader-swirl\\index.html",
+      "sourceBytes": 912159,
+      "installedBytes": 912208,
+      "sourceSha256": "62614fe49c9b4c43ad13f4a87e5e1d4d410f1fbf8aec06438cd82c7e1da2994d",
+      "match": true
+    },
+    {
+      "id": "shader-voronoi",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\shader-voronoi\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\shader-voronoi\\index.html",
+      "sourceBytes": 935284,
+      "installedBytes": 935335,
+      "sourceSha256": "36b8dca90bc45fa9da309316c5e44c4c5787243f40b72253484e4109b37d2b0a",
+      "match": true
+    },
+    {
+      "id": "shader-warp",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\shader-warp\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\shader-warp\\index.html",
+      "sourceBytes": 936678,
+      "installedBytes": 936726,
+      "sourceSha256": "177ee9647d9ec5776d819cc336d6e9b4efdc6c406411689ea8f31cad822feff1",
+      "match": true
+    },
+    {
+      "id": "shader-water",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\shader-water\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\shader-water\\index.html",
+      "sourceBytes": 912917,
+      "installedBytes": 912966,
+      "sourceSha256": "ca761ce3a983f12985230b75c072a2c0570327c71d109e0d90ab68656e21d4b7",
+      "match": true
+    },
+    {
+      "id": "shared-axis-y",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\shared-axis-y\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\shared-axis-y\\index.html",
+      "sourceBytes": 818977,
+      "installedBytes": 819027,
+      "sourceSha256": "edd41d7b13d7dbee220d2ae78a83b217b90950c1b221b905fd012527463b4544",
+      "match": true
+    },
+    {
+      "id": "shared-axis-z",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\shared-axis-z\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\shared-axis-z\\index.html",
+      "sourceBytes": 870425,
+      "installedBytes": 870475,
+      "sourceSha256": "e54aa9d89f5c06eca6091cbe18ec6da5e6c5cd01c1f10583287571544ffcefa9",
+      "match": true
+    },
+    {
+      "id": "sheet",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\sheet\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\sheet\\index.html",
+      "sourceBytes": 811643,
+      "installedBytes": 811685,
+      "sourceSha256": "1367e636acc7953bce8d9a964ea32f0151ec6a528657a9e762e981788017fcdb",
+      "match": true
+    },
+    {
+      "id": "shimmer-sweep",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\shimmer-sweep\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\shimmer-sweep\\index.html",
+      "sourceBytes": 816958,
+      "installedBytes": 817008,
+      "sourceSha256": "66b1df93447c67948168bffe36bd944f83ede1527f37677f5e122ab0cab2859f",
+      "match": true
+    },
+    {
+      "id": "short-slide-down",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\short-slide-down\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\short-slide-down\\index.html",
+      "sourceBytes": 819773,
+      "installedBytes": 819826,
+      "sourceSha256": "71360f470421e46494b03b5bd793eb4c568a6f5ca7459711c6f3ac0422ef8ee0",
+      "match": true
+    },
+    {
+      "id": "short-slide-right",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\short-slide-right\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\short-slide-right\\index.html",
+      "sourceBytes": 868820,
+      "installedBytes": 868874,
+      "sourceSha256": "62551636db5a559e0c23df44c728a66682356becabeb9f984f4b252aa328456e",
+      "match": true
+    },
+    {
+      "id": "signup-flow",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\signup-flow\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\signup-flow\\index.html",
+      "sourceBytes": 836162,
+      "installedBytes": 836210,
+      "sourceSha256": "ef3a3102aacfdb4c4c45a2d35585e004dc472033a0b1ff692ba982bf8bcad46c",
+      "match": true
+    },
+    {
+      "id": "simulated-cursor",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\simulated-cursor\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\simulated-cursor\\index.html",
+      "sourceBytes": 872222,
+      "installedBytes": 872275,
+      "sourceSha256": "e8351bdba1feeaa6ce1e9accb3a3618badc67cf21ceb12f8b89bd8c1fb91b535",
+      "match": true
+    },
+    {
+      "id": "skeleton",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\skeleton\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\skeleton\\index.html",
+      "sourceBytes": 800900,
+      "installedBytes": 800945,
+      "sourceSha256": "6e0e8e3a5775074b9d31b4b959042e6dec6c6128b44bdaa46e228cfd9ed2bdc9",
+      "match": true
+    },
+    {
+      "id": "skeleton-block",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\skeleton-block\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\skeleton-block\\index.html",
+      "sourceBytes": 792801,
+      "installedBytes": 792852,
+      "sourceSha256": "67c8d57add7d4bb3d8607451a0a44e5810bc913ea040a40f2814abcb32f5eb43",
+      "match": true
+    },
+    {
+      "id": "slider",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\slider\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\slider\\index.html",
+      "sourceBytes": 809073,
+      "installedBytes": 809116,
+      "sourceSha256": "a5bf140a86ffe7ed5f3b49345556c8810d5e6a8e8deba033092f84d027102b54",
+      "match": true
+    },
+    {
+      "id": "slot-machine-roll",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\slot-machine-roll\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\slot-machine-roll\\index.html",
+      "sourceBytes": 816908,
+      "installedBytes": 816962,
+      "sourceSha256": "7fafaa8a5fdac9cac7e0e1f8d108b744abd46924a999ae209eb91a0e26b2d821",
+      "match": true
+    },
+    {
+      "id": "soft-blur-in",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\soft-blur-in\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\soft-blur-in\\index.html",
+      "sourceBytes": 817296,
+      "installedBytes": 817345,
+      "sourceSha256": "585d5aafea4437a86035f4dcbf5f9ab80506a03f66c2dc93f1d853abff9f272a",
+      "match": true
+    },
+    {
+      "id": "spinner",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\spinner\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\spinner\\index.html",
+      "sourceBytes": 674725,
+      "installedBytes": 674769,
+      "sourceSha256": "03109dba01a72271b7c8966814e4822fa082cd63d3d852560cd67e7f9ae6f233",
+      "match": true
+    },
+    {
+      "id": "spotlight-card",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\spotlight-card\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\spotlight-card\\index.html",
+      "sourceBytes": 819908,
+      "installedBytes": 819959,
+      "sourceSha256": "5a4815b4f78ff758a5488ab8c0ea49a8350c6e7eb2f8b80443c2f0ff642e28ef",
+      "match": true
+    },
+    {
+      "id": "spring-scale-in",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\spring-scale-in\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\spring-scale-in\\index.html",
+      "sourceBytes": 868519,
+      "installedBytes": 868571,
+      "sourceSha256": "fe7ca769c95386a5526cd7bb34a11dcf1ac340e7f9bb74de140ee10ad5b8f098",
+      "match": true
+    },
+    {
+      "id": "staggered-fade-up",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\staggered-fade-up\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\staggered-fade-up\\index.html",
+      "sourceBytes": 868398,
+      "installedBytes": 868452,
+      "sourceSha256": "f4f9b0d6e25c6f90e8e31c72c4a2b5af865fe2fd72430dd8a5475eefbdbfd201",
+      "match": true
+    },
+    {
+      "id": "stepper",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\stepper\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\stepper\\index.html",
+      "sourceBytes": 801417,
+      "installedBytes": 801461,
+      "sourceSha256": "0dfb2ed058a03c167a62f8a54a564d24273d5e203b296315e929f1624f3187b6",
+      "match": true
+    },
+    {
+      "id": "strikethrough-replace",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\strikethrough-replace\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\strikethrough-replace\\index.html",
+      "sourceBytes": 872623,
+      "installedBytes": 872681,
+      "sourceSha256": "2e5e5e05d26999796e0961fa352da6df07dec2634e3aec0a977243e4397e8bc9",
+      "match": true
+    },
+    {
+      "id": "switch",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\switch\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\switch\\index.html",
+      "sourceBytes": 798468,
+      "installedBytes": 798511,
+      "sourceSha256": "5d221e7c85e6add92946722058ef2b3348461b8f9dd9a03140bd6f741e302ec2",
+      "match": true
+    },
+    {
+      "id": "tabs",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\tabs\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\tabs\\index.html",
+      "sourceBytes": 799825,
+      "installedBytes": 799866,
+      "sourceSha256": "cfc57a2616b092be5c6f6bacf81693957f1ab3dbcda07247769c93dc811a1ed4",
+      "match": true
+    },
+    {
+      "id": "telegram-chat-flow",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\telegram-chat-flow\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\telegram-chat-flow\\index.html",
+      "sourceBytes": 813932,
+      "installedBytes": 813987,
+      "sourceSha256": "0b10e09d904f8a5c29ece6b61bd454e022a36399c6437082184828e16956fa06",
+      "match": true
+    },
+    {
+      "id": "terminal-cursor-zoom",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\terminal-cursor-zoom\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\terminal-cursor-zoom\\index.html",
+      "sourceBytes": 879887,
+      "installedBytes": 879944,
+      "sourceSha256": "24480479949d5724af941d188a1a17801020962fe1d0f55b1b7f29a05da6e3e5",
+      "match": true
+    },
+    {
+      "id": "terminal-simulator",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\terminal-simulator\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\terminal-simulator\\index.html",
+      "sourceBytes": 823299,
+      "installedBytes": 823354,
+      "sourceSha256": "09333f3c7aaf5e0974aafa85dc8821a2a95c531062d4f45ae97dc6477c3dfc12",
+      "match": true
+    },
+    {
+      "id": "toast",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\toast\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\toast\\index.html",
+      "sourceBytes": 818002,
+      "installedBytes": 818044,
+      "sourceSha256": "565cac184a4d6d531e955152bbf414500e9830b3f62aade59718231738bf5a37",
+      "match": true
+    },
+    {
+      "id": "toggle-group",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\toggle-group\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\toggle-group\\index.html",
+      "sourceBytes": 805728,
+      "installedBytes": 805777,
+      "sourceSha256": "216e7d5a13937d2597fd07d9f940a4ccb854044095bdf41a1388beb322c409ce",
+      "match": true
+    },
+    {
+      "id": "tooltip",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\tooltip\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\tooltip\\index.html",
+      "sourceBytes": 815346,
+      "installedBytes": 815390,
+      "sourceSha256": "e205d3387479b9acd390af574e368b0e22bf302073a4cc169e12546af1a4b138",
+      "match": true
+    },
+    {
+      "id": "top-down-letters",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\top-down-letters\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\top-down-letters\\index.html",
+      "sourceBytes": 817091,
+      "installedBytes": 817144,
+      "sourceSha256": "17c288ae68a86904fcff25e29c519f81096c8900800ec5ac073a1a31dda7912d",
+      "match": true
+    },
+    {
+      "id": "tracking-in",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\tracking-in\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\tracking-in\\index.html",
+      "sourceBytes": 817067,
+      "installedBytes": 817115,
+      "sourceSha256": "5d08fbeae89da9081debf3c85883831c23342a23a13c915b2ea0e738026ee8ad",
+      "match": true
+    },
+    {
+      "id": "trans-dither-dissolve",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\trans-dither-dissolve\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\trans-dither-dissolve\\index.html",
+      "sourceBytes": 1032837,
+      "installedBytes": 1032895,
+      "sourceSha256": "b17bef9fc835da46d7977ae10751f6c524d827b813941d573728c87119ce2a91",
+      "match": true
+    },
+    {
+      "id": "trans-focus-pull",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\trans-focus-pull\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\trans-focus-pull\\index.html",
+      "sourceBytes": 1032777,
+      "installedBytes": 1032830,
+      "sourceSha256": "9af447c1242ea75c6304e738c6192e1cb17da7f4da1c66d43b7105a42a8eb1b0",
+      "match": true
+    },
+    {
+      "id": "trans-grain-dissolve",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\trans-grain-dissolve\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\trans-grain-dissolve\\index.html",
+      "sourceBytes": 1032825,
+      "installedBytes": 1032882,
+      "sourceSha256": "c6e6b7f8560f1e1954974392967377a1d3bc80c5b3e103d8ccea1d0b128d3cbb",
+      "match": true
+    },
+    {
+      "id": "trans-perlin-dissolve",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\trans-perlin-dissolve\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\trans-perlin-dissolve\\index.html",
+      "sourceBytes": 1032837,
+      "installedBytes": 1032895,
+      "sourceSha256": "3d7e9e7498579d62be0cfe8663eecaf85078dfa5d7b72b5fe0d61eb060e52c8c",
+      "match": true
+    },
+    {
+      "id": "trans-push-through",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\trans-push-through\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\trans-push-through\\index.html",
+      "sourceBytes": 1032801,
+      "installedBytes": 1032856,
+      "sourceSha256": "e128acb5d82b6eb5b513ee538fa9a88790bc8c8ef2107616138938fed4a7cbad",
+      "match": true
+    },
+    {
+      "id": "trans-ripple-zoom",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\trans-ripple-zoom\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\trans-ripple-zoom\\index.html",
+      "sourceBytes": 1032789,
+      "installedBytes": 1032843,
+      "sourceSha256": "e653d0fc517411cb0831a7b0331cba9a8e1247e8c64bba8ca883f40f91544f6e",
+      "match": true
+    },
+    {
+      "id": "trans-smoke-dissolve",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\trans-smoke-dissolve\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\trans-smoke-dissolve\\index.html",
+      "sourceBytes": 1032825,
+      "installedBytes": 1032882,
+      "sourceSha256": "1a57d16ce9017b425b34147ceaf9e13706d2fde08e38c445f8f6bf07e0aaaa45",
+      "match": true
+    },
+    {
+      "id": "trans-swirl-dissolve",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\trans-swirl-dissolve\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\trans-swirl-dissolve\\index.html",
+      "sourceBytes": 1032825,
+      "installedBytes": 1032882,
+      "sourceSha256": "4a750e11bff0781b27a93fd2a8e7a45c0ccf3ef16a9390370c2d36edd51fa8bd",
+      "match": true
+    },
+    {
+      "id": "trans-warp-dissolve",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\trans-warp-dissolve\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\trans-warp-dissolve\\index.html",
+      "sourceBytes": 1032813,
+      "installedBytes": 1032869,
+      "sourceSha256": "f33ab3932f2502ce1af6563552461feea24a5b6f0069a05c6b3c3255caa77787",
+      "match": true
+    },
+    {
+      "id": "trans-wave-wipe",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\trans-wave-wipe\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\trans-wave-wipe\\index.html",
+      "sourceBytes": 1032765,
+      "installedBytes": 1032817,
+      "sourceSha256": "cea8f805dc39910a019228dccab0a920f783b9f4cc4c205bf9e12960596ad532",
+      "match": true
+    },
+    {
+      "id": "trans-whip-pan",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\trans-whip-pan\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\trans-whip-pan\\index.html",
+      "sourceBytes": 1032753,
+      "installedBytes": 1032804,
+      "sourceSha256": "1a4293ea7483a5a4549e988945e7d7a0420537f014abde6870e6ef79db3bf148",
+      "match": true
+    },
+    {
+      "id": "trans-zoom-blur",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\trans-zoom-blur\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\trans-zoom-blur\\index.html",
+      "sourceBytes": 1032765,
+      "installedBytes": 1032817,
+      "sourceSha256": "03717cca91561ab754fcd30c70e8d1e9d3474c9d4e718097998aa49ccd79d18e",
+      "match": true
+    },
+    {
+      "id": "typewriter",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\typewriter\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\typewriter\\index.html",
+      "sourceBytes": 975934,
+      "installedBytes": 975981,
+      "sourceSha256": "b31da9b9fd01c26b16487fb80a6041f1eea9953a4954ee03760923510f74a001",
+      "match": true
+    },
+    {
+      "id": "typing-indicator",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\typing-indicator\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\typing-indicator\\index.html",
+      "sourceBytes": 784186,
+      "installedBytes": 784239,
+      "sourceSha256": "9f582c5d622f69797fe6df7ef43e0eea1334ddddfa88aaabb37bc9c35b40b9cd",
+      "match": true
+    },
+    {
+      "id": "v0",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\v0\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\v0\\index.html",
+      "sourceBytes": 992466,
+      "installedBytes": 992505,
+      "sourceSha256": "1706e39aabd9b7b8467488f98eaba5a67c54f45c91dfc9c2b466be2815adf5ff",
+      "match": true
+    },
+    {
+      "id": "value-swap",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\value-swap\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\value-swap\\index.html",
+      "sourceBytes": 871023,
+      "installedBytes": 871070,
+      "sourceSha256": "41ece128a7ec9784b432316d46db834cd2daf9c54663ae7b16576d14bc735433",
+      "match": true
+    },
+    {
+      "id": "volumetric-rays",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\volumetric-rays\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\volumetric-rays\\index.html",
+      "sourceBytes": 869892,
+      "installedBytes": 869944,
+      "sourceSha256": "40eefc75d543ebd3e898b965ead9be3ffdbb3bfa50aa31ae34728966ab9e6213",
+      "match": true
+    },
+    {
+      "id": "x-follow-card",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\x-follow-card\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\x-follow-card\\index.html",
+      "sourceBytes": 1010075,
+      "installedBytes": 1010125,
+      "sourceSha256": "886402b025657c71b01d66255bd65a70b2153ef0465f32ed14db0f247998a528",
+      "match": true
+    },
+    {
+      "id": "x-followers-overview",
+      "source": "C:\\Projects\\hypercn\\registry\\blocks\\x-followers-overview\\index.html",
+      "target": "F:\\tmp\\hypercn-cleanroom\\compositions\\x-followers-overview\\index.html",
+      "sourceBytes": 893088,
+      "installedBytes": 893145,
+      "sourceSha256": "cc6a12124fffbdac6e885a93177a6fdbca3413cd273803cb5cff5a33d1ab7054",
+      "match": true
+    }
+  ]
+}
