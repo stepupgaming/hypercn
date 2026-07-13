@@ -29,7 +29,8 @@ for entry in reg.get('items',[]):
  m=re.search(r'<[^>]+data-composition-id="([^"]+)"[^>]*>',html)
  if not m or m.group(1)!=id or 'data-start="0"' not in m.group(0):fail.append(f'{id}: invalid composition root')
  rows.append({'id':id,'fileCount':len(item.get('files',[])),'externalBundle':has})
-report={'schemaSource':str(SC),'items':len(rows),'files':files,'externalBundles':external,'standalone':standalone,'failures':fail,'rows':rows};(ROOT/'comparisons'/'official-registry-audit.json').write_text(json.dumps(report,indent=2))
+report={'schemaSource':str(SC),'items':len(rows),'files':files,'externalBundles':external,'standalone':standalone,'failures':fail,'rows':rows}
+report_dir=ROOT/'comparisons';report_dir.mkdir(parents=True,exist_ok=True);(report_dir/'official-registry-audit.json').write_text(json.dumps(report,indent=2))
 print(f'OFFICIAL_REGISTRY_AUDIT items={len(rows)} files={files} external={external} standalone={standalone} failures={len(fail)}')
 for x in fail:print('FAIL',x,file=sys.stderr)
 if fail:sys.exit(1)
