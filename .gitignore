@@ -1,12 +1,33 @@
+# Dependencies and build output
 node_modules/
+dist/
+coverage/
 renders/
-tmp-*
-tmp-*
-tmp-*.png
-tmp-*.txt
-comparisons/*/candidate_frames/
-*.log
-.DS_Store
+
+# Local parity/render artifacts (source registry remains tracked)
+comparisons/
+_frames/
 _inspect/
 _inspect_*.mp4
-renders/
+render-proof.mp4
+soft-blur-in-proof-*.png
+out_ssim*.txt
+*.log
+
+# Transpiler scratch and duplicate bundles (index.html is the deliverable)
+registry/components/*/src/bundle.mjs
+tmp-*
+
+# Local agent/project operations
+AGENTS.md
+
+# Secrets and machine-local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
