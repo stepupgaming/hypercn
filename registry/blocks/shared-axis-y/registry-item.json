@@ -1,0 +1,28 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "shared-axis-y",
+  "type": "hyperframes:block",
+  "title": "Shared Axis Y",
+  "description": "Frame-accurate HyperFrames port of the Remocn Shared Axis Y composition.",
+  "tags": [
+    "remocn",
+    "motion",
+    "parity-verified"
+  ],
+  "author": "Remocn / Hypercn",
+  "authorUrl": "https://github.com/Remocn/remocn",
+  "license": "MIT",
+  "minCliVersion": "0.7.55",
+  "dimensions": {
+    "width": 1280,
+    "height": 720
+  },
+  "duration": 3.0,
+  "files": [
+    {
+      "path": "index.html",
+      "target": "compositions/shared-axis-y/index.html",
+      "type": "hyperframes:composition"
+    }
+  ]
+}

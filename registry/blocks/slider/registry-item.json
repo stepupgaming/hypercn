@@ -1,0 +1,28 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "slider",
+  "type": "hyperframes:block",
+  "title": "Slider",
+  "description": "A slider whose fill is a numeric value channel plus a thumb idle/hover/press channel (dual-channel value-channel deviation). The Slider renderer is pure (clamped 0\u2013100 value, thumb scale, grab-ring opacity); useSliderTransition reads the frame and eases both channels \u2014 value as a numeric lerp, the thumb visual from its state presets. Muted track + primary range + bordered thumb with a derived grab ring.",
+  "tags": [
+    "remocn",
+    "ui",
+    "parity-verified"
+  ],
+  "author": "Remocn / Hypercn",
+  "authorUrl": "https://github.com/Remocn/remocn",
+  "license": "MIT",
+  "minCliVersion": "0.7.55",
+  "dimensions": {
+    "width": 1280,
+    "height": 720
+  },
+  "duration": 4.0,
+  "files": [
+    {
+      "path": "index.html",
+      "target": "compositions/slider/index.html",
+      "type": "hyperframes:composition"
+    }
+  ]
+}

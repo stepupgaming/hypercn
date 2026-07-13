@@ -1,0 +1,28 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "a1-product-demo",
+  "type": "hyperframes:block",
+  "title": "A1 Product Demo",
+  "description": "Frame-accurate HyperFrames port of the Remocn A1 Product Demo composition.",
+  "tags": [
+    "remocn",
+    "motion",
+    "parity-verified"
+  ],
+  "author": "Remocn / Hypercn",
+  "authorUrl": "https://github.com/Remocn/remocn",
+  "license": "MIT",
+  "minCliVersion": "0.7.55",
+  "dimensions": {
+    "width": 1920,
+    "height": 1080
+  },
+  "duration": 45.2,
+  "files": [
+    {
+      "path": "index.html",
+      "target": "compositions/a1-product-demo/index.html",
+      "type": "hyperframes:composition"
+    }
+  ]
+}

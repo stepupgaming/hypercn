@@ -1,0 +1,28 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "ai-prompt-flow",
+  "type": "hyperframes:block",
+  "title": "Ai Prompt Flow",
+  "description": "An AI prompt composition: a prompt types into the field, the Generate button runs hover \u2192 press \u2192 loading, a skeleton shimmer reveals, then crossfades into the generated answer, and a ready toast slides in. A pure orchestrator \u2014 the shimmer is owned by the skeleton-block motion atom; every other channel comes from a composed primitive's hook.",
+  "tags": [
+    "remocn",
+    "ui",
+    "parity-verified"
+  ],
+  "author": "Remocn / Hypercn",
+  "authorUrl": "https://github.com/Remocn/remocn",
+  "license": "MIT",
+  "minCliVersion": "0.7.55",
+  "dimensions": {
+    "width": 1280,
+    "height": 720
+  },
+  "duration": 7.666666666666667,
+  "files": [
+    {
+      "path": "index.html",
+      "target": "compositions/ai-prompt-flow/index.html",
+      "type": "hyperframes:composition"
+    }
+  ]
+}

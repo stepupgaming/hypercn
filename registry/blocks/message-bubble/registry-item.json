@@ -1,0 +1,28 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "message-bubble",
+  "type": "hyperframes:block",
+  "title": "Message Bubble",
+  "description": "A chat message bubble whose hidden/visible state is a pure function of the timeline. The renderer is a pure function of a MessageBubbleStyle (opacity, translateY, scale); useMessageBubbleTransition eases the rise-in enter. The incoming/outgoing variant resolves bubble color and alignment from the theme, and an optional reaction badge pops in on its own channel.",
+  "tags": [
+    "remocn",
+    "ui",
+    "parity-verified"
+  ],
+  "author": "Remocn / Hypercn",
+  "authorUrl": "https://github.com/Remocn/remocn",
+  "license": "MIT",
+  "minCliVersion": "0.7.55",
+  "dimensions": {
+    "width": 1280,
+    "height": 720
+  },
+  "duration": 3.0,
+  "files": [
+    {
+      "path": "index.html",
+      "target": "compositions/message-bubble/index.html",
+      "type": "hyperframes:composition"
+    }
+  ]
+}

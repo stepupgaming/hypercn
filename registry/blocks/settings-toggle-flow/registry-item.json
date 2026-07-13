@@ -1,0 +1,28 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "settings-toggle-flow",
+  "type": "hyperframes:block",
+  "title": "Settings Toggle Flow",
+  "description": "A two-column settings card: the card and its controls blur-in, then the cursor flips a switch, opens a select, drags a labeled slider, and clicks Save, ending in a saved toast. A pure orchestrator \u2014 every channel comes from a composed primitive's transition hook.",
+  "tags": [
+    "remocn",
+    "ui",
+    "parity-verified"
+  ],
+  "author": "Remocn / Hypercn",
+  "authorUrl": "https://github.com/Remocn/remocn",
+  "license": "MIT",
+  "minCliVersion": "0.7.55",
+  "dimensions": {
+    "width": 1280,
+    "height": 720
+  },
+  "duration": 10.666666666666666,
+  "files": [
+    {
+      "path": "index.html",
+      "target": "compositions/settings-toggle-flow/index.html",
+      "type": "hyperframes:composition"
+    }
+  ]
+}

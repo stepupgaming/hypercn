@@ -1,0 +1,28 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "button",
+  "type": "hyperframes:block",
+  "title": "Button",
+  "description": "A button whose idle/hover/press/loading/success state is a pure function of the timeline; the loading state composes the Spinner motion atom.",
+  "tags": [
+    "remocn",
+    "ui",
+    "parity-verified"
+  ],
+  "author": "Remocn / Hypercn",
+  "authorUrl": "https://github.com/Remocn/remocn",
+  "license": "MIT",
+  "minCliVersion": "0.7.55",
+  "dimensions": {
+    "width": 1280,
+    "height": 720
+  },
+  "duration": 4.4,
+  "files": [
+    {
+      "path": "index.html",
+      "target": "compositions/button/index.html",
+      "type": "hyperframes:composition"
+    }
+  ]
+}

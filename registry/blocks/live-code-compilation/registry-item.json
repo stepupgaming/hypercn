@@ -1,0 +1,28 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "live-code-compilation",
+  "type": "hyperframes:block",
+  "title": "Live Code Compilation",
+  "description": "Frame-accurate HyperFrames port of the Remocn Live Code Compilation composition.",
+  "tags": [
+    "remocn",
+    "motion",
+    "parity-verified"
+  ],
+  "author": "Remocn / Hypercn",
+  "authorUrl": "https://github.com/Remocn/remocn",
+  "license": "MIT",
+  "minCliVersion": "0.7.55",
+  "dimensions": {
+    "width": 1280,
+    "height": 720
+  },
+  "duration": 8.666666666666666,
+  "files": [
+    {
+      "path": "index.html",
+      "target": "compositions/live-code-compilation/index.html",
+      "type": "hyperframes:composition"
+    }
+  ]
+}

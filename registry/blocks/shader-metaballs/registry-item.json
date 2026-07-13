@@ -1,0 +1,28 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "shader-metaballs",
+  "type": "hyperframes:block",
+  "title": "Shader Metaballs",
+  "description": "Frame-accurate HyperFrames port of the Remocn Shader Metaballs composition.",
+  "tags": [
+    "remocn",
+    "motion",
+    "parity-verified"
+  ],
+  "author": "Remocn / Hypercn",
+  "authorUrl": "https://github.com/Remocn/remocn",
+  "license": "MIT",
+  "minCliVersion": "0.7.55",
+  "dimensions": {
+    "width": 1280,
+    "height": 720
+  },
+  "duration": 5.0,
+  "files": [
+    {
+      "path": "index.html",
+      "target": "compositions/shader-metaballs/index.html",
+      "type": "hyperframes:composition"
+    }
+  ]
+}

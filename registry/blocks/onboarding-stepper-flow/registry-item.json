@@ -1,0 +1,28 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "onboarding-stepper-flow",
+  "type": "hyperframes:block",
+  "title": "Onboarding Stepper Flow",
+  "description": "A multi-step onboarding composition: a horizontal stepper advances through panels of input, radio, and switch fields, finishing on a Finish button that runs to success. Panel crossfade derives linearly from the stepper's exposed position channel; every other channel comes from a composed primitive's hook.",
+  "tags": [
+    "remocn",
+    "ui",
+    "parity-verified"
+  ],
+  "author": "Remocn / Hypercn",
+  "authorUrl": "https://github.com/Remocn/remocn",
+  "license": "MIT",
+  "minCliVersion": "0.7.55",
+  "dimensions": {
+    "width": 1280,
+    "height": 720
+  },
+  "duration": 5.833333333333333,
+  "files": [
+    {
+      "path": "index.html",
+      "target": "compositions/onboarding-stepper-flow/index.html",
+      "type": "hyperframes:composition"
+    }
+  ]
+}

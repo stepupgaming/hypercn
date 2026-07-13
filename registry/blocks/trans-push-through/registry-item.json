@@ -1,0 +1,28 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "trans-push-through",
+  "type": "hyperframes:block",
+  "title": "Trans Push Through",
+  "description": "Frame-accurate HyperFrames port of the Remocn Trans Push Through composition.",
+  "tags": [
+    "remocn",
+    "motion",
+    "parity-verified"
+  ],
+  "author": "Remocn / Hypercn",
+  "authorUrl": "https://github.com/Remocn/remocn",
+  "license": "MIT",
+  "minCliVersion": "0.7.55",
+  "dimensions": {
+    "width": 1280,
+    "height": 720
+  },
+  "duration": 2.0,
+  "files": [
+    {
+      "path": "index.html",
+      "target": "compositions/trans-push-through/index.html",
+      "type": "hyperframes:composition"
+    }
+  ]
+}

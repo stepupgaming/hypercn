@@ -1,87 +1,177 @@
-# HyperFrames Motion Kit (`hfm`)
+# Hypercn
 
-> An agent-native component, scene, template, and composition system for
-> HyperFrames — compiles structured creative intent into editable HTML and
-> seekable animation timelines, with machine-readable contracts, deterministic
-> validation, and a **zero-difference** programmatic render-parity gate for
-> exact Remocn ports.
+Hypercn is an installable [HyperFrames](https://hyperframes.heygen.com) registry containing **239 frame-accurate ports** of the pinned [Remocn](https://github.com/Remocn/remocn) catalog.
 
-This is a from-scratch implementation of the *HyperFrames Motion Kit* PRD
-(47 sections, 7 delivery phases). It is a real, installable, tested TypeScript
-monorepo — not a design doc. Where the PRD requires infrastructure we cannot
-stand up here (a pinned Chromium renderer, vendored fonts, a captured Remocn
-reference), the code and docs are explicit about it and **never fake a pass**.
+- 83 motion compositions
+- 100 animated icons
+- 12 transitions
+- 44 UI primitives and flows
 
-## What is built and tested
+Browse every exact install name, title, duration, and canvas size in [CATALOG.md](./CATALOG.md).
 
-| Package | Status | Notes |
-|---------|--------|-------|
-| `@hfm/remotion-compat` | ✅ tested | `interpolate`, `Easing`/`cubicBezier`, `spring` (damped harmonic oscillator), `interpolateColor`, seeded `random`. Function-level tests cover boundaries, clamping, easing, negative frames, seeds. |
-| `@hfm/parity-core` | ✅ tested | Zero-tolerance RGBA byte comparator, SHA-256 frame hasher, absolute-difference image. `differingBytes === 0` is the only pass condition. |
-| `@hfm/schema` | ✅ tested | JSON Schemas + TS types for composition spec, motion contract, parity manifest; dependency-free validator. |
-| `@hfm/compiler` | ✅ tested | Spec → valid HyperFrames project (root `data-composition-id`, `class="clip"` clips, paused GSAP timelines on `window.__timelines`), deterministic byte-identical output, managed regions, source map, lockfile. |
-| `@hfm/validator` | ✅ tested | Static HF structure checks + determinism scan (`Date.now()`, unseeded `Math.random()`, network calls, remote scripts/fonts). |
-| `@hfm/cli` | ✅ wired | `hfm init/search/info/list/add/create/compile/inspect/validate/parity/status/diff` with `--json` + exit codes. |
-| `@hfm/parity-runner` | ✅ tested | Exact-parity lab: reference vs candidate frame comparison, repeat-render determinism, diff-image output. |
+Every published item has a real Remotion reference MP4 and a real HyperFrames candidate MP4. The parity gate compares MP4 against MP4 with exact frame counts and ffmpeg SSIM; it does not use temporal resampling or a self-invented validator.
 
-## What is scaffolded (honest status)
+## Requirements
 
-- **Registry content** — real `motion-contract.json` / `agent.md` / `src` / `fixtures` / `parity` / `license` for `blur-rise` (primitive, original), `kinetic-headline` (component, **parity-pending**), `product-hero` (scene, original), `saas-launch-trailer` (composition, original). `kinetic-headline` is **not** labeled `exact-port` until it passes zero-difference parity — per PRD §2.2.
-- **Canonical toolchain manifest** — pins every render layer (PRD §18); values that need a pinned version say `PINNED` and must be filled before capturing baselines.
-- **Agent skills** — generic + codex/claude-code/opencode variants.
-- **Creative validator, inspector CLI richness, semantic search, Gemmy adapter, parity dashboard, gallery** — named in the architecture; not yet implemented (tracked below).
+- Node.js **22 or newer**
+- npm, pnpm, or another Node package manager
+- `hyperframes` **0.7.55 or newer**
 
-## Quick start
+The repository pins `hyperframes@0.7.55` as a development dependency.
+
+## Install an item with the official HyperFrames CLI
+
+Create a HyperFrames project:
 
 ```bash
-pnpm install
+npx hyperframes@0.7.55 init my-video --example blank --non-interactive
+cd my-video
+```
+
+Point `hyperframes.json` at Hypercn:
+
+```json
+{
+  "$schema": "https://hyperframes.heygen.com/schema/hyperframes.json",
+  "registry": "https://raw.githubusercontent.com/stepupgaming/hypercn/main/registry",
+  "paths": {
+    "blocks": "compositions",
+    "components": "compositions/components",
+    "assets": "assets"
+  }
+}
+```
+
+Install any exact item name through the official package:
+
+```bash
+npx hyperframes@0.7.55 add accordion --no-clipboard
+npx hyperframes@0.7.55 add telegram-chat-flow --no-clipboard
+```
+
+The CLI writes each block to its own directory:
+
+```text
+compositions/
+  accordion/
+    index.html
+  telegram-chat-flow/
+    index.html
+```
+
+It also prints the include snippet. Add that snippet to the project timeline, for example:
+
+```html
+<div
+  data-composition-src="compositions/accordion/index.html"
+  data-duration="4"
+  data-width="1280"
+  data-height="720"
+></div>
+```
+
+Then use the normal HyperFrames workflow:
+
+```bash
+npm run dev
+npm run check
+npm run render
+```
+
+> Install by exact item name. Hypercn's development clean-room test installs all 239 entries sequentially through `hyperframes add <name>` so every manifest and file is exercised independently.
+
+## Registry contract
+
+Hypercn uses the official `@hyperframes/core` schemas and directory conventions:
+
+```text
+registry/
+  registry.json
+  blocks/
+    <item-name>/
+      registry-item.json
+      index.html
+```
+
+Published entries are `hyperframes:block` items. Their manifests declare:
+
+- canvas dimensions
+- duration in seconds
+- minimum official CLI version
+- safe install targets
+- self-contained composition files
+- MIT upstream license and attribution
+
+The production registry currently contains:
+
+- **239** item manifests
+- **239** installable self-contained HTML files
+- **0** runtime-relative bundle dependencies
+- **239** standalone compositions
+
+## Verification
+
+### Render parity
+
+| Gate | Result |
+|---|---:|
+| Real Remotion reference MP4s | 239/239 |
+| Real HyperFrames candidate MP4s | 239/239 |
+| Exact frame-count matches | 239/239 |
+| ffmpeg MP4-vs-MP4 SSIM ≥ 0.95 | 239/239 |
+| Combined minimum SSIM | 0.950913 |
+| Combined mean SSIM | 0.993362 |
+| UI source/fixture audit | 44/44 |
+| UI exact Geist face audit | 44/44 |
+| UI browser seek audit | 132/132 |
+| Official registry browser seek audit | 717/717 |
+| Official schema/file audit | 239 items, 239 files, 0 failures |
+| Generated-runtime determinism audit | 48/48 exact screenshot pairs |
+
+The UI batch's lowest aggregate score is `telegram-chat-flow` at **0.993087**; its lowest individual frame is **0.989391**. Content-local sampled-frame MAE, bbox/centroid diagnostics, contact sheets, and manual visual inspection supplement SSIM for sparse UI scenes.
+
+### Evidence catalog
+
+The complete side-by-side catalog contains **239 unique pairs**, **17 reels**, and preserves **28,945 source frames as 28,945 reel frames**:
+
+https://discord.com/channels/1189814193667440700/1526060846181253170
+
+The four UI reel attachments were downloaded back from Discord and compared against local media. All decoded pixels match with ffmpeg `SSIM All = 1.000000`; the 239-entry JSON manifest matches byte-for-byte.
+
+Machine-readable local audit reports are written under `comparisons/` and are intentionally separate from committed comparison MP4s.
+
+## Development
+
+```bash
+pnpm install --frozen-lockfile
 pnpm build
-pnpm test          # vitest: remotion-compat, parity-core, schema, compiler, validator, parity-runner
+pnpm test
+pnpm typecheck
+pnpm registry:validate
 ```
 
-Try the CLI (non-interactive, agent-friendly):
+Regenerate official registry files from the evidence-backed source allowlist:
 
 ```bash
-node packages/cli/dist/index.js list
-node packages/cli/dist/index.js search "premium hero title"
-node packages/cli/dist/index.js info kinetic-headline
-node packages/cli/dist/index.js validate <some-composition.html> --json
+pnpm registry:build
 ```
 
-Compile a composition from a spec:
+Key production audits:
 
 ```bash
-node packages/cli/dist/index.js create --from examples/gemmy-launch.json --output ./out
+node scripts/official-registry-runtime-audit.js
+python scripts/validate-official-registry.py
+python scripts/verify-clean-install.py \
+  --project F:/tmp/hypercn-cleanroom \
+  --result F:/tmp/hypercn-cleanroom-add-sequential.json
 ```
 
-## Exact-port parity: the defining bar
+## Provenance
 
-> A Remocn port is not complete when it looks correct. It is complete only when
-> every canonical frame matches exactly (PRD §47).
+- Upstream repository: `Remocn/remocn`
+- Pinned upstream commit: `33d2fe89183f9301673924768756baa2b9f78aeb`
+- Port target: official HyperFrames HTML composition/runtime contract
+- Upstream registry items: MIT
+- Hypercn tooling and original repository code: Apache-2.0 unless a file states otherwise
 
-`hfm parity test <id>` enforces `rgbaTolerance: 0` (no threshold, SSIM, blur,
-or ignored regions). It **blocks** a component labeled `exact-port` that has no
-real captured Remocn baseline — and it will not invent a passing result. The
-parity-runner is real and tested against synthetic frames; wiring it to a
-pinned Chromium + vendored fonts is the remaining Phase 1 work (PRD §43).
-
-## Repository layout
-
-```
-packages/      remotion-compat, parity-core, schema, compiler, validator, cli, parity-runner
-registry/      primitives, components, scenes, compositions, themes
-toolchains/    canonical/ (reproducibility manifest + pinned toolchain.json)
-skills/        generic, codex, claude-code, opencode
-docs/          architecture, parity, agents (to be expanded)
-examples/      gemmy-launch.json sample spec
-```
-
-## Implementation language
-
-TypeScript + Node (PRD §33). No Python required. Generated HyperFrames output
-is plain HTML/CSS/JS with no React runtime (PRD §5.1).
-
-## License
-
-Apache-2.0 (this project). Remocn-derived components retain MIT attribution in
-their `license/NOTICE` and stay `parity-pending` until parity passes.
+Generated ports preserve upstream attribution in every `registry-item.json`.

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "chat-flow",
+  "type": "hyperframes:block",
+  "title": "Chat Flow",
+  "description": "A messaging composition: an outgoing message types into the composer, the send button presses, and the bubble rises in; the other side shows a typing indicator that swaps into the reply, and reactions pop in. A pure orchestrator \u2014 every channel comes from a composed primitive's hook (Input, MessageBubble, TypingIndicator).",
+  "tags": [
+    "remocn",
+    "ui",
+    "parity-verified"
+  ],
+  "author": "Remocn / Hypercn",
+  "authorUrl": "https://github.com/Remocn/remocn",
+  "license": "MIT",
+  "minCliVersion": "0.7.55",
+  "dimensions": {
+    "width": 432,
+    "height": 768
+  },
+  "duration": 12.0,
+  "files": [
+    {
+      "path": "index.html",
+      "target": "compositions/chat-flow/index.html",
+      "type": "hyperframes:composition"
+    }
+  ]
+}

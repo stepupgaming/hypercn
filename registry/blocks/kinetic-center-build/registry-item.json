@@ -1,0 +1,28 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "kinetic-center-build",
+  "type": "hyperframes:block",
+  "title": "Kinetic Center Build",
+  "description": "Frame-accurate HyperFrames port of the Remocn Kinetic Center Build composition.",
+  "tags": [
+    "remocn",
+    "motion",
+    "parity-verified"
+  ],
+  "author": "Remocn / Hypercn",
+  "authorUrl": "https://github.com/Remocn/remocn",
+  "license": "MIT",
+  "minCliVersion": "0.7.55",
+  "dimensions": {
+    "width": 1280,
+    "height": 720
+  },
+  "duration": 2.0,
+  "files": [
+    {
+      "path": "index.html",
+      "target": "compositions/kinetic-center-build/index.html",
+      "type": "hyperframes:composition"
+    }
+  ]
+}

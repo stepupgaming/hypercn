@@ -1,0 +1,28 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "line-by-line-slide",
+  "type": "hyperframes:block",
+  "title": "Line By Line Slide",
+  "description": "Frame-accurate HyperFrames port of the Remocn Line By Line Slide composition.",
+  "tags": [
+    "remocn",
+    "motion",
+    "parity-verified"
+  ],
+  "author": "Remocn / Hypercn",
+  "authorUrl": "https://github.com/Remocn/remocn",
+  "license": "MIT",
+  "minCliVersion": "0.7.55",
+  "dimensions": {
+    "width": 1280,
+    "height": 720
+  },
+  "duration": 3.0,
+  "files": [
+    {
+      "path": "index.html",
+      "target": "compositions/line-by-line-slide/index.html",
+      "type": "hyperframes:composition"
+    }
+  ]
+}

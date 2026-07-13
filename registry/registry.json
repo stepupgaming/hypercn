@@ -1,0 +1,963 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry.json",
+  "name": "hypercn",
+  "homepage": "https://github.com/stepupgaming/hypercn",
+  "items": [
+    {
+      "name": "a1-product-demo",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "accordion",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "ai-prompt-flow",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "alert-dialog",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "animated-bar-chart",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "animated-line-chart",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "backdrop",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "blur-in",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "blur-out-up",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "bottom-up-letters",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "button",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "caret",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "chat-flow",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "chat-gpt",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "chat-to-preview-layout",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "checkbox",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "checkout-flow",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "claude-chat",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "claude-code",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "combobox",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "command-menu",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "command-menu-item",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "confetti",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "context-menu",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "cursor",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "data-flow-pipes",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "dialog",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "drawer",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "drift",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "dropdown-menu",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "dropdown-menu-item",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "dynamic-grid",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "ecosystem-constellation",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "fade-through",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "field",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "focus-blur-resolve",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "github-sponsors",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "github-stars",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "glass-code-block",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "glass-code-walk",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-activity",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-alert-triangle",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-arrow-down",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-arrow-left",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-arrow-right",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-arrow-up",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-at-sign",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-award",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-bar-chart-3",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-bell",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-bookmark",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-calendar",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-camera",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-check",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-check-circle",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-chevron-down",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-chevron-left",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-chevron-right",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-chevron-up",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-clock",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-cloud",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-code",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-copy",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-credit-card",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-crown",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-database",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-dollar-sign",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-download",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-external-link",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-eye",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-eye-off",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-file-text",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-filter",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-flame",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-folder",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-gem",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-gift",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-globe",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-heart",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-help-circle",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-home",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-image",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-inbox",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-info",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-key",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-layout-grid",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-link",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-loader",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-lock",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-log-out",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-mail",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-maximize",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-menu",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-message-circle",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-mic",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-monitor",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-moon",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-more-horizontal",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-package",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-party-popper",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-pause",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-pencil",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-phone",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-play",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-plus",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-plus-circle",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-refresh-cw",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-rocket",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-save",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-search",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-send",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-settings",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-share-2",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-shield",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-shopping-cart",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-skip-forward",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-smartphone",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-sparkles",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-star",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-sun",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-tag",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-target",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-terminal",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-thumbs-up",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-timer",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-trash",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-trending-down",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-trending-up",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-trophy",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-upload",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-user",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-user-plus",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-users",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-video",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-volume-2",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-volume-x",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-wallet",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-x",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-x-circle",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "icon-zap",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "imessage-chat-flow",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "infinite-bento-pan",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "infinite-marquee",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "inline-highlight",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "input",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "kinetic-center-build",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "line-by-line-slide",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "live-code-compilation",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "logo-enter",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "marker-highlight",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "mask-reveal-up",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "matrix-decode",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "mesh-gradient-bg",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "message-bubble",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "micro-scale-fade",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "number-wheel",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "onboarding-stepper-flow",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "opencode",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "per-character-rise",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "per-word-crossfade",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "perspective-marquee",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "popover",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "progress",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "progress-steps",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "radio",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "resizable",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "rgb-glitch-text",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "rolling-number",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "rolodex-flip",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "scale-down-fade",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "select",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "select-item",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "settings-toggle-flow",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "shader-color-panels",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "shader-dithering",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "shader-dot-orbit",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "shader-god-rays",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "shader-grain-gradient",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "shader-liquid-metal",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "shader-mesh-gradient",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "shader-metaballs",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "shader-neuro-noise",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "shader-perlin-noise",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "shader-pulsing-border",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "shader-simplex-noise",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "shader-smoke-ring",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "shader-spiral",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "shader-swirl",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "shader-voronoi",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "shader-warp",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "shader-water",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "shared-axis-y",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "shared-axis-z",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "sheet",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "shimmer-sweep",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "short-slide-down",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "short-slide-right",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "signup-flow",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "simulated-cursor",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "skeleton",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "skeleton-block",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "slider",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "slot-machine-roll",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "soft-blur-in",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "spinner",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "spotlight-card",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "spring-scale-in",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "staggered-fade-up",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "stepper",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "strikethrough-replace",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "switch",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "tabs",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "telegram-chat-flow",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "terminal-cursor-zoom",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "terminal-simulator",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "toast",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "toggle-group",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "tooltip",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "top-down-letters",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "tracking-in",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "trans-dither-dissolve",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "trans-focus-pull",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "trans-grain-dissolve",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "trans-perlin-dissolve",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "trans-push-through",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "trans-ripple-zoom",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "trans-smoke-dissolve",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "trans-swirl-dissolve",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "trans-warp-dissolve",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "trans-wave-wipe",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "trans-whip-pan",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "trans-zoom-blur",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "typewriter",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "typing-indicator",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "v0",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "value-swap",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "volumetric-rays",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "x-follow-card",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "x-followers-overview",
+      "type": "hyperframes:block"
+    }
+  ]
+}

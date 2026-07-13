@@ -1,0 +1,28 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "icon-timer",
+  "type": "hyperframes:block",
+  "title": "Icon Timer",
+  "description": "Frame-accurate HyperFrames port of the Remocn Icon Timer composition.",
+  "tags": [
+    "remocn",
+    "motion",
+    "parity-verified"
+  ],
+  "author": "Remocn / Hypercn",
+  "authorUrl": "https://github.com/Remocn/remocn",
+  "license": "MIT",
+  "minCliVersion": "0.7.55",
+  "dimensions": {
+    "width": 48,
+    "height": 48
+  },
+  "duration": 3.0,
+  "files": [
+    {
+      "path": "index.html",
+      "target": "compositions/icon-timer/index.html",
+      "type": "hyperframes:composition"
+    }
+  ]
+}

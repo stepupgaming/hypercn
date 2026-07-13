@@ -1,0 +1,28 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "blur-in",
+  "type": "hyperframes:block",
+  "title": "Blur In",
+  "description": "A wrapper that reveals a single child with blur + opacity + a directional offset; a pure state atom, theme-independent \u2014 its context is a motion config (blur/distance/axis), not a theme.",
+  "tags": [
+    "remocn",
+    "ui",
+    "parity-verified"
+  ],
+  "author": "Remocn / Hypercn",
+  "authorUrl": "https://github.com/Remocn/remocn",
+  "license": "MIT",
+  "minCliVersion": "0.7.55",
+  "dimensions": {
+    "width": 1280,
+    "height": 720
+  },
+  "duration": 1.3333333333333333,
+  "files": [
+    {
+      "path": "index.html",
+      "target": "compositions/blur-in/index.html",
+      "type": "hyperframes:composition"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "focus-blur-resolve",
+  "type": "hyperframes:block",
+  "title": "Focus Blur Resolve",
+  "description": "Frame-accurate HyperFrames port of the Remocn Focus Blur Resolve composition.",
+  "tags": [
+    "remocn",
+    "motion",
+    "parity-verified"
+  ],
+  "author": "Remocn / Hypercn",
+  "authorUrl": "https://github.com/Remocn/remocn",
+  "license": "MIT",
+  "minCliVersion": "0.7.55",
+  "dimensions": {
+    "width": 1280,
+    "height": 720
+  },
+  "duration": 3.0,
+  "files": [
+    {
+      "path": "index.html",
+      "target": "compositions/focus-blur-resolve/index.html",
+      "type": "hyperframes:composition"
+    }
+  ]
+}

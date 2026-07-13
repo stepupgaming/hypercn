@@ -1,0 +1,28 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "resizable",
+  "type": "hyperframes:block",
+  "title": "Resizable",
+  "description": "Two panels split by a draggable handle, where the split ratio is a numeric channel plus a handle idle/hover/press channel (dual-channel value-channel deviation). The Resizable renderer is pure (clamped 0\u20131 ratio, handle scale, grab-ring opacity); useResizableTransition reads the frame and eases both channels \u2014 ratio as a numeric lerp, the handle visual from its state presets. Horizontal and vertical splits; 1px divider + centered grip pill with a derived grab ring.",
+  "tags": [
+    "remocn",
+    "ui",
+    "parity-verified"
+  ],
+  "author": "Remocn / Hypercn",
+  "authorUrl": "https://github.com/Remocn/remocn",
+  "license": "MIT",
+  "minCliVersion": "0.7.55",
+  "dimensions": {
+    "width": 1280,
+    "height": 720
+  },
+  "duration": 6.833333333333333,
+  "files": [
+    {
+      "path": "index.html",
+      "target": "compositions/resizable/index.html",
+      "type": "hyperframes:composition"
+    }
+  ]
+}

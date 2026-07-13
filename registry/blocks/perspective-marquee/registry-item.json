@@ -1,0 +1,28 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "perspective-marquee",
+  "type": "hyperframes:block",
+  "title": "Perspective Marquee",
+  "description": "Frame-accurate HyperFrames port of the Remocn Perspective Marquee composition.",
+  "tags": [
+    "remocn",
+    "motion",
+    "parity-verified"
+  ],
+  "author": "Remocn / Hypercn",
+  "authorUrl": "https://github.com/Remocn/remocn",
+  "license": "MIT",
+  "minCliVersion": "0.7.55",
+  "dimensions": {
+    "width": 1280,
+    "height": 720
+  },
+  "duration": 8.0,
+  "files": [
+    {
+      "path": "index.html",
+      "target": "compositions/perspective-marquee/index.html",
+      "type": "hyperframes:composition"
+    }
+  ]
+}

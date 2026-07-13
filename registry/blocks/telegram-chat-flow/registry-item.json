@@ -1,0 +1,28 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "telegram-chat-flow",
+  "type": "hyperframes:block",
+  "title": "Telegram Chat Flow",
+  "description": "A Telegram-styled messaging composition: tailed bubbles (white incoming, blue outgoing) with in-bubble timestamps and delivery checks, a header that flips to 'typing\u2026' while the other side replies, reaction chips, and a Telegram composer that types the outgoing message before sending. Self-contained \u2014 it owns its timeline and only composes the caret primitive.",
+  "tags": [
+    "remocn",
+    "ui",
+    "parity-verified"
+  ],
+  "author": "Remocn / Hypercn",
+  "authorUrl": "https://github.com/Remocn/remocn",
+  "license": "MIT",
+  "minCliVersion": "0.7.55",
+  "dimensions": {
+    "width": 432,
+    "height": 768
+  },
+  "duration": 12.0,
+  "files": [
+    {
+      "path": "index.html",
+      "target": "compositions/telegram-chat-flow/index.html",
+      "type": "hyperframes:composition"
+    }
+  ]
+}

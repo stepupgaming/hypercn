@@ -1,0 +1,28 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "icon-chevron-up",
+  "type": "hyperframes:block",
+  "title": "Icon Chevron Up",
+  "description": "Frame-accurate HyperFrames port of the Remocn Icon Chevron Up composition.",
+  "tags": [
+    "remocn",
+    "motion",
+    "parity-verified"
+  ],
+  "author": "Remocn / Hypercn",
+  "authorUrl": "https://github.com/Remocn/remocn",
+  "license": "MIT",
+  "minCliVersion": "0.7.55",
+  "dimensions": {
+    "width": 48,
+    "height": 48
+  },
+  "duration": 3.0,
+  "files": [
+    {
+      "path": "index.html",
+      "target": "compositions/icon-chevron-up/index.html",
+      "type": "hyperframes:composition"
+    }
+  ]
+}

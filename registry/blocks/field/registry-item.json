@@ -1,0 +1,28 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "field",
+  "type": "hyperframes:block",
+  "title": "Field",
+  "description": "A static layout family for composing labeled form controls, modeled on shadcn's Field: FieldGroup \u25b8 Field \u25b8 FieldLabel / FieldControl / FieldDescription. Reads no frame and holds no state \u2014 colors come from the resolved theme. FieldControl is a relative fixed-height slot for the absolute remocn-ui controls (Input, Button).",
+  "tags": [
+    "remocn",
+    "ui",
+    "parity-verified"
+  ],
+  "author": "Remocn / Hypercn",
+  "authorUrl": "https://github.com/Remocn/remocn",
+  "license": "MIT",
+  "minCliVersion": "0.7.55",
+  "dimensions": {
+    "width": 1280,
+    "height": 720
+  },
+  "duration": 4.0,
+  "files": [
+    {
+      "path": "index.html",
+      "target": "compositions/field/index.html",
+      "type": "hyperframes:composition"
+    }
+  ]
+}

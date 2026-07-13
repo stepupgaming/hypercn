@@ -1,0 +1,28 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "mesh-gradient-bg",
+  "type": "hyperframes:block",
+  "title": "Mesh Gradient Bg",
+  "description": "Frame-accurate HyperFrames port of the Remocn Mesh Gradient Bg composition.",
+  "tags": [
+    "remocn",
+    "motion",
+    "parity-verified"
+  ],
+  "author": "Remocn / Hypercn",
+  "authorUrl": "https://github.com/Remocn/remocn",
+  "license": "MIT",
+  "minCliVersion": "0.7.55",
+  "dimensions": {
+    "width": 1280,
+    "height": 720
+  },
+  "duration": 5.0,
+  "files": [
+    {
+      "path": "index.html",
+      "target": "compositions/mesh-gradient-bg/index.html",
+      "type": "hyperframes:composition"
+    }
+  ]
+}

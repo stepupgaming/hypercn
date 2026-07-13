@@ -1,0 +1,28 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "icon-bar-chart-3",
+  "type": "hyperframes:block",
+  "title": "Icon Bar Chart 3",
+  "description": "Frame-accurate HyperFrames port of the Remocn Icon Bar Chart 3 composition.",
+  "tags": [
+    "remocn",
+    "motion",
+    "parity-verified"
+  ],
+  "author": "Remocn / Hypercn",
+  "authorUrl": "https://github.com/Remocn/remocn",
+  "license": "MIT",
+  "minCliVersion": "0.7.55",
+  "dimensions": {
+    "width": 48,
+    "height": 48
+  },
+  "duration": 3.0,
+  "files": [
+    {
+      "path": "index.html",
+      "target": "compositions/icon-bar-chart-3/index.html",
+      "type": "hyperframes:composition"
+    }
+  ]
+}

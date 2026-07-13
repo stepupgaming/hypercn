@@ -1,0 +1,28 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "signup-flow",
+  "type": "hyperframes:block",
+  "title": "Signup Flow",
+  "description": "A signup card composition: a real shadcn-style card (header, labeled Full Name / Email / Password / Confirm fields, primary + Google-outline buttons, sign-in footer) whose cursor fills each field top-to-bottom, then clicks Create account (hover \u2192 press \u2192 loading \u2192 success) as a success toast slides in. A pure orchestrator \u2014 every channel comes from a composed primitive's transition hook.",
+  "tags": [
+    "remocn",
+    "ui",
+    "parity-verified"
+  ],
+  "author": "Remocn / Hypercn",
+  "authorUrl": "https://github.com/Remocn/remocn",
+  "license": "MIT",
+  "minCliVersion": "0.7.55",
+  "dimensions": {
+    "width": 1280,
+    "height": 720
+  },
+  "duration": 12.666666666666666,
+  "files": [
+    {
+      "path": "index.html",
+      "target": "compositions/signup-flow/index.html",
+      "type": "hyperframes:composition"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "checkout-flow",
+  "type": "hyperframes:block",
+  "title": "Checkout Flow",
+  "description": "A cursor-driven checkout card: the card and its fields blur-in, then the pointer flips a billing-cycle toggle, types a card number, ticks the terms checkbox, and presses Pay through to success, ending in a toast. A pure orchestrator \u2014 every channel comes from a composed primitive's transition hook.",
+  "tags": [
+    "remocn",
+    "ui",
+    "parity-verified"
+  ],
+  "author": "Remocn / Hypercn",
+  "authorUrl": "https://github.com/Remocn/remocn",
+  "license": "MIT",
+  "minCliVersion": "0.7.55",
+  "dimensions": {
+    "width": 1280,
+    "height": 720
+  },
+  "duration": 10.666666666666666,
+  "files": [
+    {
+      "path": "index.html",
+      "target": "compositions/checkout-flow/index.html",
+      "type": "hyperframes:composition"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+const fs=require('fs'),path=require('path'),cp=require('child_process');
+const ROOT=path.resolve(__dirname,'..'),PROJECT=process.argv[2]||'F:/tmp/hypercn-cleanroom',OUT=process.argv[3]||'F:/tmp/hypercn-cleanroom-add-sequential.json';
+const registry=JSON.parse(fs.readFileSync(path.join(ROOT,'registry','registry.json'),'utf8')),ids=registry.items.map(x=>x.name);const dest=path.join(PROJECT,'compositions');fs.rmSync(dest,{recursive:true,force:true});
+const results=[],fail=[];for(let i=0;i<ids.length;i++){const id=ids[i],p=cp.spawnSync('pnpm',['exec','hyperframes','add',id,'--dir',PROJECT,'--no-clipboard','--json'],{cwd:ROOT,encoding:'utf8',timeout:120000,shell:process.platform==='win32'});let data=null;try{data=JSON.parse((p.stdout||'').trim())}catch{}
+const ok=p.status===0&&data?.ok===true&&data.name===id;results.push({id,ok,status:p.status,error:p.error?String(p.error):null,written:data?.written||[],warnings:data?.warnings||[],stderr:(p.stderr||'').trim()});if(!ok)fail.push(results.at(-1));console.log(`OFFICIAL_ADD ${i+1}/${ids.length} ${id} ${ok?'OK':'FAIL'}`)}
+const report={ok:fail.length===0,installed:results.filter(x=>x.ok).map(x=>x.id),expected:ids.length,failures:fail,results};fs.writeFileSync(OUT,JSON.stringify(report,null,2));console.log(`OFFICIAL_ADD_ALL installed=${report.installed.length} failures=${fail.length}`);if(fail.length)process.exit(1);

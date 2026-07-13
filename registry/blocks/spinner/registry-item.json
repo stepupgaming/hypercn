@@ -1,0 +1,28 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "spinner",
+  "type": "hyperframes:block",
+  "title": "Spinner",
+  "description": "A deterministic spinning arc that loops on the Remotion frame \u2014 a pure motion atom with no state.",
+  "tags": [
+    "remocn",
+    "ui",
+    "parity-verified"
+  ],
+  "author": "Remocn / Hypercn",
+  "authorUrl": "https://github.com/Remocn/remocn",
+  "license": "MIT",
+  "minCliVersion": "0.7.55",
+  "dimensions": {
+    "width": 1280,
+    "height": 720
+  },
+  "duration": 4.0,
+  "files": [
+    {
+      "path": "index.html",
+      "target": "compositions/spinner/index.html",
+      "type": "hyperframes:composition"
+    }
+  ]
+}

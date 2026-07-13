@@ -1,0 +1,28 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "caret",
+  "type": "hyperframes:block",
+  "title": "Caret",
+  "description": "A blinking text caret \u2014 a controlled vertical bar, or a pure motion atom that blinks deterministically from useCurrentFrame.",
+  "tags": [
+    "remocn",
+    "ui",
+    "parity-verified"
+  ],
+  "author": "Remocn / Hypercn",
+  "authorUrl": "https://github.com/Remocn/remocn",
+  "license": "MIT",
+  "minCliVersion": "0.7.55",
+  "dimensions": {
+    "width": 1280,
+    "height": 720
+  },
+  "duration": 4.0,
+  "files": [
+    {
+      "path": "index.html",
+      "target": "compositions/caret/index.html",
+      "type": "hyperframes:composition"
+    }
+  ]
+}
