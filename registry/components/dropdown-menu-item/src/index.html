@@ -9,8 +9,7 @@ html,body{margin:0;padding:0;background:#fff;color:#171717;overflow:hidden}
 <div id="stage" data-composition-id="dropdown-menu-item" data-start="0" data-width="1280" data-height="720" data-duration="4" data-fps="30"><div id="fx"></div></div>
 <script>
 const FPS=30,ID="dropdown-menu-item",props={"label":"Profile","state":"hover"},cfg={fps:FPS,durationInFrames:120,width:1280,height:720};
-</script>
-<script>"use strict";
+"use strict";
 (() => {
   var __create = Object.create;
   var __defProp = Object.defineProperty;
@@ -714,9 +713,9 @@ const FPS=30,ID="dropdown-menu-item",props={"label":"Profile","state":"hover"},c
           return localPerformance.now();
         };
       } else {
-        localDate = Date, initialTime = local0;
+        localDate = Date, initialTime = localDate.now();
         exports.unstable_now = function() {
-          return local0 - initialTime;
+          return localDate.now() - initialTime;
         };
       }
       var localPerformance;
@@ -1617,7 +1616,7 @@ const FPS=30,ID="dropdown-menu-item",props={"label":"Profile","state":"hover"},c
           ReactDOMSharedInternals.p = previousPriority;
         }
       }
-      var randomKey = 0.3141592653589793.toString(36).slice(2);
+      var randomKey = Math.random().toString(36).slice(2);
       var internalInstanceKey = "__reactFiber$" + randomKey;
       var internalPropsKey = "__reactProps$" + randomKey;
       var internalContainerInstanceKey = "__reactContainer$" + randomKey;
@@ -2235,7 +2234,7 @@ const FPS=30,ID="dropdown-menu-item",props={"label":"Profile","state":"hover"},c
         bubbles: 0,
         cancelable: 0,
         timeStamp: function(event) {
-          return event.timeStamp || 0;
+          return event.timeStamp || Date.now();
         },
         defaultPrevented: 0,
         isTrusted: 0
@@ -9992,7 +9991,7 @@ const FPS=30,ID="dropdown-menu-item",props={"label":"Profile","state":"hover"},c
           isCapturePhaseListener
         );
       }
-      var listeningMarker = "_reactListening" + 0.3141592653589793.toString(36).slice(2);
+      var listeningMarker = "_reactListening" + Math.random().toString(36).slice(2);
       function listenToAllSupportedEvents(rootContainerElement) {
         if (!rootContainerElement[listeningMarker]) {
           rootContainerElement[listeningMarker] = true;
@@ -12922,14 +12921,147 @@ const FPS=30,ID="dropdown-menu-item",props={"label":"Profile","state":"hover"},c
   var import_react_dom = __toESM(require_react_dom(), 1);
   var import_client = __toESM(require_client(), 1);
 
-  // registry/remocn-ui/dropdown-menu-item/index.tsx
-  var dropdown_menu_item_exports = {};
-  __export(dropdown_menu_item_exports, {
-    DropdownMenuItem: () => DropdownMenuItem,
-    DropdownMenuItemRow: () => DropdownMenuItemRow,
-    dropdownMenuItemStyle: () => dropdownMenuItemStyle,
-    dropdownMenuItemStyleContext: () => dropdownMenuItemStyleContext
+  // src/remotion/ui-showcase-scenes.tsx
+  var ui_showcase_scenes_exports = {};
+  __export(ui_showcase_scenes_exports, {
+    DropdownMenuItemShowcase: () => DropdownMenuItemShowcase,
+    SpinnerShowcase: () => SpinnerShowcase
   });
+
+  // transpile/_fontstubs/_stub_font_Geist.mjs
+  function loadFont() {
+    return { fontFamily: "Geist" };
+  }
+
+  // transpile/remotion-shim.mjs
+  var React = __toESM(require_react(), 1);
+  var import_hfm_runtime = __toESM(require_hfm_runtime(), 1);
+  var VideoConfigCtx = React.createContext(null);
+  var FrameCtx = React.createContext(null);
+  function useCurrentFrame() {
+    const ctx = React.useContext(FrameCtx);
+    if (ctx != null) return ctx;
+    return globalThis.__HFM_FRAME__ ?? 0;
+  }
+  function useVideoConfig() {
+    const ctx = React.useContext(VideoConfigCtx);
+    if (ctx) return ctx;
+    return globalThis.__HFM_VIDEOCFG__ ?? { fps: 30, durationInFrames: 90, width: 1280, height: 720 };
+  }
+  function AbsoluteFill({ children, style, ...other }) {
+    return React.createElement("div", {
+      ...other,
+      style: {
+        position: "absolute",
+        top: 0,
+        left: 0,
+        right: 0,
+        bottom: 0,
+        width: "100%",
+        height: "100%",
+        display: "flex",
+        flexDirection: "column",
+        ...style || {}
+      }
+    }, children);
+  }
+  function Sequence({ children, from = 0, durationInFrames }) {
+    const f3 = useCurrentFrame();
+    if (f3 < from) return null;
+    if (durationInFrames != null && f3 >= from + durationInFrames) return null;
+    const parent = useVideoConfig();
+    const sub = { ...parent, durationInFrames: durationInFrames != null ? durationInFrames : parent.durationInFrames };
+    const out = React.createElement(
+      FrameCtx.Provider,
+      { value: f3 - from },
+      React.createElement(
+        VideoConfigCtx.Provider,
+        { value: sub },
+        typeof children === "function" ? children({}) : children
+      )
+    );
+    return out;
+  }
+  function SeriesSequence({ children }) {
+    return React.createElement(React.Fragment, null, children);
+  }
+  function flattenSeriesChildren(children, out = []) {
+    React.Children.forEach(children, (child) => {
+      if (child == null) return;
+      if (React.isValidElement(child) && child.type === React.Fragment) {
+        flattenSeriesChildren(child.props.children, out);
+        return;
+      }
+      out.push(child);
+    });
+    return out;
+  }
+  function Series({ children }) {
+    let startFrame = 0;
+    const flat = flattenSeriesChildren(children);
+    return flat.map((child, i) => {
+      if (typeof child === "string") {
+        if (child.trim() === "") return null;
+        throw new TypeError(`<Series> only accepts <Series.Sequence> children; got string at index ${i}`);
+      }
+      if (!React.isValidElement(child) || child.type !== SeriesSequence) {
+        throw new TypeError(`<Series> only accepts <Series.Sequence> children at index ${i}`);
+      }
+      const durationInFrames = child.props.durationInFrames;
+      const offset = child.props.offset ?? 0;
+      if (!Number.isFinite(durationInFrames) || durationInFrames <= 0) {
+        throw new TypeError(`Invalid Series.Sequence durationInFrames at index ${i}: ${durationInFrames}`);
+      }
+      if (!Number.isFinite(offset) || offset % 1 !== 0) {
+        throw new TypeError(`Invalid Series.Sequence offset at index ${i}: ${offset}`);
+      }
+      const currentStartFrame = startFrame + offset;
+      startFrame += durationInFrames + offset;
+      return React.createElement(
+        Sequence,
+        { key: child.key ?? `series-${i}`, from: currentStartFrame, durationInFrames },
+        child
+      );
+    });
+  }
+  Series.Sequence = SeriesSequence;
+  var motion = new Proxy({}, { get: () => (props) => React.createElement("div", props) });
+
+  // registry/remocn-ui/spinner/index.tsx
+  var import_jsx_runtime = __toESM(require_jsx_runtime());
+  function Spinner({
+    size = 20,
+    color = "currentColor",
+    speed = 1,
+    strokeWidth = 2.5,
+    className
+  }) {
+    const rotation = useCurrentFrame() * speed * 6;
+    return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
+      "svg",
+      {
+        className,
+        width: size,
+        height: size,
+        viewBox: "0 0 24 24",
+        fill: "none",
+        style: { transform: `rotate(${rotation}deg)` },
+        children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
+          "circle",
+          {
+            cx: "12",
+            cy: "12",
+            r: "9",
+            stroke: color,
+            strokeWidth,
+            strokeLinecap: "round",
+            strokeDasharray: "44",
+            strokeDashoffset: "33"
+          }
+        )
+      }
+    );
+  }
 
   // node_modules/culori/src/rgb/parseNumber.js
   var parseNumber = (color, len) => {
@@ -16731,85 +16863,8 @@ const FPS=30,ID="dropdown-menu-item",props={"label":"Profile","state":"hover"},c
     return { ...base, ...ctx.theme, ...override };
   }
 
-  // transpile/remotion-shim.mjs
-  var React = __toESM(require_react(), 1);
-  var import_hfm_runtime = __toESM(require_hfm_runtime(), 1);
-  var VideoConfigCtx = React.createContext(null);
-  var FrameCtx = React.createContext(null);
-  function useCurrentFrame() {
-    const ctx = React.useContext(FrameCtx);
-    if (ctx != null) return ctx;
-    return globalThis.__HFM_FRAME__ ?? 0;
-  }
-  function useVideoConfig() {
-    const ctx = React.useContext(VideoConfigCtx);
-    if (ctx) return ctx;
-    return globalThis.__HFM_VIDEOCFG__ ?? { fps: 30, durationInFrames: 90, width: 1280, height: 720 };
-  }
-  function Sequence({ children, from = 0, durationInFrames }) {
-    const f3 = useCurrentFrame();
-    if (f3 < from) return null;
-    if (durationInFrames != null && f3 >= from + durationInFrames) return null;
-    const parent = useVideoConfig();
-    const sub = { ...parent, durationInFrames: durationInFrames != null ? durationInFrames : parent.durationInFrames };
-    const out = React.createElement(
-      FrameCtx.Provider,
-      { value: f3 - from },
-      React.createElement(
-        VideoConfigCtx.Provider,
-        { value: sub },
-        typeof children === "function" ? children({}) : children
-      )
-    );
-    return out;
-  }
-  function SeriesSequence({ children }) {
-    return React.createElement(React.Fragment, null, children);
-  }
-  function flattenSeriesChildren(children, out = []) {
-    React.Children.forEach(children, (child) => {
-      if (child == null) return;
-      if (React.isValidElement(child) && child.type === React.Fragment) {
-        flattenSeriesChildren(child.props.children, out);
-        return;
-      }
-      out.push(child);
-    });
-    return out;
-  }
-  function Series({ children }) {
-    let startFrame = 0;
-    const flat = flattenSeriesChildren(children);
-    return flat.map((child, i) => {
-      if (typeof child === "string") {
-        if (child.trim() === "") return null;
-        throw new TypeError(`<Series> only accepts <Series.Sequence> children; got string at index ${i}`);
-      }
-      if (!React.isValidElement(child) || child.type !== SeriesSequence) {
-        throw new TypeError(`<Series> only accepts <Series.Sequence> children at index ${i}`);
-      }
-      const durationInFrames = child.props.durationInFrames;
-      const offset = child.props.offset ?? 0;
-      if (!Number.isFinite(durationInFrames) || durationInFrames <= 0) {
-        throw new TypeError(`Invalid Series.Sequence durationInFrames at index ${i}: ${durationInFrames}`);
-      }
-      if (!Number.isFinite(offset) || offset % 1 !== 0) {
-        throw new TypeError(`Invalid Series.Sequence offset at index ${i}: ${offset}`);
-      }
-      const currentStartFrame = startFrame + offset;
-      startFrame += durationInFrames + offset;
-      return React.createElement(
-        Sequence,
-        { key: child.key ?? `series-${i}`, from: currentStartFrame, durationInFrames },
-        child
-      );
-    });
-  }
-  Series.Sequence = SeriesSequence;
-  var motion = new Proxy({}, { get: () => (props) => React.createElement("div", props) });
-
   // registry/remocn-ui/dropdown-menu-item/index.tsx
-  var import_jsx_runtime = __toESM(require_jsx_runtime());
+  var import_jsx_runtime2 = __toESM(require_jsx_runtime());
   function dropdownMenuItemStyleContext(theme) {
     return {
       idleBg: theme.popover,
@@ -16839,7 +16894,7 @@ const FPS=30,ID="dropdown-menu-item",props={"label":"Profile","state":"hover"},c
     const theme = useRemocnTheme(themeOverride, "light");
     const ctx = dropdownMenuItemStyleContext(theme);
     const v = style ?? dropdownMenuItemStyle(state, ctx);
-    return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
+    return /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(
       "div",
       {
         style: {
@@ -16855,7 +16910,7 @@ const FPS=30,ID="dropdown-menu-item",props={"label":"Profile","state":"hover"},c
           letterSpacing: "-0.01em",
           boxSizing: "border-box"
         },
-        children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: label })
+        children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("span", { children: label })
       }
     );
   }
@@ -16867,7 +16922,7 @@ const FPS=30,ID="dropdown-menu-item",props={"label":"Profile","state":"hover"},c
     theme: themeOverride,
     className
   }) {
-    return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
+    return /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(
       "div",
       {
         className,
@@ -16880,7 +16935,7 @@ const FPS=30,ID="dropdown-menu-item",props={"label":"Profile","state":"hover"},c
           background: "transparent",
           fontFamily: "var(--font-geist-sans), -apple-system, BlinkMacSystemFont, sans-serif"
         },
-        children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
+        children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(
           DropdownMenuItemRow,
           {
             style,
@@ -16894,9 +16949,48 @@ const FPS=30,ID="dropdown-menu-item",props={"label":"Profile","state":"hover"},c
     );
   }
 
+  // src/remotion/ui-showcase-scenes.tsx
+  var import_jsx_runtime3 = __toESM(require_jsx_runtime());
+  var { fontFamily: GEIST } = loadFont();
+  function Centered({ children }) {
+    return /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(
+      AbsoluteFill,
+      {
+        style: {
+          backgroundColor: "#fff",
+          color: "#171717",
+          alignItems: "center",
+          justifyContent: "center",
+          ["--font-geist-sans"]: GEIST,
+          fontFamily: GEIST
+        },
+        children
+      }
+    );
+  }
+  function SpinnerShowcase(props) {
+    return /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Centered, { children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Spinner, { ...props }) });
+  }
+  function DropdownMenuItemShowcase(props) {
+    return /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(Centered, { children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(
+      "div",
+      {
+        style: {
+          width: 280,
+          padding: 8,
+          border: "1px solid #e5e7eb",
+          borderRadius: 12,
+          background: "#fff",
+          boxShadow: "0 18px 45px rgba(15,23,42,0.12)"
+        },
+        children: /* @__PURE__ */ (0, import_jsx_runtime3.jsx)(DropdownMenuItem, { ...props })
+      }
+    ) });
+  }
+
   // transpile/_ui_dropdown_menu_item.mjs
-  var Comp = DropdownMenuItem;
-  if (!Comp) throw new Error("missing export DropdownMenuItem: " + Object.keys(dropdown_menu_item_exports).join(","));
+  var Comp = DropdownMenuItemShowcase;
+  if (!Comp) throw new Error("missing export DropdownMenuItemShowcase: " + Object.keys(ui_showcase_scenes_exports).join(","));
   var root;
   var container;
   function mount(props) {
@@ -16977,8 +17071,7 @@ react/cjs/react-jsx-runtime.production.js:
    * LICENSE file in the root directory of this source tree.
    *)
 */
-</script>
-<script>
+
 function renderAtFrame(frame){globalThis.__HFM_FRAME__=frame;globalThis.__HFM_VIDEOCFG__=cfg;globalThis.__hfmRender(frame,cfg,props);}
 window.__timelines=window.__timelines||{};
 window.__timelines[ID]={paused:true,seek(t){const time=(t&&typeof t==="object")?(Number(t.time)||0):(Number(t)||0);renderAtFrame(Math.floor(time*FPS));},totalDuration(){return 4;},add(){},to(){},fromTo(){},set(){},play(){},pause(){},progress(){return 0;},time(){return 0;}};

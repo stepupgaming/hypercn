@@ -7,6 +7,25 @@ const HF = "C:/Projects/hyperframes";
 const id = process.argv[2];
 if (!id) { console.error("usage: node render-one.js <id>"); process.exit(1); }
 
+// Background color for alpha-flattening. Read from the registry HTML when the
+// body is uniformly transparent, otherwise default to the dark Hypercn base.
+function inferBackground(html, fallback) {
+  const m = html.match(/html,body\{[^}]*background:([^;}]+)/);
+  if (!m) return fallback;
+  const raw = m[1].trim();
+  if (raw.startsWith("#")) return raw;
+  return fallback;
+}
+const REGISTRY_BG = (() => {
+  try {
+    const html = fs.readFileSync(`registry/components/${id}/src/index.html`, "utf8");
+    return inferBackground(html, "#0a0a0a");
+  } catch (_) {
+    return "#0a0a0a";
+  }
+})();
+const REGISTRY_RGB = hexToRgb(REGISTRY_BG);
+
 // GPU guard: refuse to render on the AMD iGPU. HyperFrames/Chrome are pinned to
 // the RTX 5060 Ti via Windows UserGpuPreferences, but this hard-aborts if a
 // render would ever land on the wrong adapter (e.g. a new unpinned chrome version).
@@ -48,14 +67,20 @@ function assertDgpu() {
 assertDgpu();
 
 function sh(c, wd) { cp.execSync(c, { cwd: wd || HYP, stdio: "inherit" }); }
-function flattenWhite(png) {
+function hexToRgb(hex) {
+  const h = hex.replace("#", "");
+  const n = parseInt(h.length === 3 ? h.split("").map((c) => c + c).join("") : h, 16);
+  return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+}
+function flattenOnto(png, rgb) {
   const { width: W, height: H, data } = png;
-  const o = Buffer.alloc(W * H * 4);
+  const o = Buffer.alloc(W * H * 3);
   for (let i = 0; i < W * H; i++) {
     const p = i * 4;
-    const a = data.length > p + 3 ? data[p + 3] / 255 : 1;
-    for (let c = 0; c < 3; c++) o[p + c] = Math.round(data[p + c] * a + 255 * (1 - a));
-    o[p + 3] = 255;
+    const a = data[p + 3] / 255;
+    o[p]     = Math.round(data[p]     * a + rgb[0] * (1 - a));
+    o[p + 1] = Math.round(data[p + 1] * a + rgb[1] * (1 - a));
+    o[p + 2] = Math.round(data[p + 2] * a + rgb[2] * (1 - a));
   }
   return { width: W, height: H, data: o };
 }
@@ -71,7 +96,7 @@ fs.rmSync(out, { recursive: true, force: true }); // clear stale frames (e.g. fr
 fs.mkdirSync(out, { recursive: true });
 frames.forEach((f, i) => {
   const png = PNG.sync.read(fs.readFileSync(`${rdir}/${f}`));
-  const w = flattenWhite(png);
+  const w = flattenOnto(png, REGISTRY_RGB);
   fs.writeFileSync(`${out}/f${String(i + 1).padStart(3, "0")}.png`, PNG.sync.write(w));
 });
 fs.rmSync(rdir, { recursive: true, force: true });

@@ -19,8 +19,7 @@ const FPS=30, ID="progress-steps";
 const props={"orientation":"horizontal","activeColor":"#22c55e","inactiveColor":"#27272a","textColor":"#ffffff","stepDuration":30};
 const cfg={fps:FPS,durationInFrames:Math.round(5*FPS),width:1280,height:720};
 
-</script>
-<script>"use strict";
+"use strict";
 (() => {
   var __create = Object.create;
   var __defProp = Object.defineProperty;
@@ -135,7 +134,7 @@ const cfg={fps:FPS,durationInFrames:Math.round(5*FPS),width:1280,height:720};
       function cloneAndReplaceKey(oldElement, newKey) {
         return ReactElement(oldElement.type, newKey, oldElement.props);
       }
-      function isValidElement(object) {
+      function isValidElement2(object) {
         return "object" === typeof object && null !== object && object.$$typeof === REACT_ELEMENT_TYPE;
       }
       function escape(key) {
@@ -202,7 +201,7 @@ const cfg={fps:FPS,durationInFrames:Math.round(5*FPS),width:1280,height:720};
         if (invokeCallback)
           return callback = callback(children), invokeCallback = "" === nameSoFar ? "." + getElementKey(children, 0) : nameSoFar, isArrayImpl(callback) ? (escapedPrefix = "", null != invokeCallback && (escapedPrefix = invokeCallback.replace(userProvidedKeyEscapeRegex, "$&/") + "/"), mapIntoArray(callback, array, escapedPrefix, "", function(c) {
             return c;
-          })) : null != callback && (isValidElement(callback) && (callback = cloneAndReplaceKey(
+          })) : null != callback && (isValidElement2(callback) && (callback = cloneAndReplaceKey(
             callback,
             escapedPrefix + (null == callback.key || children && children.key === callback.key ? "" : ("" + callback.key).replace(
               userProvidedKeyEscapeRegex,
@@ -287,7 +286,7 @@ const cfg={fps:FPS,durationInFrames:Math.round(5*FPS),width:1280,height:720};
         }
         console.error(error);
       };
-      var Children = {
+      var Children2 = {
         map: mapChildren,
         forEach: function(children, forEachFunc, forEachContext) {
           mapChildren(
@@ -311,7 +310,7 @@ const cfg={fps:FPS,durationInFrames:Math.round(5*FPS),width:1280,height:720};
           }) || [];
         },
         only: function(children) {
-          if (!isValidElement(children))
+          if (!isValidElement2(children))
             throw Error(
               "React.Children.only expected to receive a single React element child."
             );
@@ -319,7 +318,7 @@ const cfg={fps:FPS,durationInFrames:Math.round(5*FPS),width:1280,height:720};
         }
       };
       exports.Activity = REACT_ACTIVITY_TYPE;
-      exports.Children = Children;
+      exports.Children = Children2;
       exports.Component = Component;
       exports.Fragment = REACT_FRAGMENT_TYPE;
       exports.Profiler = REACT_PROFILER_TYPE;
@@ -398,7 +397,7 @@ const cfg={fps:FPS,durationInFrames:Math.round(5*FPS),width:1280,height:720};
       exports.forwardRef = function(render) {
         return { $$typeof: REACT_FORWARD_REF_TYPE, render };
       };
-      exports.isValidElement = isValidElement;
+      exports.isValidElement = isValidElement2;
       exports.lazy = function(ctor) {
         return {
           $$typeof: REACT_LAZY_TYPE,
@@ -724,9 +723,9 @@ const cfg={fps:FPS,durationInFrames:Math.round(5*FPS),width:1280,height:720};
           return localPerformance.now();
         };
       } else {
-        localDate = Date, initialTime = local0;
+        localDate = Date, initialTime = localDate.now();
         exports.unstable_now = function() {
-          return local0 - initialTime;
+          return localDate.now() - initialTime;
         };
       }
       var localPerformance;
@@ -1627,7 +1626,7 @@ const cfg={fps:FPS,durationInFrames:Math.round(5*FPS),width:1280,height:720};
           ReactDOMSharedInternals.p = previousPriority;
         }
       }
-      var randomKey = 0.3141592653589793.toString(36).slice(2);
+      var randomKey = Math.random().toString(36).slice(2);
       var internalInstanceKey = "__reactFiber$" + randomKey;
       var internalPropsKey = "__reactProps$" + randomKey;
       var internalContainerInstanceKey = "__reactContainer$" + randomKey;
@@ -2245,7 +2244,7 @@ const cfg={fps:FPS,durationInFrames:Math.round(5*FPS),width:1280,height:720};
         bubbles: 0,
         cancelable: 0,
         timeStamp: function(event) {
-          return event.timeStamp || 0;
+          return event.timeStamp || Date.now();
         },
         defaultPrevented: 0,
         isTrusted: 0
@@ -10002,7 +10001,7 @@ const cfg={fps:FPS,durationInFrames:Math.round(5*FPS),width:1280,height:720};
           isCapturePhaseListener
         );
       }
-      var listeningMarker = "_reactListening" + 0.3141592653589793.toString(36).slice(2);
+      var listeningMarker = "_reactListening" + Math.random().toString(36).slice(2);
       function listenToAllSupportedEvents(rootContainerElement) {
         if (!rootContainerElement[listeningMarker]) {
           rootContainerElement[listeningMarker] = true;
@@ -12837,7 +12836,7 @@ const cfg={fps:FPS,durationInFrames:Math.round(5*FPS),width:1280,height:720};
           if (overshootClamping) pos = to >= from ? Math.min(pos, to) : Math.max(pos, to);
           return pos;
         }
-        function measureSpring(fps, config, threshold) {
+        function measureSpring2(fps, config, threshold) {
           const thr = threshold ?? 5e-3;
           const MAX = Math.ceil(20 * (fps || 30));
           let prev = spring2(0, fps, config);
@@ -12869,17 +12868,17 @@ const cfg={fps:FPS,durationInFrames:Math.round(5*FPS),width:1280,height:720};
           let frame = (o.frame ?? 0) - delay;
           let durationRatio = 1;
           if (o.durationInFrames != null) {
-            const natural = measureSpring(fps, config, o.durationRestThreshold);
+            const natural = measureSpring2(fps, config, o.durationRestThreshold);
             durationRatio = o.durationInFrames / natural;
           }
           if (o.reverse) {
-            const dur = o.durationInFrames != null ? o.durationInFrames : measureSpring(fps, config, o.durationRestThreshold);
+            const dur = o.durationInFrames != null ? o.durationInFrames : measureSpring2(fps, config, o.durationRestThreshold);
             frame = dur - frame;
           }
           const base = spring2(durationRatio !== 0 ? frame / durationRatio : frame, fps, config);
           return from + base * (to - from);
         }
-        return { Easing: Easing2, bezier, interp, ic, hx, lerpHex, spring: spring2, measureSpring, springValue };
+        return { Easing: Easing2, bezier, interp, ic, hx, lerpHex, spring: spring2, measureSpring: measureSpring2, springValue };
       })();
       if (typeof module !== "undefined") module.exports = HFM2;
     }
@@ -12932,9 +12931,9 @@ const cfg={fps:FPS,durationInFrames:Math.round(5*FPS),width:1280,height:720};
   var import_react_dom = __toESM(require_react_dom(), 1);
   var import_client = __toESM(require_client(), 1);
 
-  // registry/remocn/progress-steps/index.tsx
-  var progress_steps_exports = {};
-  __export(progress_steps_exports, {
+  // src/remotion/progress-steps-fixed.tsx
+  var progress_steps_fixed_exports = {};
+  __export(progress_steps_fixed_exports, {
     ProgressSteps: () => ProgressSteps
   });
 
@@ -12989,11 +12988,14 @@ const cfg={fps:FPS,durationInFrames:Math.round(5*FPS),width:1280,height:720};
       const t2 = u - 2.625 / 2.75;
       return 7.5625 * t2 * t2 + 0.984375;
     },
-    ease: (t) => t < 0.5 ? 2 * t * t : -1 + (4 - 2 * t) * t,
+    ease: (t) => import_hfm_runtime.default.bezier(0.42, 0, 1, 1)(Math.min(1, Math.max(0, t))),
     step0: (t) => t > 0 ? 1 : 0,
     step1: (t) => t >= 1 ? 1 : 0,
     step: (n) => (t) => Math.floor(t * n) / n,
-    bezier: import_hfm_runtime.default.bezier,
+    bezier: (x1, y1, x2, y2) => {
+      const easing = import_hfm_runtime.default.bezier(x1, y1, x2, y2);
+      return (t) => easing(Math.min(1, Math.max(0, t)));
+    },
     in: (e) => e,
     out: (e) => (t) => 1 - e(1 - t),
     inOut: (e) => (t) => t < 0.5 ? e(t * 2) / 2 : 1 - e((1 - t) * 2) / 2
@@ -13051,26 +13053,148 @@ const cfg={fps:FPS,durationInFrames:Math.round(5*FPS),width:1280,height:720};
     t = easing(t);
     return import_hfm_runtime.default.lerpHex(output[i], output[i + 1], t);
   }
+  var DEFAULT_SPRING_CONFIG = { damping: 10, mass: 1, stiffness: 100, overshootClamping: false };
+  var springCalcCache = /* @__PURE__ */ new Map();
+  var springMeasureCache = /* @__PURE__ */ new Map();
+  function springAdvance(animation, now, config) {
+    const { toValue, lastTimestamp, current, velocity } = animation;
+    const deltaTime = Math.min(now - lastTimestamp, 64);
+    if (config.damping <= 0) throw new Error("Spring damping must be greater than 0");
+    const c = config.damping, m = config.mass, k = config.stiffness;
+    const v0 = -velocity, x0 = toValue - current;
+    const zeta = c / (2 * Math.sqrt(k * m));
+    const omega0 = Math.sqrt(k / m);
+    const omega1 = omega0 * Math.sqrt(1 - zeta ** 2);
+    const t = deltaTime / 1e3;
+    const sin1 = Math.sin(omega1 * t), cos1 = Math.cos(omega1 * t);
+    const underDampedEnvelope = Math.exp(-zeta * omega0 * t);
+    const underDampedFrag1 = underDampedEnvelope * (sin1 * ((v0 + zeta * omega0 * x0) / omega1) + x0 * cos1);
+    const underDampedPosition = toValue - underDampedFrag1;
+    const underDampedVelocity = zeta * omega0 * underDampedFrag1 - underDampedEnvelope * (cos1 * (v0 + zeta * omega0 * x0) - omega1 * x0 * sin1);
+    const criticallyDampedEnvelope = Math.exp(-omega0 * t);
+    const criticallyDampedPosition = toValue - criticallyDampedEnvelope * (x0 + (v0 + omega0 * x0) * t);
+    const criticallyDampedVelocity = criticallyDampedEnvelope * (v0 * (t * omega0 - 1) + t * x0 * omega0 * omega0);
+    return { toValue, prevPosition: current, lastTimestamp: now, current: zeta < 1 ? underDampedPosition : criticallyDampedPosition, velocity: zeta < 1 ? underDampedVelocity : criticallyDampedVelocity };
+  }
+  function springCalculation(frame, fps, config = {}) {
+    const cfg = { ...DEFAULT_SPRING_CONFIG, ...config };
+    const key = [frame, fps, cfg.damping, cfg.mass, cfg.overshootClamping, cfg.stiffness].join("-");
+    if (springCalcCache.has(key)) return springCalcCache.get(key);
+    let animation = { lastTimestamp: 0, current: 0, toValue: 1, velocity: 0, prevPosition: 0 };
+    const frameClamped = Math.max(0, frame);
+    const unevenRest = frameClamped % 1;
+    for (let f = 0; f <= Math.floor(frameClamped); f++) {
+      if (f === Math.floor(frameClamped)) f += unevenRest;
+      animation = springAdvance(animation, f / fps * 1e3, cfg);
+    }
+    springCalcCache.set(key, animation);
+    return animation;
+  }
+  function measureSpring(fps, config = {}, threshold = 5e-3) {
+    const key = [fps, config.damping, config.mass, config.overshootClamping, config.stiffness, threshold].join("-");
+    if (springMeasureCache.has(key)) return springMeasureCache.get(key);
+    let frame = 0;
+    let animation = springCalculation(frame, fps, config);
+    let difference = Math.abs(animation.current - animation.toValue);
+    while (difference >= threshold) {
+      frame++;
+      animation = springCalculation(frame, fps, config);
+      difference = Math.abs(animation.current - animation.toValue);
+    }
+    let finishedFrame = frame;
+    for (let i = 0; i < 20; i++) {
+      frame++;
+      animation = springCalculation(frame, fps, config);
+      difference = Math.abs(animation.current - animation.toValue);
+      if (difference >= threshold) {
+        i = 0;
+        finishedFrame = frame + 1;
+      }
+    }
+    springMeasureCache.set(key, finishedFrame);
+    return finishedFrame;
+  }
   function spring(opts) {
     const o = opts || {};
-    const frame = "frame" in o ? o.frame : useCurrentFrame();
+    const passedFrame = "frame" in o ? o.frame : useCurrentFrame();
     const fps = "fps" in o ? o.fps : useVideoConfig().fps;
-    const config = o.config ? o.config : { damping: 10, stiffness: 100, mass: 1 };
-    return import_hfm_runtime.default.springValue({
-      frame,
-      fps,
-      config,
-      from: o.from,
-      to: o.to,
-      delay: o.delay,
-      durationInFrames: o.durationInFrames,
-      durationRestThreshold: o.durationRestThreshold,
-      reverse: o.reverse
+    const config = o.config || {};
+    const from = o.from ?? 0, to = o.to ?? 1, delay = o.delay ?? 0;
+    const reverse = o.reverse ?? false;
+    const passedDuration = o.durationInFrames;
+    const needsNaturalDuration = reverse || passedDuration !== void 0;
+    const naturalDuration = needsNaturalDuration ? measureSpring(fps, config, o.durationRestThreshold ?? 5e-3) : void 0;
+    const reverseProcessed = reverse ? (passedDuration ?? naturalDuration) - passedFrame : passedFrame;
+    const delayProcessed = reverseProcessed + (reverse ? delay : -delay);
+    const durationProcessed = passedDuration === void 0 ? delayProcessed : delayProcessed / (passedDuration / naturalDuration);
+    if (passedDuration && delayProcessed > passedDuration) return to;
+    const spr = springCalculation(durationProcessed, fps, config).current;
+    const inner = config.overshootClamping ? to >= from ? Math.min(spr, to) : Math.max(spr, to) : spr;
+    return from === 0 && to === 1 ? inner : from + (to - from) * inner;
+  }
+  function Sequence({ children, from = 0, durationInFrames }) {
+    const f = useCurrentFrame();
+    if (f < from) return null;
+    if (durationInFrames != null && f >= from + durationInFrames) return null;
+    const parent = useVideoConfig();
+    const sub = { ...parent, durationInFrames: durationInFrames != null ? durationInFrames : parent.durationInFrames };
+    const out = React.createElement(
+      FrameCtx.Provider,
+      { value: f - from },
+      React.createElement(
+        VideoConfigCtx.Provider,
+        { value: sub },
+        typeof children === "function" ? children({}) : children
+      )
+    );
+    return out;
+  }
+  function SeriesSequence({ children }) {
+    return React.createElement(React.Fragment, null, children);
+  }
+  function flattenSeriesChildren(children, out = []) {
+    React.Children.forEach(children, (child) => {
+      if (child == null) return;
+      if (React.isValidElement(child) && child.type === React.Fragment) {
+        flattenSeriesChildren(child.props.children, out);
+        return;
+      }
+      out.push(child);
+    });
+    return out;
+  }
+  function Series({ children }) {
+    let startFrame = 0;
+    const flat = flattenSeriesChildren(children);
+    return flat.map((child, i) => {
+      if (typeof child === "string") {
+        if (child.trim() === "") return null;
+        throw new TypeError(`<Series> only accepts <Series.Sequence> children; got string at index ${i}`);
+      }
+      if (!React.isValidElement(child) || child.type !== SeriesSequence) {
+        throw new TypeError(`<Series> only accepts <Series.Sequence> children at index ${i}`);
+      }
+      const durationInFrames = child.props.durationInFrames;
+      const offset = child.props.offset ?? 0;
+      if (!Number.isFinite(durationInFrames) || durationInFrames <= 0) {
+        throw new TypeError(`Invalid Series.Sequence durationInFrames at index ${i}: ${durationInFrames}`);
+      }
+      if (!Number.isFinite(offset) || offset % 1 !== 0) {
+        throw new TypeError(`Invalid Series.Sequence offset at index ${i}: ${offset}`);
+      }
+      const currentStartFrame = startFrame + offset;
+      startFrame += durationInFrames + offset;
+      return React.createElement(
+        Sequence,
+        { key: child.key ?? `series-${i}`, from: currentStartFrame, durationInFrames },
+        child
+      );
     });
   }
+  Series.Sequence = SeriesSequence;
   var motion = new Proxy({}, { get: () => (props) => React.createElement("div", props) });
 
-  // registry/remocn/progress-steps/index.tsx
+  // src/remotion/progress-steps-fixed.tsx
   var import_jsx_runtime = __toESM(require_jsx_runtime());
   function ProgressSteps({
     steps = [{ label: "Connect" }, { label: "Process" }, { label: "Deploy" }],
@@ -13084,10 +13208,13 @@ const cfg={fps:FPS,durationInFrames:Math.round(5*FPS),width:1280,height:720};
   }) {
     const frame = useCurrentFrame() * speed;
     const { fps } = useVideoConfig();
-    const isHorizontal = orientation === "horizontal";
-    const trackLength = isHorizontal ? 920 : 520;
+    const horizontal = orientation === "horizontal";
+    const trackLength = horizontal ? 920 : 520;
     const segmentLength = trackLength / Math.max(steps.length - 1, 1);
     const nodeRadius = 22;
+    const nodeDiameter = nodeRadius * 2;
+    const width = horizontal ? trackLength + nodeDiameter : 180;
+    const height = horizontal ? 94 : trackLength + nodeDiameter;
     return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
       "div",
       {
@@ -13100,177 +13227,146 @@ const cfg={fps:FPS,durationInFrames:Math.round(5*FPS),width:1280,height:720};
           justifyContent: "center",
           fontFamily: "var(--font-geist-sans), -apple-system, BlinkMacSystemFont, sans-serif"
         },
-        children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(
-          "div",
-          {
-            style: {
-              position: "relative",
-              display: "flex",
-              flexDirection: isHorizontal ? "row" : "column",
-              alignItems: "center",
-              justifyContent: "center",
-              gap: 0
-            },
-            children: [
-              /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(
-                "svg",
-                {
-                  style: {
-                    position: "absolute",
-                    left: isHorizontal ? nodeRadius : "50%",
-                    top: isHorizontal ? "50%" : nodeRadius,
-                    transform: isHorizontal ? "translateY(-50%)" : "translateX(-50%)",
-                    overflow: "visible",
-                    pointerEvents: "none"
-                  },
-                  width: isHorizontal ? trackLength : 4,
-                  height: isHorizontal ? 4 : trackLength,
-                  children: [
-                    steps.slice(0, -1).map((_, i) => {
-                      const lineStart = (i + 1) * stepDuration;
-                      const fillProgress = interpolate(
-                        frame,
-                        [lineStart, lineStart + stepDuration],
-                        [segmentLength, 0],
-                        { extrapolateLeft: "clamp", extrapolateRight: "clamp" }
-                      );
-                      return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
-                        "line",
-                        {
-                          x1: isHorizontal ? i * segmentLength : 2,
-                          y1: isHorizontal ? 2 : i * segmentLength,
-                          x2: isHorizontal ? (i + 1) * segmentLength : 2,
-                          y2: isHorizontal ? 2 : (i + 1) * segmentLength,
-                          stroke: activeColor,
-                          strokeWidth: 4,
-                          strokeLinecap: "round",
-                          strokeDasharray: segmentLength,
-                          strokeDashoffset: fillProgress
-                        },
-                        i
-                      );
-                    }),
-                    steps.slice(0, -1).map((_, i) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
-                      "line",
-                      {
-                        x1: isHorizontal ? i * segmentLength : 2,
-                        y1: isHorizontal ? 2 : i * segmentLength,
-                        x2: isHorizontal ? (i + 1) * segmentLength : 2,
-                        y2: isHorizontal ? 2 : (i + 1) * segmentLength,
-                        stroke: inactiveColor,
-                        strokeWidth: 4,
-                        strokeLinecap: "round",
-                        style: { opacity: 0.6 }
-                      },
-                      `bg-${i}`
-                    ))
-                  ]
-                }
-              ),
-              steps.map((step, i) => {
-                const activateAt = i * stepDuration;
-                const localFrame = frame - activateAt;
-                const popScale = spring({
-                  frame: localFrame,
-                  fps,
-                  config: { damping: 10, stiffness: 180, mass: 0.6 }
-                });
-                const scale = interpolate(popScale, [0, 1], [0.8, 1]);
-                const fill = interpolateColors(
-                  frame,
-                  [activateAt, activateAt + 8],
-                  [inactiveColor, activeColor]
-                );
-                const showCheck = interpolate(
-                  frame,
-                  [activateAt + 6, activateAt + 14],
-                  [0, 1],
-                  { extrapolateLeft: "clamp", extrapolateRight: "clamp" }
-                );
-                return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(
-                  "div",
-                  {
-                    style: {
-                      position: "relative",
-                      display: "flex",
-                      flexDirection: isHorizontal ? "column" : "row",
-                      alignItems: "center",
-                      gap: 14,
-                      width: isHorizontal ? segmentLength : "auto",
-                      height: isHorizontal ? "auto" : segmentLength,
-                      marginRight: isHorizontal && i === steps.length - 1 ? 0 : -segmentLength,
-                      marginBottom: !isHorizontal && i === steps.length - 1 ? 0 : -segmentLength,
-                      zIndex: 2
+        children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { style: { position: "relative", width, height }, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(
+            "svg",
+            {
+              style: {
+                position: "absolute",
+                left: horizontal ? nodeRadius : "50%",
+                top: horizontal ? nodeRadius : nodeRadius,
+                transform: horizontal ? void 0 : "translateX(-50%)",
+                overflow: "visible",
+                pointerEvents: "none"
+              },
+              width: horizontal ? trackLength : 4,
+              height: horizontal ? 4 : trackLength,
+              children: [
+                steps.slice(0, -1).map((_, i) => {
+                  const lineStart = (i + 1) * stepDuration;
+                  const fillProgress = interpolate(
+                    frame,
+                    [lineStart, lineStart + stepDuration],
+                    [segmentLength, 0],
+                    { extrapolateLeft: "clamp", extrapolateRight: "clamp" }
+                  );
+                  return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
+                    "line",
+                    {
+                      x1: horizontal ? i * segmentLength : 2,
+                      y1: horizontal ? 2 : i * segmentLength,
+                      x2: horizontal ? (i + 1) * segmentLength : 2,
+                      y2: horizontal ? 2 : (i + 1) * segmentLength,
+                      stroke: activeColor,
+                      strokeWidth: 4,
+                      strokeLinecap: "round",
+                      strokeDasharray: segmentLength,
+                      strokeDashoffset: fillProgress
                     },
-                    children: [
-                      /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
-                        "div",
-                        {
-                          style: {
-                            width: nodeRadius * 2,
-                            height: nodeRadius * 2,
-                            borderRadius: 999,
-                            background: fill,
-                            border: `2px solid ${activeColor}`,
-                            display: "flex",
-                            alignItems: "center",
-                            justifyContent: "center",
-                            transform: `scale(${scale})`,
-                            transformOrigin: "center",
-                            boxShadow: `0 0 0 6px ${activeColor}1a`
-                          },
-                          children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
-                            "svg",
-                            {
-                              width: "20",
-                              height: "20",
-                              viewBox: "0 0 24 24",
-                              fill: "none",
-                              style: { opacity: showCheck },
-                              children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
-                                "path",
-                                {
-                                  d: "M5 12.5l4.5 4.5L19 7",
-                                  stroke: "white",
-                                  strokeWidth: "3",
-                                  strokeLinecap: "round",
-                                  strokeLinejoin: "round"
-                                }
-                              )
-                            }
-                          )
-                        }
-                      ),
-                      /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
-                        "span",
-                        {
-                          style: {
-                            fontSize: 15,
-                            fontWeight: 500,
-                            color: textColor,
-                            letterSpacing: "-0.01em",
-                            whiteSpace: "nowrap",
-                            position: isHorizontal ? "absolute" : "static",
-                            top: isHorizontal ? nodeRadius * 2 + 14 : void 0
-                          },
-                          children: step.label
-                        }
-                      )
-                    ]
+                    `active-${i}`
+                  );
+                }),
+                steps.slice(0, -1).map((_, i) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
+                  "line",
+                  {
+                    x1: horizontal ? i * segmentLength : 2,
+                    y1: horizontal ? 2 : i * segmentLength,
+                    x2: horizontal ? (i + 1) * segmentLength : 2,
+                    y2: horizontal ? 2 : (i + 1) * segmentLength,
+                    stroke: inactiveColor,
+                    strokeWidth: 4,
+                    strokeLinecap: "round",
+                    style: { opacity: 0.6 }
                   },
-                  i
-                );
-              })
-            ]
-          }
-        )
+                  `bg-${i}`
+                ))
+              ]
+            }
+          ),
+          steps.map((step, i) => {
+            const activateAt = i * stepDuration;
+            const localFrame = frame - activateAt;
+            const popScale = spring({
+              frame: localFrame,
+              fps,
+              config: { damping: 10, stiffness: 180, mass: 0.6 }
+            });
+            const scale = interpolate(popScale, [0, 1], [0.8, 1]);
+            const fill = interpolateColors(
+              frame,
+              [activateAt, activateAt + 8],
+              [inactiveColor, activeColor]
+            );
+            const showCheck = interpolate(
+              frame,
+              [activateAt + 6, activateAt + 14],
+              [0, 1],
+              { extrapolateLeft: "clamp", extrapolateRight: "clamp" }
+            );
+            const x = horizontal ? i * segmentLength : (width - nodeDiameter) / 2;
+            const y = horizontal ? 0 : i * segmentLength;
+            return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(
+              "div",
+              {
+                style: {
+                  position: "absolute",
+                  left: x,
+                  top: y,
+                  width: horizontal ? nodeDiameter : width,
+                  height: horizontal ? height : nodeDiameter,
+                  display: "flex",
+                  flexDirection: horizontal ? "column" : "row",
+                  alignItems: "center",
+                  gap: 14,
+                  zIndex: 2
+                },
+                children: [
+                  /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
+                    "div",
+                    {
+                      style: {
+                        flex: "0 0 auto",
+                        width: nodeDiameter,
+                        height: nodeDiameter,
+                        borderRadius: 999,
+                        background: fill,
+                        border: `2px solid ${activeColor}`,
+                        display: "flex",
+                        alignItems: "center",
+                        justifyContent: "center",
+                        transform: `scale(${scale})`,
+                        transformOrigin: "center",
+                        boxShadow: `0 0 0 6px ${activeColor}1a`
+                      },
+                      children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("svg", { width: "20", height: "20", viewBox: "0 0 24 24", fill: "none", style: { opacity: showCheck }, children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M5 12.5l4.5 4.5L19 7", stroke: "white", strokeWidth: "3", strokeLinecap: "round", strokeLinejoin: "round" }) })
+                    }
+                  ),
+                  /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
+                    "span",
+                    {
+                      style: {
+                        fontSize: 15,
+                        fontWeight: 500,
+                        color: textColor,
+                        letterSpacing: "-0.01em",
+                        whiteSpace: "nowrap"
+                      },
+                      children: step.label
+                    }
+                  )
+                ]
+              },
+              i
+            );
+          })
+        ] })
       }
     );
   }
 
   // transpile/_e_progress-steps.mjs
   var Comp = ProgressSteps;
-  if (!Comp) throw new Error("export ProgressSteps not found; have: " + Object.keys(progress_steps_exports).join(","));
+  if (!Comp) throw new Error("export ProgressSteps not found; have: " + Object.keys(progress_steps_fixed_exports).join(","));
   var __hfmContainer;
   var __hfmRoot;
   var __hfmMounted = false;
@@ -13356,8 +13452,7 @@ react/cjs/react-jsx-runtime.production.js:
    * LICENSE file in the root directory of this source tree.
    *)
 */
-</script>
-<script>
+
 function renderAtFrame(frame){ globalThis.__HFM_FRAME__=frame; globalThis.__HFM_VIDEOCFG__=cfg; globalThis.__hfmRender(frame,cfg,props); }
 window.__timelines=window.__timelines||{};
 window.__timelines[ID]={paused:true,seek(t){const time=(t&&typeof t==="object")?(Number(t.time)||0):(Number(t)||0);renderAtFrame(Math.floor(time*FPS));},totalDuration(){return 5;},add(){},to(){},fromTo(){},set(){},play(){},pause(){},progress(){return 0;},time(){return 0;}};
